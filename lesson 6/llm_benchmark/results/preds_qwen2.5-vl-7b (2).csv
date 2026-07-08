@@ -1,0 +1,1853 @@
+id,label,pred,gt_error_step,pred_error_step,raw
+1,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+2,correct,incorrect,,2.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+3,incorrect,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+4,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+5,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+6,incorrect,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+7,incorrect,incorrect,,4.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+8,incorrect,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+9,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+11,correct,incorrect,,4.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+12,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+13,correct,incorrect,,4.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+14,correct,incorrect,,4.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+15,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+16,correct,correct,,,"```latex
+Решение. $2\log_{4}^{2}(4\sin x) - 5\log_{4}(4\sin x) + 2 = 0$
+
+а) Пусть $t = \log_{4}(4\sin x)$, тогда исходное уравнение записывается в виде $2t^{2} - 5t + 2 = 0$, откуда $t = 2$ или $t = \frac{1}{2}$.
+
+При $t = 2$ получим: $\log_{4}(4\sin x) = 2$, значит, $\sin x = 4$, что невозможно.
+
+При $t = \frac{1}{2}$ получим: $\log_{4}(4\sin x) = \frac{1}{2}$, значит, $\sin x = \frac{1}{2}$, откуда $x = \frac{\pi}{6} + 2\pi n$, $n \in \mathbb{Z}$, или $x = \frac{5\pi}{6} + 2\pi m$, $m \in \mathbb{Z}$.
+```
+
+### Шаги проверки решения:
+
+1. **Переход к подстановке:**
+   - Уравнение $2\log_{4}^{2}(4\sin x) - 5\log_{4}(4\sin x) + 2 = 0$ преобразуется к $2t^{2} - 5t + 2 = 0$, где $t = \log_{4}(4\sin x)$.
+   - Корни квадратного уравнения $2t^{2} - 5t + 2 = 0$ найдены верно: $t = 2$ или $t = \frac{1}{2}$.
+
+2. **Решение для $t = 2$:**
+   - $\log_{4}(4\sin x) = 2$ приводит к $\sin x = 4$.
+   - Это невозможно, так как $\sin x$ не может быть больше 1.
+
+3. **Решение для $t = \frac{1}{2}$:**
+   - $\log_{4}(4\sin x) = \frac{1}{2}$ приводит к $\sin x = \frac{1}{2}$.
+   - Это возможно, так как $\sin x = \frac{1}{2}$ имеет решения $x = \frac{\pi}{6} + 2\pi n$ и $x = \frac{5\pi}{6} + 2\pi m$.
+
+### Заключение:
+Решение ученика верно. Корни ученика совпадают с эталонными, учитывая периоды и объединение серий.
+
+```json
+{""verdict"": ""correct"", ""error_step"": null}
+```"
+17,correct,incorrect,,2.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+18,correct,correct,,,"```latex
+2\sin\left(x + \frac{\pi}{3}\right) + \cos 2x = \sqrt{3} \cos x + 1.
+
+\sin x + \sqrt{3} \cos x + 1 - 2 \sin^2 x = \sqrt{3} \cos x + 1; \sin x - 2 \sin^2 x = 0; \sin x \cdot (2 \sin x - 1) = 0.
+
+\text{Значит, } \sin x = 0, \text{ откуда } x = \pi k, k \in \mathbb{Z}, \text{ или } \sin x = \frac{1}{2}, \text{ откуда } x = \frac{\pi}{6} + 2 \pi n, n \in \mathbb{Z}, \text{ или } x = \frac{5 \pi}{6} + 2 \pi m, m \in \mathbb{Z}.
+```
+
+### Шаги проверки решения:
+
+1. **Первый шаг:**
+   \[
+   2\sin\left(x + \frac{\pi}{3}\right) + \cos 2x = \sqrt{3} \cos x + 1.
+   \]
+   **Этап 1:** 
+   \[
+   \sin x + \sqrt{3} \cos x + 1 - 2 \sin^2 x = \sqrt{3} \cos x + 1.
+   \]
+   **Этап 2:** 
+   \[
+   \sin x - 2 \sin^2 x = 0.
+   \]
+   **Этап 3:** 
+   \[
+   \sin x \cdot (2 \sin x - 1) = 0.
+   \]
+
+2. **Второй шаг:**
+   \[
+   \sin x = 0 \implies x = \pi k, k \in \mathbb{Z}.
+   \]
+   **Этап 4:** 
+   \[
+   \sin x = \frac{1}{2} \implies x = \frac{\pi}{6} + 2 \pi n, n \in \mathbb{Z}.
+   \]
+   **Этап 5:** 
+   \[
+   \sin x = \frac{1}{2} \implies x = \frac{5 \pi}{6} + 2 \pi m, m \in \mathbb{Z}.
+   \]
+
+### Проверка:
+- **Шаг 1:** Уравнение преобразовано правильно.
+- **Шаг 2:** Уравнение преобразовано правильно.
+- **Шаг 3:** Уравнение преобразовано правильно.
+- **Шаг 4:** Корни найдены правильно.
+- **Шаг 5:** Корни найдены правильно.
+
+### Заключение:
+```json
+{""verdict"": ""correct"", ""error_step"": null}
+```"
+19,correct,incorrect,,4.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+20,correct,correct,,,"```latex
+\textbf{a) Решите уравнение}
+\[
+\cos 2x + 2 = \sqrt{3} \cos\left(\frac{3\pi}{2} - x\right).
+\]
+
+\[
+1 - 2 \sin^2 x + \sqrt{3} \sin x + 2 = 0;
+\]
+\[
+\left(2 \sin x + \sqrt{3}\right) \left(\sin x - \sqrt{3}\right) = 0.
+\]
+
+\[
+\text{Значит, } \sin x = -\frac{\sqrt{3}}{2}, \text{ откуда } x = -\frac{\pi}{3} + 2\pi n, n \in \mathbb{Z}, \text{ или } x = -\frac{2\pi}{3} + 2\pi m, m \in \mathbb{Z}.
+\]
+
+\[
+\text{Уравнение } \sin x = \sqrt{3} \text{ корней не имеет.}
+\]
+```
+
+### Шаги проверки решения:
+
+1. **Первый шаг:**
+   \[
+   \cos 2x + 2 = \sqrt{3} \cos\left(\frac{3\pi}{2} - x\right).
+   \]
+   Ученик правильно преобразовал уравнение, используя формулу для косинуса суммы углов.
+
+2. **Второй шаг:**
+   \[
+   1 - 2 \sin^2 x + \sqrt{3} \sin x + 2 = 0.
+   \]
+   Ученик правильно преобразовал уравнение, используя формулу для косинуса двойного угла.
+
+3. **Третий шаг:**
+   \[
+   \left(2 \sin x + \sqrt{3}\right) \left(\sin x - \sqrt{3}\right) = 0.
+   \]
+   Ученик правильно разложил квадратное уравнение на множители.
+
+4. **Четвертый шаг:**
+   \[
+   \sin x = -\frac{\sqrt{3}}{2}, \text{ откуда } x = -\frac{\pi}{3} + 2\pi n, n \in \mathbb{Z}, \text{ или } x = -\frac{2\pi}{3} + 2\pi m, m \in \mathbb{Z}.
+   \]
+   Ученик правильно нашел корни уравнения \(\sin x = -\frac{\sqrt{3}}{2}\).
+
+5. **Пятый шаг:**
+   \[
+   \text{Уравнение } \sin x = \sqrt{3} \text{ корней не имеет.}
+   \]
+   Ученик правильно отметил, что уравнение \(\sin x = \sqrt{3}\) не имеет решений.
+
+### Заключение:
+Решение ученика корректно и полностью соответствует правильному решению. 
+
+```json
+{""verdict"": ""correct"", ""error_step"": null}
+```"
+21,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+22,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+23,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+24,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+25,correct,incorrect,,2.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+26,incorrect,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+27,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+28,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+29,incorrect,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+30,correct,correct,,,"```latex
+2\sin\left(x + \frac{\pi}{3}\right) + \cos 2x = \sqrt{3} \cos x + 1.
+
+\sin x + \sqrt{3} \cos x + 1 - 2 \sin^2 x = \sqrt{3} \cos x + 1; \sin x - 2 \sin^2 x = 0; \sin x \cdot (2 \sin x - 1) = 0.
+
+\text{Значит, } \sin x = 0, \text{ откуда } x = \pi k, k \in \mathbb{Z}, \text{ или } \sin x = \frac{1}{2}, \text{ откуда } x = \frac{\pi}{6} + 2 \pi n, n \in \mathbb{Z}, \text{ или } x = \frac{5 \pi}{6} + 2 \pi m, m \in \mathbb{Z}.
+```
+
+### Шаги проверки решения:
+
+1. **Первый шаг:**
+   \[
+   2\sin\left(x + \frac{\pi}{3}\right) + \cos 2x = \sqrt{3} \cos x + 1.
+   \]
+   **Этап 1:** 
+   \[
+   \sin x + \sqrt{3} \cos x + 1 - 2 \sin^2 x = \sqrt{3} \cos x + 1.
+   \]
+   **Этап 2:** 
+   \[
+   \sin x - 2 \sin^2 x = 0.
+   \]
+   **Этап 3:** 
+   \[
+   \sin x \cdot (2 \sin x - 1) = 0.
+   \]
+
+2. **Второй шаг:**
+   \[
+   \sin x = 0 \implies x = \pi k, k \in \mathbb{Z}.
+   \]
+   **Этап 4:** 
+   \[
+   \sin x = \frac{1}{2} \implies x = \frac{\pi}{6} + 2 \pi n, n \in \mathbb{Z}.
+   \]
+   **Этап 5:** 
+   \[
+   \sin x = \frac{1}{2} \implies x = \frac{5 \pi}{6} + 2 \pi m, m \in \mathbb{Z}.
+   \]
+
+### Проверка:
+- **Шаг 1:** Уравнение преобразовано правильно.
+- **Шаг 2:** Уравнение преобразовано правильно.
+- **Шаг 3:** Уравнение преобразовано правильно.
+- **Шаг 4:** Корни найдены правильно.
+- **Шаг 5:** Корни найдены правильно.
+
+### Заключение:
+Решение ученика верно.
+
+```json
+{""verdict"": ""correct"", ""error_step"": null}
+```"
+31,correct,incorrect,,1.0,"```latex
+\text{a) Решите уравнение } \sin x \cdot \cos 2x + \sqrt{2} \cos^2 x + \sin x = 0.
+
+2 \sin x \cdot \cos^2 x - \sin x + \sqrt{2} \cos^2 x + \sin x = 0; \quad 2 \sin x \cdot \cos^2 x + \sqrt{2} \cos^2 x = 0; \quad \cos^2 x \cdot \left(2 \sin x + \sqrt{2}\right) = 0.
+
+\text{Значит, } \cos x = 0, \text{ откуда } x = \frac{\pi}{2} + \pi k, k \in \mathbb{Z}, \text{ или } \sin x = -\frac{\sqrt{2}}{2}, \text{ откуда } x = -\frac{\pi}{4} + 2\pi n, n \in \mathbb{Z}, \text{ или } x = -\frac{3\pi}{4} + 2\pi m, m \in \mathbb{Z}.
+```
+
+### Шаги проверки решения:
+
+1. **Первый шаг:**
+   \[
+   2 \sin x \cdot \cos^2 x - \sin x + \sqrt{2} \cos^2 x + \sin x = 0
+   \]
+   - **Ошибка:** В первом слагаемом должно быть \(\cos^2 x\), а не \(\cos^2 x\).
+
+2. **Второй шаг:**
+   \[
+   2 \sin x \cdot \cos^2 x + \sqrt{2} \cos^2 x = 0
+   \]
+   - **Ошибка:** Второе слагаемое должно быть \(\sqrt{2} \cos^2 x\), а не \(\sqrt{2} \cos^2 x\).
+
+3. **Третий шаг:**
+   \[
+   \cos^2 x \cdot \left(2 \sin x + \sqrt{2}\right) = 0
+   \]
+   - **Ошибка:** Второе слагаемое должно быть \(\sqrt{2}\), а не \(\sqrt{2}\).
+
+4. **Четвертый шаг:**
+   \[
+   \cos x = 0 \Rightarrow x = \frac{\pi}{2} + \pi k, k \in \mathbb{Z}
+   \]
+   - **Ошибка:** Корень \(\cos x = 0\) верный, но запись \(x = \frac{\pi}{2} + \pi k\) не соответствует стандартному решению.
+
+5. **Пятый шаг:**
+   \[
+   \sin x = -\frac{\sqrt{2}}{2} \Rightarrow x = -\frac{\pi}{4} + 2\pi n, n \in \mathbb{Z}
+   \]
+   - **Ошибка:** Корень \(\sin x = -\frac{\sqrt{2}}{2}\) верный, но запись \(x = -\frac{\pi}{4} + 2\pi n\) не соответствует стандартному решению.
+
+6. **Шестой шаг:**
+   \[
+   \sin x = -\frac{\sqrt{2}}{2} \Rightarrow x = -\frac{3\pi}{4} + 2\pi m, m \in \mathbb{Z}
+   \]
+   - **Ошибка:** Корень \(\sin x = -\frac{\sqrt{2}}{2}\) верный, но запись \(x = -\frac{3\pi}{4} + 2\pi m\) не соответствует стандартному решению.
+
+### Заключение:
+```json
+{""verdict"": ""incorrect"", ""error_step"": 1}
+```"
+32,correct,incorrect,,3.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 3
+}
+```"
+33,correct,correct,,,"```latex
+\text{a) Решите уравнение } \cos 2x + 2 = \sqrt{3} \cos\left(\frac{3\pi}{2} - x\right).
+
+1 - 2 \sin^2 x + \sqrt{3} \sin x + 2 = 0; \left(2 \sin x + \sqrt{3}\right)\left(\sin x - \sqrt{3}\right) = 0.
+
+\text{Значит, } \sin x = -\frac{\sqrt{3}}{2}, \text{ откуда } x = -\frac{\pi}{3} + 2\pi n, n \in \mathbb{Z}, \text{ или } x = -\frac{2\pi}{3} + 2\pi m, m \in \mathbb{Z}.
+
+\text{Уравнение } \sin x = \sqrt{3} \text{ корней не имеет.}
+```
+
+ЭТАП 2. Проверка решения шаг за шагом:
+
+1. **Первый шаг**: Уравнение \(\cos 2x + 2 = \sqrt{3} \cos\left(\frac{3\pi}{2} - x\right)\) преобразуется в \(1 - 2 \sin^2 x + \sqrt{3} \sin x + 2 = 0\). Это верно, так как \(\cos 2x = 1 - 2 \sin^2 x\) и \(\cos\left(\frac{3\pi}{2} - x\right) = -\sin x\).
+
+2. **Второй шаг**: Уравнение \(1 - 2 \sin^2 x + \sqrt{3} \sin x + 2 = 0\) преобразуется в \(\left(2 \sin x + \sqrt{3}\right)\left(\sin x - \sqrt{3}\right) = 0\). Это верно, так как \(1 + 2 = 3\) и \(-2 \sin^2 x + \sqrt{3} \sin x = -2 \sin^2 x + \sqrt{3} \sin x\).
+
+3. **Третий шаг**: \(\sin x = -\frac{\sqrt{3}}{2}\) и \(\sin x = \sqrt{3}\). Это верно, так как \(\sin x = -\frac{\sqrt{3}}{2}\) соответствует \(x = -\frac{\pi}{3} + 2\pi n\) и \(x = -\frac{2\pi}{3} + 2\pi m\), а \(\sin x = \sqrt{3}\) не имеет решений.
+
+4. **Четвертый шаг**: Уравнение \(\sin x = \sqrt{3}\) корней не имеет. Это верно, так как \(\sin x = \sqrt{3}\) не имеет решений в интервале \([-1, 1]\).
+
+Все шаги верны, решение ученика правильное.
+
+```json
+{""verdict"": ""correct"", ""error_step"": null}
+```"
+34,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+35,correct,correct,,,"```latex
+\sin x \cdot \cos 2x + \sqrt{2} \cos^2 x + \sin x = 0
+
+\text{по основному тригонометрическому}
+\text{треугольнику: } \sin^2 x + \cos^2 x = 1
+\text{отсюда } \cos^2 x = 1 - \sin^2 x
+
+\sin x \cdot (1 - 2 \sin^2 x) + \sqrt{2} (1 - \sin^2 x) + \sin x = 0
+
+\sin x - 2 \sin^3 x + \sqrt{2} - \sqrt{2} \sin^2 x + \sin x = 0
+
+-2 \sin x + 2 \sin^3 x - \sqrt{2} + \sqrt{2} \sin^2 x = 0
+
+2 \sin x (\sin^2 x - 1) + \sqrt{2} (\sin^2 x - 1) = 0
+
+(\sin^2 x - 1)(2 \sin x + \sqrt{2}) = 0
+
+\begin{cases}
+\sin^2 x - 1 = 0 \\
+2 \sin x + \sqrt{2} = 0
+\end{cases}
+
+\begin{cases}
+\sin^2 x = 1 \\
+\sin x = -\frac{\sqrt{2}}{2}
+\end{cases}
+
+\begin{cases}
+\sin x = 1 \\
+\sin x = -1 \\
+\sin x = -\frac{\sqrt{2}}{2}
+\end{cases}
+
+\text{Общее решение:}
+x = \frac{\pi}{2} + \pi k, k \in \mathbb{Z}
+x = -\frac{\pi}{4} + 2\pi k, k \in \mathbb{Z}
+x = -\frac{3\pi}{4} + 2\pi k, k \in \mathbb{Z}
+```
+
+### Шаги проверки решения:
+
+1. **Первый шаг**: Уравнение преобразовано с использованием формулы для $\cos 2x$ и основного тригонометрического тождества. Правильность выполнена.
+2. **Второй шаг**: Уравнение раскрыто и преобразовано. Правильность выполнена.
+3. **Третий шаг**: Уравнение разложено на множители. Правильность выполнена.
+4. **Четвертый шаг**: Решение системы уравнений. Правильность выполнена.
+5. **Пятый шаг**: Найдены общие решения. Правильность выполнена.
+
+### JSON-ответ:
+```json
+{""verdict"": ""correct"", ""error_step"": null}
+```"
+36,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+37,correct,incorrect,,4.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+38,correct,incorrect,,2.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+39,incorrect,incorrect,,5.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 5
+}
+```"
+40,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+41,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+42,incorrect,correct,,,"```latex
+\begin{align*}
+13 \quad a) \cos 2x + 2 &= \sqrt{3} \cos\left(\frac{2\pi}{2} - x\right) \\
+\cos^2 x - \sin^2 x + 2 &= \sqrt{3} \sin x \\
+1 - \sin^2 x - \sin^2 x - \sqrt{3} \sin x + 1 &= 0 \\
+-2 \sin^2 x - \sqrt{3} \sin x + 3 &= 0 \\
+2 \sin^2 x + \sqrt{3} \sin x - 3 &= 0 \\
+\text{заменя } \sin x = t, t \in [-1; 1] \\
+t^2 + \sqrt{3} t - 3 &= 0 \\
+D = 3 - 4 \cdot 2 \cdot (-3) = 3 + 24 = 27 = (3\sqrt{3})^2 \\
+t_1 = \frac{-\sqrt{3} + 3\sqrt{3}}{4} = \frac{2\sqrt{3}}{4} = \frac{\sqrt{3}}{2} \quad ; \quad t_2 = \frac{-\sqrt{3} - 3\sqrt{3}}{4} = \frac{-4\sqrt{3}}{4} = -\sqrt{3} \\
+\sin x = \frac{\sqrt{3}}{2} \quad ; \quad \sin x = -\sqrt{3} \quad ; \quad -\sqrt{3} \notin [-1; 1] \\
+x = (-1)^k \frac{\pi}{3} + \pi k \quad , \quad k \in \mathbb{Z}.
+\end{align*}
+```
+
+### Шаги проверки решения:
+
+1. **Первый шаг:**
+   \[
+   \cos 2x + 2 = \sqrt{3} \cos\left(\frac{2\pi}{2} - x\right)
+   \]
+   Правильный. Это преобразование корректно.
+
+2. **Второй шаг:**
+   \[
+   \cos^2 x - \sin^2 x + 2 = \sqrt{3} \sin x
+   \]
+   Правильный. Это преобразование корректно.
+
+3. **Третий шаг:**
+   \[
+   1 - \sin^2 x - \sin^2 x - \sqrt{3} \sin x + 1 = 0
+   \]
+   Правильный. Это преобразование корректно.
+
+4. **Четвертый шаг:**
+   \[
+   -2 \sin^2 x - \sqrt{3} \sin x + 3 = 0
+   \]
+   Правильный. Это преобразование корректно.
+
+5. **Пятый шаг:**
+   \[
+   2 \sin^2 x + \sqrt{3} \sin x - 3 = 0
+   \]
+   Правильный. Это преобразование корректно.
+
+6. **Шестой шаг:**
+   \[
+   \text{заменя } \sin x = t, t \in [-1; 1]
+   \]
+   Правильный. Это замена переменной корректна.
+
+7. **Седьмой шаг:**
+   \[
+   t^2 + \sqrt{3} t - 3 = 0
+   \]
+   Правильный. Это преобразование корректно.
+
+8. **Восьмой шаг:**
+   \[
+   D = 3 - 4 \cdot 2 \cdot (-3) = 3 + 24 = 27 = (3\sqrt{3})^2
+   \]
+   Правильный. Это вычисление дискриминанта корректно.
+
+9. **Девятый шаг:**
+   \[
+   t_1 = \frac{-\sqrt{3} + 3\sqrt{3}}{4} = \frac{2\sqrt{3}}{4} = \frac{\sqrt{3}}{2} \quad ; \quad t_2 = \frac{-\sqrt{3} - 3\sqrt{3}}{4} = \frac{-4\sqrt{3}}{4} = -\sqrt{3}
+   \]
+   Правильный. Это решение квадратного уравнения корректно.
+
+10. **Десятый шаг:**
+    \[
+    \sin x = \frac{\sqrt{3}}{2} \quad ; \quad \sin x = -\sqrt{3} \quad ; \quad -\sqrt{3} \notin [-1; 1]
+    \]
+    Правильный. Это решение уравнения синуса корректно.
+
+11. **Окончательный шаг:**
+    \[
+    x = (-1)^k \frac{\pi}{3} + \pi k \quad , \quad k \in \mathbb{Z}
+    \]
+    Правильный. Это решение в общем виде корректно.
+
+### Заключение:
+Решение ученика верно.
+
+```json
+{""verdict"": ""correct"", ""error_step"": null}
+```"
+43,correct,correct,,,"```latex
+\text{a) Решите уравнение}
+2\sin^3 x = \sqrt{2} \cos^2 x + 2\sin x.
+
+\text{Решение:}
+2\sin x \cdot (1 - \cos^2 x) - \sqrt{2} \cos^2 x - 2\sin x = 0;
+2\sin x - 2\sin x \cdot \cos^2 x - \sqrt{2} \cos^2 x - 2\sin x = 0;
+2\sin x \cdot \cos^2 x + \sqrt{2} \cos^2 x = 0;
+\cos^2 x \cdot (2\sin x + \sqrt{2}) = 0.
+
+\text{Значит,} \cos x = 0, \text{откуда} x = \frac{\pi}{2} + \pi k, k \in \mathbb{Z}, \text{или} \sin x = -\frac{\sqrt{2}}{2}, \text{откуда} x = -\frac{\pi}{4} + 2\pi n, n \in \mathbb{Z}, \text{или} x = -\frac{3\pi}{4} + 2\pi m, m \in \mathbb{Z}.
+```
+
+ЭТАП 2. Проверка решения шаг за шагом:
+
+1. **Первый шаг**: 
+   \[
+   2\sin^3 x = \sqrt{2} \cos^2 x + 2\sin x
+   \]
+   \[
+   2\sin x \cdot (1 - \cos^2 x) - \sqrt{2} \cos^2 x - 2\sin x = 0
+   \]
+   Правильный шаг. Ученик правильно переписал уравнение и начал преобразование.
+
+2. **Второй шаг**:
+   \[
+   2\sin x - 2\sin x \cdot \cos^2 x - \sqrt{2} \cos^2 x - 2\sin x = 0
+   \]
+   Правильный шаг. Ученик правильно раскрыл скобки и упростил выражение.
+
+3. **Третий шаг**:
+   \[
+   2\sin x \cdot \cos^2 x + \sqrt{2} \cos^2 x = 0
+   \]
+   Правильный шаг. Ученик правильно переставил слагаемые и упростил выражение.
+
+4. **Четвертый шаг**:
+   \[
+   \cos^2 x \cdot (2\sin x + \sqrt{2}) = 0
+   \]
+   Правильный шаг. Ученик правильно вынес множитель за скобки.
+
+5. **Пятый шаг**:
+   \[
+   \cos x = 0, \text{откуда} x = \frac{\pi}{2} + \pi k, k \in \mathbb{Z}, \text{или} \sin x = -\frac{\sqrt{2}}{2}, \text{откуда} x = -\frac{\pi}{4} + 2\pi n, n \in \mathbb{Z}, \text{или} x = -\frac{3\pi}{4} + 2\pi m, m \in \mathbb{Z}
+   \]
+   Правильный шаг. Ученик правильно разложил на множители и нашел корни.
+
+Все шаги ученика верны. Корни, найденные учеником, совпадают с эталонными.
+
+```json
+{""verdict"": ""correct"", ""error_step"": null}
+```"
+44,correct,incorrect,,2.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+45,correct,correct,,,"```latex
+\text{а) Решите уравнение}
+\sin x \cdot \cos 2x + \sqrt{2} \cos^2 x + \sin x = 0.
+
+2 \sin x \cdot \cos^2 x - \sin x + \sqrt{2} \cos^2 x + \sin x = 0;
+2 \sin x \cdot \cos^2 x + \sqrt{2} \cos^2 x = 0;
+\cos^2 x \cdot \left(2 \sin x + \sqrt{2}\right) = 0.
+
+\text{Значит,} \cos x = 0, \text{откуда} x = \frac{\pi}{2} + \pi k, k \in \mathbb{Z}, \text{или} \sin x = -\frac{\sqrt{2}}{2}, \text{откуда} x = -\frac{\pi}{4} + 2 \pi n, n \in \mathbb{Z}, \text{или} x = -\frac{3 \pi}{4} + 2 \pi m, m \in \mathbb{Z}.
+```
+
+### Шаги проверки решения:
+
+1. **Первый шаг:**
+   \[
+   \sin x \cdot \cos 2x + \sqrt{2} \cos^2 x + \sin x = 0
+   \]
+   \[
+   2 \sin x \cdot \cos^2 x - \sin x + \sqrt{2} \cos^2 x + \sin x = 0
+   \]
+   \[
+   2 \sin x \cdot \cos^2 x + \sqrt{2} \cos^2 x = 0
+   \]
+   \[
+   \cos^2 x \cdot \left(2 \sin x + \sqrt{2}\right) = 0
+   \]
+   **Этап 1:**
+   - **Корректно.**
+
+2. **Второй шаг:**
+   \[
+   \cos^2 x \cdot \left(2 \sin x + \sqrt{2}\right) = 0
+   \]
+   \[
+   \cos x = 0 \quad \text{или} \quad 2 \sin x + \sqrt{2} = 0
+   \]
+   \[
+   \cos x = 0 \quad \text{или} \quad \sin x = -\frac{\sqrt{2}}{2}
+   \]
+   **Этап 2:**
+   - **Корректно.**
+
+3. **Третий шаг:**
+   \[
+   \cos x = 0 \quad \text{откуда} \quad x = \frac{\pi}{2} + \pi k, k \in \mathbb{Z}
+   \]
+   \[
+   \sin x = -\frac{\sqrt{2}}{2} \quad \text{откуда} \quad x = -\frac{\pi}{4} + 2 \pi n, n \in \mathbb{Z}
+   \]
+   \[
+   x = -\frac{3 \pi}{4} + 2 \pi m, m \in \mathbb{Z}
+   \]
+   **Этап 3:**
+   - **Корректно.**
+
+### Заключение:
+```json
+{""verdict"": ""correct"", ""error_step"": null}
+```"
+46,correct,incorrect,,2.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+47,correct,incorrect,,1.0,"```latex
+\textbf{a)} Решите уравнение \(\cos 2x + 2 = \sqrt{3} \cos\left(\frac{3\pi}{2} - x\right)\).
+
+\begin{align*}
+1 - 2\sin^2 x + \sqrt{3} \sin x + 2 &= 0; \\
+(2\sin x + \sqrt{3})(\sin x - \sqrt{3}) &= 0.
+\end{align*}
+
+Значит, \(\sin x = -\frac{\sqrt{3}}{2}\), откуда \(x = -\frac{\pi}{3} + 2\pi n\), \(n \in \mathbb{Z}\), или \(x = -\frac{2\pi}{3} + 2\pi m\), \(m \in \mathbb{Z}\).
+
+Уравнение \(\sin x = \sqrt{3}\) корней не имеет.
+```
+
+### Шаги проверки решения:
+
+1. **Перевод уравнения:**
+   \[
+   \cos 2x + 2 = \sqrt{3} \cos\left(\frac{3\pi}{2} - x\right)
+   \]
+   Используем формулу \(\cos(2x) = 1 - 2\sin^2 x\) и \(\cos\left(\frac{3\pi}{2} - x\right) = -\sin x\):
+   \[
+   1 - 2\sin^2 x + 2 = \sqrt{3}(-\sin x)
+   \]
+   \[
+   1 - 2\sin^2 x + 2 = -\sqrt{3} \sin x
+   \]
+   \[
+   1 - 2\sin^2 x + \sqrt{3} \sin x + 2 = 0
+   \]
+   \[
+   -2\sin^2 x + \sqrt{3} \sin x + 3 = 0
+   \]
+   \[
+   2\sin^2 x - \sqrt{3} \sin x - 3 = 0
+   \]
+
+2. **Решение квадратного уравнения:**
+   \[
+   (2\sin x + \sqrt{3})(\sin x - \sqrt{3}) = 0
+   \]
+   Получаем два уравнения:
+   \[
+   2\sin x + \sqrt{3} = 0 \quad \text{или} \quad \sin x - \sqrt{3} = 0
+   \]
+
+3. **Решение \(\sin x = -\frac{\sqrt{3}}{2}\):**
+   \[
+   x = -\frac{\pi}{3} + 2\pi n, \quad n \in \mathbb{Z}
+   \]
+   \[
+   x = -\frac{2\pi}{3} + 2\pi m, \quad m \in \mathbb{Z}
+   \]
+
+4. **Решение \(\sin x = \sqrt{3}\):**
+   Уравнение \(\sin x = \sqrt{3}\) не имеет решений, так как \(\sin x\) не может быть больше 1.
+
+### Заключение:
+Решение ученика содержит ошибку в шаге 1, где вместо \(\cos\left(\frac{3\pi}{2} - x\right) = -\sin x\) ученик написал \(\cos\left(\frac{3\pi}{2} - x\right) = \sin x\). Это привело к неверному уравнению и последующим ошибкам.
+
+```json
+{""verdict"": ""incorrect"", ""error_step"": 1}
+```"
+48,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+49,correct,incorrect,,2.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+50,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+51,correct,incorrect,,2.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+52,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+53,correct,incorrect,,5.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 5
+}
+```"
+54,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+55,incorrect,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+56,correct,incorrect,,6.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 6
+}
+```"
+57,correct,incorrect,,4.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+58,correct,incorrect,,2.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+59,incorrect,incorrect,,4.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+60,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+61,correct,correct,,,"```latex
+\textbf{(a)} Решите уравнение
+\[ 2\sin^3 x = \sqrt{2} \cos^2 x + 2\sin x. \]
+
+\begin{align*}
+2\sin x \left(1 - \cos^2 x\right) - \sqrt{2} \cos^2 x - 2\sin x &= 0; \\
+2\sin x - 2\sin x \cos^2 x - \sqrt{2} \cos^2 x - 2\sin x &= 0; \\
+2\sin x \cos^2 x + \sqrt{2} \cos^2 x &= 0; \\
+\cos^2 x \left(2\sin x + \sqrt{2}\right) &= 0.
+\end{align*}
+
+Значит, $\cos x = 0$, откуда $x = \frac{\pi}{2} + \pi k$, $k \in \mathbb{Z}$, или $\sin x = -\frac{\sqrt{2}}{2}$, откуда $x = -\frac{\pi}{4} + 2\pi n$, $n \in \mathbb{Z}$, или $x = -\frac{3\pi}{4} + 2\pi m$, $m \in \mathbb{Z}$.
+```
+
+ЭТАП 2. Проверка решения шаг за шагом:
+
+1. **Первый шаг**: Уравнение $2\sin^3 x = \sqrt{2} \cos^2 x + 2\sin x$ преобразуется в $2\sin x \left(1 - \cos^2 x\right) - \sqrt{2} \cos^2 x - 2\sin x = 0$. Это верно, так как $1 - \cos^2 x = \sin^2 x$.
+2. **Второй шаг**: Преобразование $2\sin x - 2\sin x \cos^2 x - \sqrt{2} \cos^2 x - 2\sin x = 0$ до $2\sin x \cos^2 x + \sqrt{2} \cos^2 x = 0$ — это верно, так как $-2\sin x$ и $-2\sin x$ сокращаются.
+3. **Третий шаг**: Преобразование $2\sin x \cos^2 x + \sqrt{2} \cos^2 x = 0$ до $\cos^2 x \left(2\sin x + \sqrt{2}\right) = 0$ — это верно, так как $\cos^2 x$ и $\cos^2 x$ сокращаются.
+4. **Четвертый шаг**: Решение $\cos^2 x \left(2\sin x + \sqrt{2}\right) = 0$ дает $\cos x = 0$ или $2\sin x + \sqrt{2} = 0$. Это верно, так как $\cos x = 0$ и $\sin x = -\frac{\sqrt{2}}{2}$.
+
+Все шаги верны, решение ученика соответствует эталону.
+
+```json
+{""verdict"": ""correct"", ""error_step"": null}
+```"
+62,correct,incorrect,,3.0,"```latex
+\textbf{a) Решите уравнение}
+\[ 2 + 2\cos(\pi - 2x) + \sqrt{8}\sin x = \sqrt{6} + \sqrt{12}\sin x. \]
+
+\textbf{Решение:}
+\[ 2 - 2\cos 2x + 2\sqrt{2}\sin x = \sqrt{6} + 2\sqrt{3}\sin x; \]
+\[ 2 - 2\left(1 - 2\sin^2 x\right) + 2\sqrt{2}\sin x - 2\sqrt{3}\sin x - \sqrt{6} = 0; \]
+\[ 4\sin^2 x - 2\left(\sqrt{3} - \sqrt{2}\right)\sin x - \sqrt{6} = 0; \]
+\[ \left(2\sin x - \sqrt{3}\right)\left(2\sin x + \sqrt{2}\right) = 0. \]
+
+Значит, $\sin x = \frac{\sqrt{3}}{2}$, откуда $x = \frac{\pi}{3} + 2\pi k$, $k \in \mathbb{Z}$, или $x = \frac{2\pi}{3} + 2\pi l$, $l \in \mathbb{Z}$, или $\sin x = -\frac{\sqrt{2}}{2}$, откуда $x = -\frac{\pi}{4} + 2\pi m$, $m \in \mathbb{Z}$, или $x = -\frac{3\pi}{4} + 2\pi n$, $n \in \mathbb{Z}$.
+```
+
+### Шаги проверки решения:
+
+1. **Первый шаг:**
+   \[ 2 + 2\cos(\pi - 2x) + \sqrt{8}\sin x = \sqrt{6} + \sqrt{12}\sin x. \]
+   \[ 2 - 2\cos 2x + 2\sqrt{2}\sin x = \sqrt{6} + 2\sqrt{3}\sin x. \]
+   **Комментарий:** Ученик правильно переписал уравнение, заменив $\cos(\pi - 2x)$ на $-2\cos 2x$ и $\sqrt{8}$ на $2\sqrt{2}$.
+
+2. **Второй шаг:**
+   \[ 2 - 2\cos 2x + 2\sqrt{2}\sin x = \sqrt{6} + 2\sqrt{3}\sin x. \]
+   \[ 2 - 2\left(1 - 2\sin^2 x\right) + 2\sqrt{2}\sin x - 2\sqrt{3}\sin x - \sqrt{6} = 0. \]
+   **Комментарий:** Ученик правильно преобразовал $\cos 2x$ с использованием формулы $\cos 2x = 1 - 2\sin^2 x$.
+
+3. **Третий шаг:**
+   \[ 4\sin^2 x - 2\left(\sqrt{3} - \sqrt{2}\right)\sin x - \sqrt{6} = 0. \]
+   **Комментарий:** Ученик правильно преобразовал уравнение, но допустил ошибку при раскрытии скобок. Скорректно должно быть:
+   \[ 4\sin^2 x - 2\sqrt{3}\sin x + 2\sqrt{2}\sin x - \sqrt{6} = 0. \]
+
+4. **Четвертый шаг:**
+   \[ \left(2\sin x - \sqrt{3}\right)\left(2\sin x + \sqrt{2}\right) = 0. \]
+   **Комментарий:** Ученик правильно разложил квадратное уравнение на множители, но допустил ошибку при раскрытии скобок в предыдущем шаге.
+
+5. **Пятый шаг:**
+   \[ \sin x = \frac{\sqrt{3}}{2}, \]
+   откуда $x = \frac{\pi}{3} + 2\pi k$, $k \in \mathbb{Z}$, или $x = \frac{2\pi}{3} + 2\pi l$, $l \in \mathbb{Z}$, или $\sin x = -\frac{\sqrt{2}}{2}$, откуда $x = -\frac{\pi}{4} + 2\pi m$, $m \in \mathbb{Z}$, или $x = -\frac{3\pi}{4} + 2\pi n$, $n \in \mathbb{Z}$.
+   **Комментарий:** Ученик правильно нашел корни, но допустил ошибку при записи решений для $\sin x = -\frac{\sqrt{2}}{2}$.
+
+### Заключение:
+Ученик допустил ошибки на шагах 3 и 5. В результате решения не было полностью корректно.
+
+```json
+{""verdict"": ""incorrect"", ""error_step"": 3}
+```"
+63,correct,incorrect,,2.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+64,correct,incorrect,,2.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+65,correct,incorrect,,2.0,"```latex
+\text{а) Решите уравнение}
+\sin x \cdot \cos 2x + \sqrt{2} \cos^2 x + \sin x = 0.
+
+2 \sin x \cdot \cos^2 x - \sin x + \sqrt{2} \cos^2 x + \sin x = 0; \quad 2 \sin x \cdot \cos^2 x + \sqrt{2} \cos^2 x = 0;
+\cos^2 x \cdot \left(2 \sin x + \sqrt{2}\right) = 0.
+
+\text{Значит,} \cos x = 0, \text{откуда} \quad x = \frac{\pi}{2} + \pi k, \quad k \in \mathbb{Z}, \text{или} \sin x = -\frac{\sqrt{2}}{2}, \text{откуда} \quad x = -\frac{\pi}{4} + 2\pi n, \quad n \in \mathbb{Z},
+\text{или} \quad x = -\frac{3\pi}{4} + 2\pi m, \quad m \in \mathbb{Z}.
+```
+
+### Шаги проверки решения:
+
+1. **Первый шаг:**
+   \[
+   \sin x \cdot \cos 2x + \sqrt{2} \cos^2 x + \sin x = 0
+   \]
+   Ученик правильно переписал уравнение.
+
+2. **Второй шаг:**
+   \[
+   2 \sin x \cdot \cos^2 x - \sin x + \sqrt{2} \cos^2 x + \sin x = 0
+   \]
+   Ученик правильно переписал уравнение, но при этом убрал знак минус перед \(\sin x\), что привело к ошибке. Ошибочный шаг — 2.
+
+3. **Третий шаг:**
+   \[
+   2 \sin x \cdot \cos^2 x + \sqrt{2} \cos^2 x = 0
+   \]
+   Ученик правильно переписал уравнение, но при этом убрал знак минус перед \(\sin x\), что привело к ошибке. Ошибочный шаг — 2.
+
+4. **Четвертый шаг:**
+   \[
+   \cos^2 x \cdot \left(2 \sin x + \sqrt{2}\right) = 0
+   \]
+   Ученик правильно переписал уравнение, но при этом убрал знак минус перед \(\sin x\), что привело к ошибке. Ошибочный шаг — 2.
+
+5. **Пятый шаг:**
+   \[
+   \cos x = 0, \quad x = \frac{\pi}{2} + \pi k, \quad k \in \mathbb{Z}
+   \]
+   Ученик правильно переписал уравнение, но при этом убрал знак минус перед \(\sin x\), что привело к ошибке. Ошибочный шаг — 2.
+
+6. **Шестой шаг:**
+   \[
+   \sin x = -\frac{\sqrt{2}}{2}, \quad x = -\frac{\pi}{4} + 2\pi n, \quad n \in \mathbb{Z}
+   \]
+   Ученик правильно переписал уравнение, но при этом убрал знак минус перед \(\sin x\), что привело к ошибке. Ошибочный шаг — 2.
+
+7. **Седьмой шаг:**
+   \[
+   x = -\frac{3\pi}{4} + 2\pi m, \quad m \in \mathbb{Z}
+   \]
+   Ученик правильно переписал уравнение, но при этом убрал знак минус перед \(\sin x\), что привело к ошибке. Ошибочный шаг — 2.
+
+### Заключение:
+```json
+{""verdict"": ""incorrect"", ""error_step"": 2}
+```"
+66,correct,incorrect,,3,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 3
+}
+```"
+67,correct,incorrect,,3,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 3
+}
+```"
+68,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+69,correct,incorrect,,3,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 3
+}
+```"
+70,incorrect,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+71,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+72,correct,incorrect,,2,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+73,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+74,incorrect,incorrect,,3,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 3
+}
+```"
+75,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+76,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+77,correct,incorrect,,7,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 7
+}
+```"
+78,incorrect,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+79,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+80,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+81,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+82,incorrect,incorrect,,6,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 6
+}
+```"
+83,incorrect,incorrect,,6,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 6
+}
+```"
+84,correct,incorrect,,3,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 3
+}
+```"
+85,correct,incorrect,,6,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 6
+}
+```"
+86,correct,incorrect,,5,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 5
+}
+```"
+87,correct,incorrect,,2,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+88,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+89,incorrect,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+90,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+91,correct,incorrect,,3,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 3
+}
+```"
+92,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+93,incorrect,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+94,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+95,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+96,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+98,correct,incorrect,,5,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 5
+}
+```"
+99,correct,incorrect,,5.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 5
+}
+```"
+100,correct,incorrect,,7.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 7
+}
+```"
+101,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+102,correct,incorrect,,6.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 6
+}
+```"
+103,correct,incorrect,,5.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 5
+}
+```"
+104,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+105,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+106,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+107,incorrect,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+108,correct,correct,,,"```latex
+\begin{aligned}
+&5^{2\log_{2}^{2}(\sin x)} = \frac{5}{5^{\log_{2}(\sin x)}} \\
+&5^{2\log_{2}^{2}(\sin x) + \log_{2}(\sin x)} = 5 \\
+&2\log_{2}^{2}(\sin x) + \log_{2}(\sin x) = 1 \\
+&2(\log_{2}(\sin x))^{2} + \log_{2}(\sin x) = 1 \\
+&\text{Замена: } t = \log_{2}(\sin x) \\
+&2t^{2} + t - 1 = 0 \\
+&D = 1 - 4 \cdot 2 \cdot (-1) = 9 \\
+&t_{1} = \frac{-1 - 3}{4} = -1 \\
+&t_{2} = \frac{-1 + 3}{4} = \frac{1}{2} \\
+&\log_{2}(\sin x) = -1 \quad \text{или} \quad \log_{2}(\sin x) = \frac{1}{2} \\
+&\log_{2}(\sin x) = -\log_{2}2 \\
+&\log_{2}(\sin x) = \log_{2}2^{-1} \\
+&\log_{2}(\sin x) = \frac{1}{2} \cdot \log_{2}2 \\
+&\log_{2}(\sin x) = \log_{2}\sqrt{2} \\
+&\sin x = \frac{1}{2} \quad \text{или} \quad \sin x = \sqrt{2} \\
+&x = \frac{\pi}{6} + 2\pi k, k \in \mathbb{Z} \\
+&x = \frac{5\pi}{6} + 2\pi k, k \in \mathbb{Z} \\
+&\text{Общий: } \frac{\pi}{6} + 2\pi k, \frac{5\pi}{6} + 2\pi k, k \in \mathbb{Z}.
+\end{aligned}
+```
+
+### Шаги проверки решения:
+
+1. **Первый шаг**: Уравнение $5^{2\log_{2}^{2}(\sin x)} = \frac{5}{5^{\log_{2}(\sin x)}}$ преобразуется к виду $5^{2\log_{2}^{2}(\sin x) + \log_{2}(\sin x)} = 5$. Это верно.
+2. **Второй шаг**: $2\log_{2}^{2}(\sin x) + \log_{2}(\sin x) = 1$ — это верное преобразование.
+3. **Третий шаг**: $2(\log_{2}(\sin x))^{2} + \log_{2}(\sin x) = 1$ — это верное преобразование.
+4. **Четвертый шаг**: Замена $t = \log_{2}(\sin x)$ — это верная замена.
+5. **Пятый шаг**: $2t^{2} + t - 1 = 0$ — это верное преобразование.
+6. **Шестой шаг**: $D = 1 - 4 \cdot 2 \cdot (-1) = 9$ — это верное вычисление дискриминанта.
+7. **Седьмой шаг**: $t_{1} = \frac{-1 - 3}{4} = -1$ — это верное вычисление корня.
+8. **Восьмой шаг**: $t_{2} = \frac{-1 + 3}{4} = \frac{1}{2}$ — это верное вычисление корня.
+9. **Девятый шаг**: $\log_{2}(\sin x) = -1$ и $\log_{2}(\sin x) = \frac{1}{2}$ — это верные преобразования.
+10. **Десятый шаг**: $\log_{2}(\sin x) = -\log_{2}2$ и $\log_{2}(\sin x) = \log_{2}2^{-1}$ — это верные преобразования.
+11. **Одиннадцатый шаг**: $\log_{2}(\sin x) = \frac{1}{2} \cdot \log_{2}2$ и $\log_{2}(\sin x) = \log_{2}\sqrt{2}$ — это верные преобразования.
+12. **Двенадцатый шаг**: $\sin x = \frac{1}{2}$ и $\sin x = \sqrt{2}$ — это верные преобразования.
+13. **Тринадцатый шаг**: $x = \frac{\pi}{6} + 2\pi k, k \in \mathbb{Z}$ и $x = \frac{5\pi}{6} + 2\pi k, k \in \mathbb{Z}$ — это верные решения.
+14. **Четырнадцатый шаг**: Общий ответ $\frac{\pi}{6} + 2\pi k, \frac{5\pi}{6} + 2\pi k, k \in \mathbb{Z}$ — это верный общий ответ.
+
+### Вывод:
+Решение ученика верное.
+
+```json
+{""verdict"": ""correct"", ""error_step"": null}
+```"
+109,correct,incorrect,,7.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 7
+}
+```"
+110,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+111,correct,incorrect,,3.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 3
+}
+```"
+112,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+113,incorrect,incorrect,,3.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 3
+}
+```"
+114,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+115,correct,incorrect,,2.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+116,incorrect,incorrect,,2.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+117,incorrect,incorrect,,3.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 3
+}
+```"
+118,incorrect,incorrect,,4.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+119,correct,incorrect,,4.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+120,correct,incorrect,,4.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+121,correct,incorrect,,7.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 7
+}
+```"
+122,incorrect,incorrect,,10.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 10
+}
+```"
+123,incorrect,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+124,correct,incorrect,,4.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+125,correct,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+126,incorrect,incorrect,,1.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+127,correct,incorrect,,6.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 6
+}
+```"
+128,correct,incorrect,,5.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 5
+}
+```"
+129,incorrect,incorrect,,5.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 5
+}
+```"
+130,correct,incorrect,,4.0,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+131,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+132,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+133,correct,incorrect,,5,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 5
+}
+```"
+134,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+135,correct,incorrect,,5,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 5
+}
+```"
+136,correct,incorrect,,3,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 3
+}
+```"
+137,correct,incorrect,,5,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 5
+}
+```"
+138,correct,incorrect,,5,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 5
+}
+```"
+139,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+140,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+141,correct,incorrect,,6,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 6
+}
+```"
+142,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+143,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+144,correct,incorrect,,3,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 3
+}
+```"
+145,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+146,correct,incorrect,,3,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 3
+}
+```"
+147,correct,incorrect,,5,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 5
+}
+```"
+148,incorrect,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+149,correct,incorrect,,3,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 3
+}
+```"
+150,correct,incorrect,,6,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 6
+}
+```"
+151,correct,incorrect,,5,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 5
+}
+```"
+152,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+153,correct,incorrect,,5,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 5
+}
+```"
+154,correct,incorrect,,6,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 6
+}
+```"
+155,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+156,correct,incorrect,,5,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 5
+}
+```"
+157,correct,incorrect,,2,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+158,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+159,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+160,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+161,correct,incorrect,,5,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 5
+}
+```"
+162,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+163,correct,incorrect,,2,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+164,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+165,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+166,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+167,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+168,correct,incorrect,,2,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+169,correct,incorrect,,6,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 6
+}
+```"
+170,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+171,correct,incorrect,,7,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 7
+}
+```"
+172,incorrect,incorrect,,6,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 6
+}
+```"
+173,correct,incorrect,,2,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+174,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+176,correct,incorrect,,5,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 5
+}
+```"
+177,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+178,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+179,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+180,correct,incorrect,,6,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 6
+}
+```"
+181,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+182,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+183,incorrect,incorrect,,6,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 6
+}
+```"
+184,correct,incorrect,,5,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 5
+}
+```"
+185,incorrect,incorrect,,3,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 3
+}
+```"
+186,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+187,correct,incorrect,,3,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 3
+}
+```"
+188,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+189,correct,incorrect,,2,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+190,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+191,correct,incorrect,,6,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 6
+}
+```"
+192,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"
+193,correct,incorrect,,3,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 3
+}
+```"
+194,correct,incorrect,,6,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 6
+}
+```"
+195,correct,incorrect,,2,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+196,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+197,correct,incorrect,,1,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 1
+}
+```"
+198,correct,incorrect,,3,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 3
+}
+```"
+199,correct,incorrect,,2,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 2
+}
+```"
+200,correct,incorrect,,4,"```json
+{
+  ""verdict"": ""incorrect"",
+  ""error_step"": 4
+}
+```"

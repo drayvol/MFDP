@@ -1,0 +1,201 @@
+﻿image,equation,answer,ground_truth,sympy_score,needs_llm,solver_method,sympy_errors
+1.png,\cos 2x + 2 = \sqrt{3} \cos \left(\frac{3\pi}{2} - x\right),"x = -\frac{\pi}{3} + 2\pi k, x = \frac{4\pi}{3} + 2\pi n, k, n",1,1,False,numeric,
+2.png,\cos 2x + 2 = \sqrt{3} \cos \left(\frac{3\pi}{2} - x\right),"x = (-1)^n \cdot (-\frac{\pi}{3}) + \pi n, n",1,-1,True,numeric,[тригонометрия] ни один эталонный корень не удовлетворяет уравнению
+3.png,\cos 2x + 2 = \sqrt{3} \cos(\frac{3\pi}{2} - x),"x = (-1)^k \frac{\pi}{2} + \pi k, k",0,0,False,numeric,[преобразование] корень x=-2.0944 не удовлетворяет шагу; [преобразование] корень x=-2.0944 не удовлетворяет шагу
+4.png,9^{81^{\cos x}} - 28 \cdot 9^{\cos x} + 30 = 0,"x = \pm \frac{\pi}{3} + 2\pi k, x = \pi + 2\pi n",1,-1,True,failed,
+5.png,9 \cdot 81^{\cos x} - 28 \cdot 9^{\cos x} + 3 = 0,"x = \pi + 2\pi k, x = \pm \frac{\pi}{3} + 2\pi k, k",1,1,False,numeric,
+6.png,9 \cdot 81^{\cos x} - 28 \cdot 9^{\cos x} + 3 = 0,"x = \pi + \pi d, x = \pm \frac{\pi}{3} + 2\pi n",0,0,False,numeric,"[тригонометрия] формула даёт лишние корни: [0.0, 6.2832]; [преобразование] корень x=-3.1416 не удовлетворяет шагу; [преобразование] корень x=-3.1416 не удовлетворяет шагу"
+7.png,2\log_{4}(4\sin x) - 5\log_{4}(4\sin x) + 2 = 0,"x = \frac{\pi}{6} + 2\pi k, \frac{\pi}{2} + 2\pi k, k",0,0,False,symbolic,"[уравнение] после обратной замены корень x=-5.6017 не удовлетворяет уравнению; [вычисление] арифметическая ошибка: t_{2} = \frac{5 + 3}{4} = 1; [преобразование] корень x=-5.6017 не удовлетворяет шагу; [преобразование] корень x=-5.6017 не удовлетворяет шагу; [преобразование] корень x=-5.6017 не удовлетворяет шагу; [преобразование] корень x=-5.6017 не удовлетворяет шагу; [преобразование] корень x=-5.6017 не удовлетворяет шагу; [преобразование] корень x=-5.6017 не удовлетворяет шагу; [тригонометрия] формула даёт лишние корни: [-4.7124, 1.5708, 7.854]"
+8.png,2\log_{4}^{2}(4\sin x) - 5\log_{4}(4\sin x) + 2 = 0,"x = \frac{\pi}{2} + 2\pi n, n",0,-1,True,failed,
+9.png,2\log_{4}^{2}(4\sin x) - 5\log_{4}(4\sin x) + 2 = 0,"x = \frac{\pi}{6} + 2\pi n, x = \frac{5\pi}{6} + 2\pi n",1,-1,True,failed,
+10.png,nan,nan,0,-1,True,failed,
+11.png,"\cos 2x + 0,5 = \cos^2 x","\pm \frac{\pi}{4} + \pi k, k",1,1,False,symbolic,
+12.png,"\cos 2x + 0,5 = \cos^2 x","x = \pm \frac{\pi}{4} + 2\pi k, x = \pm \frac{3\pi}{4} + 2\pi k, k",1,1,False,symbolic,
+13.png,2\sin\left(x + \frac{\pi}{3}\right) + \cos 2x = \sqrt{3} \cos x + 1,"x = \pi k, x = \frac{\pi}{6} + 2\pi n, x = \frac{5\pi}{6} + 2\pi m, k, n, m",1,1,False,symbolic,
+14.png,\cos 2x + 2 = \sqrt{3} \cos\left(\frac{3\pi}{2} - x\right),"x = -\frac{\pi}{3} + 2\pi n, x = -\frac{2\pi}{3} + 2\pi m, n, m",1,1,False,numeric,
+15.png,"\cos 2x + 0,5 = \cos^2 x","x = \pm \frac{\pi}{4} + 2\pi k, x = \pm \frac{3\pi}{4} + 2\pi k",1,1,False,symbolic,
+16.png,2\log_{4}^{2}(4\sin x) - 5\log_{4}(4\sin x) + 2 = 0,"x = \frac{\pi}{6} + 2\pi n, x = \frac{5\pi}{6} + 2\pi m, n, m",1,-1,True,failed,
+17.png,9 \cdot 81^{\cos x} - 28 \cdot 9^{\cos x} + 3 = 0,"x = \pi + 2\pi k, x = \pm \frac{\pi}{3} + 2\pi n",1,1,False,numeric,
+18.png,2\sin\left(x + \frac{\pi}{3}\right) + \cos 2x = \sqrt{3} \cos x + 1,"x = \pi k, x = \frac{\pi}{6} + 2\pi n, x = \frac{5\pi}{6} + 2\pi m, k, n, m",1,1,False,symbolic,
+19.png,2\cos^2 x + 3\sin(-x) - 3 = 0,"x = -\frac{\pi}{2} + 2\pi k, x = -\frac{\pi}{6} + 2\pi n, x = -\frac{5\pi}{6} + 2\pi m",1,1,False,symbolic,
+20.png,\cos 2x + 2 = \sqrt{3} \cos\left(\frac{3\pi}{2} - x\right),"x = -\frac{\pi}{3} + 2\pi n, n",1,0,False,numeric,[уравнение] ни один эталонный корень не удовлетворяет уравнению
+21.png,2\cos^2 x + 3\sin(-x) - 3 = 0,"x = -\frac{\pi}{6} + 2\pi k, x = -\frac{5\pi}{6} + 2\pi k, x = -\frac{\pi}{2} + 2\pi n",1,1,False,symbolic,
+22.png,2\cos^2 x + 3\sin(-x) - 3 = 0,"\begin{cases} x = \frac{3\pi}{2} + 2\pi n \\ x = -\frac{\pi}{6} + 2\pi n \\ x = -\frac{5\pi}{6} + 2\pi n \end{cases}, n",1,-1,True,symbolic,
+23.png,2\cos^2 x + 3\sin x - 3 = 0,"x = -\frac{\pi}{2} + 2\pi n, x = (-1)^{k+1} \frac{\pi}{6} + \pi k, n, k",1,0,False,symbolic,[преобразование] корень x=-5.7596 не удовлетворяет шагу; [преобразование] корень x=-5.7596 не удовлетворяет шагу; [преобразование] корень x=-5.7596 не удовлетворяет шагу
+24.png,\cos 2x + 2 = \sqrt{3} \cos \left(\frac{3\pi}{2} - x\right),"x = -\frac{\pi}{3} + 2\pi k, x = \frac{4\pi}{3} + 2\pi k, k",1,1,False,numeric,
+25.png,\cos 2x + 2 = \sqrt{3} \cos \left(\frac{3\pi}{2} - x\right),"x = (-1)^n \cdot (-\frac{\pi}{3}) + \pi n, n",1,-1,True,numeric,[тригонометрия] ни один эталонный корень не удовлетворяет уравнению
+26.png,\cos 2x + 2 = \sqrt{3} \cos\left(\frac{3\pi}{2} - x\right),"x = (-1)^k \frac{\pi}{3} + \pi k, k",0,0,False,numeric,[преобразование] корень x=-2.0944 не удовлетворяет шагу; [преобразование] корень x=-2.0944 не удовлетворяет шагу; [тригонометрия] ни один эталонный корень не удовлетворяет уравнению
+27.png,9^{81^{\cos x}} - 28 \cdot 9^{\cos x} + 30 = 0,"x = \pi + 2\pi n, x = \pm \frac{\pi}{3} + 2\pi k, n, k",1,-1,True,failed,
+28.png,9 \cdot 81^{\cos x} - 28 \cdot 9^{\cos x} + 3 = 0,"x = \pm \frac{\pi}{3} + 2\pi k, k",1,0,False,numeric,
+29.png,9 \cdot 81^{\cos x} - 28 \cdot 9^{\cos x} + 3 = 0,"x = \pi + \pi d, x = \pm \frac{\pi}{3} + 2\pi n, d, n",0,0,False,numeric,[преобразование] корень x=-3.1416 не удовлетворяет шагу; [преобразование] корень x=-3.1416 не удовлетворяет шагу; [преобразование] корень x=-3.1416 не удовлетворяет шагу
+30.png,2\sin\left(x + \frac{\pi}{3}\right) + \cos 2x = \sqrt{3} \cos x + 1,"x = \pi k, x = \frac{\pi}{6} + 2\pi n, x = \frac{5\pi}{6} + 2\pi m, k, n, m",1,1,False,symbolic,
+31.png,\sin x \cdot \cos 2x + \sqrt{2} \cos^2 x + \sin x = 0,"x = \frac{\pi}{2} + \pi k, x = -\frac{\pi}{4} + 2\pi n, x = -\frac{3\pi}{4} + 2\pi m",1,1,False,symbolic,
+32.png,\sin 2x + 2\sin(-x) + \cos(-x) - 1 = 0,"x = 2\pi k, x = -\frac{\pi}{6} + 2\pi n, x = -\frac{5\pi}{6} + 2\pi m",1,1,False,symbolic,
+33.png,\cos 2x + 2 = \sqrt{3} \cos\left(\frac{3\pi}{2} - x\right),"x = -\frac{\pi}{3} + 2\pi n, n",1,0,False,numeric,[уравнение] ни один эталонный корень не удовлетворяет уравнению
+34.png,\sin x \cdot \cos 2x + \sqrt{2} \cos^2 x + \sin x = 0,"x = -rac{\pi}{4} + 2\pi k, x = -rac{3\pi}{4} + 2\pi l, x = rac{\pi}{2} + 2\pi n, x = -rac{\pi}{2} + 2\pi m, k,l,n,m",1,-1,True,symbolic,
+35.png,\sin x \cdot \cos 2x + \sqrt{2} \cos^2 x + \sin x = 0,"\begin{cases} x = \frac{\pi}{2} + \pi k \\ x = -\frac{\pi}{4} + 2\pi k \\ x = -\frac{3\pi}{4} + 2\pi k \end{cases}, k",1,-1,True,symbolic,
+36.png,\sin x \cdot \cos 2x + \sqrt{2} \cos^2 x + \sin x = 0,"x = \frac{\pi}{2} + \pi n, x = -\frac{\pi}{4} + 2\pi n, x = -\frac{3\pi}{4} + 2\pi n, n",1,1,False,symbolic,
+37.png,\sin 2x - 2\sin x + \cos x - 1 = 0,"x = -\frac{\pi}{6} + 2\pi k, x = -\frac{5\pi}{6} + 2\pi k, x = 2\pi k, k",1,1,False,symbolic,
+38.png,\sin 2x + 2\sin(-x) + \cos(-x) - 1 = 0,"\begin{cases} x = 2\pi n \\ x = -\frac{\pi}{6} + 2\pi k \\ x = -\frac{5\pi}{6} + 2\pi k \end{cases}, n, k",1,-1,True,symbolic,
+39.png,\sin 2x + 2\sin(-x) + \cos(-x) - 1 = 0,"\begin{cases} x_1 = 2\pi k \\ x_2 = -\frac{\pi}{6} + 2\pi m \\ x_3 = \frac{5\pi}{6} + 2\pi n \end{cases}, k, m, n",0,0,False,symbolic,"[тригонометрия] формула даёт лишние корни: [2.618, 8.9012]"
+40.png,\cos 2x + 2 = \sqrt{3} \cos \left(\frac{3\pi}{2} - x\right),"x = -\frac{\pi}{3} + 2\pi k, x = \frac{4\pi}{3} + 2\pi k, k",1,1,False,numeric,
+41.png,\cos 2x + 2 = \sqrt{3} \cos \left( \frac{3\pi}{2} - x \right),"x = (-1)^n \cdot \left( -\frac{\pi}{3} \right) + \pi n, n",1,1,False,numeric,
+42.png,\cos 2x + 2 = \sqrt{3} \cos\left(\frac{2\pi}{2} - x\right),"x = (-1)^k \frac{\pi}{3} + \pi k, k",0,-1,True,failed,
+43.png,2\sin^3 x = \sqrt{2} \cos^2 x + 2\sin x,"x = \frac{\pi}{2} + \pi k, x = -\frac{\pi}{4} + 2\pi n, k, n",1,0,False,symbolic,
+44.png,\cos 2x - \sqrt{2} \sin(x + \pi) - 1 = 0,"x = \pi k, x = \frac{\pi}{4} + 2\pi n, x = \frac{3\pi}{4} + 2\pi m, k, n, m",1,1,False,symbolic,
+45.png,\sin x \cdot \cos 2x + \sqrt{2} \cos^2 x + \sin x = 0,"x = \frac{\pi}{2} + \pi k, x = -\frac{\pi}{4} + 2\pi n, x = -\frac{3\pi}{4} + 2\pi m",1,1,False,symbolic,
+46.png,\sin 2x + 2\sin(-x) + \cos(-x) - 1 = 0,"x = 2\pi k, x = -\frac{\pi}{6} + 2\pi n, x = -\frac{5\pi}{6} + 2\pi m, k, n, m",1,1,False,symbolic,
+47.png,\cos 2x + 2 = \sqrt{3} \cos\left(\frac{3\pi}{2} - x\right),"x = -\frac{\pi}{3} + 2\pi n, \ n",1,0,False,numeric,[уравнение] ни один эталонный корень не удовлетворяет уравнению
+48.png,\cos 2x - \sqrt{2} \sin(x + \pi) = 1,"x = \pi k, x = \frac{\pi}{4} + 2\pi k, x = \frac{3\pi}{4} + 2\pi k, k",1,1,False,symbolic,
+49.png,\cos 2x - \sqrt{2} \sin(x + \pi) - 1 = 0,"x = \pi k_1, x = \frac{\pi}{4} + 2\pi k_2, x = \frac{3\pi}{4} + 2\pi k_3, k_1, k_2, k_3",1,-1,True,symbolic,
+50.png,\cos 2x - \sqrt{2} \sin(x + \frac{\pi}{4}) - 1 = 0,"x = \pi n, x = \frac{\pi}{4} + 2\pi k, x = \frac{3\pi}{4} + 2\pi l",1,0,False,numeric,"[преобразование] корень x=-3.6212 не удовлетворяет шагу; [преобразование] корень x=-3.6212 не удовлетворяет шагу; [преобразование] корень x=-3.6212 не удовлетворяет шагу; [преобразование] корень x=-3.6212 не удовлетворяет шагу; [уравнение] ни один эталонный корень не удовлетворяет уравнению; [тригонометрия] формула даёт лишние корни: [-3.1416, 0.0, 3.1416, 6.2832, 9.4248]; [уравнение] ни один эталонный корень не удовлетворяет уравнению; [тригонометрия] формула даёт лишние корни: [0.7854, 7.0686]; [тригонометрия] формула даёт лишние корни: [2.3562, 8.6394]"
+51.png,\cos 2x - \sqrt{2} \sin(x + \pi) - 1 = 0,"\begin{cases} x = \pi k \\ x = \frac{\pi}{4} + 2\pi k \\ x = \frac{3\pi}{4} + 2\pi k \end{cases}, k",1,-1,True,symbolic,
+52.png,\sin x \cdot \cos 2x + \sqrt{2} \cos^2 x + \sin x = 0,"x = \pm \frac{\pi}{2} + \pi n, x = -\frac{\pi}{4} + 2\pi n, x = -\frac{3\pi}{4} + 2\pi n",1,-1,True,symbolic,[преобразование] корень x=-2.3562 не удовлетворяет шагу; [преобразование] корень x=-4.7124 не удовлетворяет шагу; [преобразование] корень x=-4.7124 не удовлетворяет шагу
+53.png,\sin x \cdot \cos 2x + \sqrt{2} \cos^2 x + \sin x = 0,"\begin{cases} x = -\frac{\pi}{4} + 2\pi n, n \\ x = \frac{5\pi}{4} + 2\pi n, n \\ x = \frac{\pi}{2} + \pi n, n \end{cases}",1,-1,True,symbolic,
+54.png,\sin x \cdot \cos 2x + \sqrt{2} \cos^2 x + \sin x = 0,"x = \frac{\pi}{2} + \pi n, x = -\frac{\pi}{4} + 2\pi n, x = -\frac{3\pi}{4} + 2\pi n, n",1,1,False,symbolic,
+55.png,\sin x \cdot \cos 2x + \sqrt{2} \cdot \cos^2 x + \sin x = 0,"x \{ -\frac{5\pi}{4} + 2\pi k, k ; -\frac{\pi}{2} + 2\pi m, m ; -\frac{\pi}{4} + 2\pi k, k ; \frac{\pi}{2} + 2\pi n, n \}",0,0,False,symbolic,"[тригонометрия] формула даёт лишние корни: [-3.927, 2.3562, 8.6394]"
+56.png,\sin 2x + 2\sin(-x) + \cos(-x) - 1 = 0,"x = 2\pi n, x = -\frac{\pi}{6} + 2\pi k, x = -\frac{5\pi}{6} + 2\pi l",1,1,False,symbolic,
+57.png,\sin 2x + 2\sin(-x) + \cos(-x) - 1 = 0,"x = 2\pi k, x = -\frac{\pi}{6} + 2\pi n, x = -\frac{5\pi}{6} + 2\pi m, k, n, m",1,1,False,symbolic,
+58.png,\sin 2x + 2\sin(-x) + \cos(-x) - 1 = 0,"\begin{cases} x = 2\pi n \\ x = -\frac{\pi}{6} + 2\pi k \\ x = -\frac{5\pi}{6} + 2\pi k \end{cases}, n, k",1,-1,True,symbolic,
+59.png,\sin 2x + 2\sin(-x) + \cos(-x) - 1 = 0,"x = 2\pi k, x = -\frac{\pi}{6} + 2\pi m, x = \frac{5\pi}{6} + 2\pi n, k, m, n",0,0,False,symbolic,"[тригонометрия] формула даёт лишние корни: [2.618, 8.9012]"
+60.png,\cos 2x + 2 = \sqrt{3} \cos \left(\frac{3\pi}{2} - x\right),"x = -\frac{\pi}{3} + 2\pi k, x = \frac{4\pi}{3} + 2\pi n, k, n",1,1,False,numeric,
+61.png,2\sin^3 x = \sqrt{2} \cos^2 x + 2\sin x,"x = \frac{\pi}{2} + \pi k, x = -\frac{\pi}{4} + 2\pi n, x = -\frac{3\pi}{4} + 2\pi m",1,1,False,symbolic,
+62.png,2 + 2\cos(\pi - 2x) + \sqrt{8}\sin x = \sqrt{6} + \sqrt{12}\sin x,"x = \frac{\pi}{3} + 2\pi k, x = \frac{2\pi}{3} + 2\pi l, x = -\frac{\pi}{4} + 2\pi m, x = -\frac{3\pi}{4} + 2\pi n",1,1,False,symbolic,
+63.png,1 - \cos 2x + \sqrt{2} \sin x = \sqrt{2} - 2\sin(x + \pi),"x = \frac{\pi}{2} + 2\pi k, x = -\frac{\pi}{4} + 2\pi n, x = -\frac{3\pi}{4} + 2\pi m",1,1,False,symbolic,
+64.png,\cos 2x - \sqrt{2} \sin(x + \pi) - 1 = 0,"x = \pi k, x = \frac{\pi}{4} + 2\pi n, x = \frac{3\pi}{4} + 2\pi m, k, n, m",1,1,False,symbolic,
+65.png,\sin x \cdot \cos 2x + \sqrt{2} \cos^2 x + \sin x = 0,"x = \frac{\pi}{2} + \pi k, x = -\frac{\pi}{4} + 2\pi n, x = -\frac{3\pi}{4} + 2\pi m",1,1,False,symbolic,
+66.png,\sin 2x + 2\sin(-x) + \cos(-x) - 1 = 0,"x = 2\pi k, x = -\frac{\pi}{6} + 2\pi n, x = -\frac{5\pi}{6} + 2\pi m",1,1,False,symbolic,
+67.png,1 - \cos 2x + \sqrt{2} \sin x = \sqrt{2} - 2 \sin(x + \frac{\pi}{4}),"\begin{cases} x = (-1)^k (-rac{\pi}{4}) + \pi k, k \\ x = \frac{\pi}{2} + 2\pi n, n \end{cases}",1,-1,True,failed,
+68.png,1 - \cos 2x + \sqrt{2} \sin x = \sqrt{2} - 2 \sin x,"x = -\frac{\pi}{4} + 2\pi k, x = \frac{\pi}{2} + 2\pi k",1,-1,True,failed,
+69.png,1 - \cos 2x + \sqrt{2}\sin x = \sqrt{2} - 2\sin(x + \frac{\pi}{4}),"\begin{cases} x = \frac{\pi}{2} + 2\pi n \\ x = -\frac{\pi}{4} + 2\pi n \\ x = -\frac{3\pi}{4} + 2\pi n \end{cases}, n",1,0,False,numeric,[преобразование] корень x=-3.8106 не удовлетворяет шагу; [преобразование] корень x=-3.8106 не удовлетворяет шагу; [преобразование] корень x=-3.8106 не удовлетворяет шагу; [преобразование] корень x=-3.8106 не удовлетворяет шагу
+70.png,1 - \cos 2x + \sqrt{2} \sin x = \sqrt{2} - 2 \sin(x + \pi),"x = \frac{\pi}{2} + \pi n, x = -\frac{\pi}{4} + 2\pi k, x = -\frac{3\pi}{4} + 2\pi k",0,-1,True,failed,
+71.png,\cos 2x - \sqrt{2} \sin(x + \pi) - 1 = 0,"x = \pi n; x = \frac{\pi}{4} + 2\pi n; x = \frac{3\pi}{4} + 2\pi n, n",1,-1,True,symbolic,
+72.png,\cos 2x - \sqrt{2} \sin(x + \pi) - 1 = 0,"x = \pi k, x = \frac{\pi}{4} + 2\pi k, x = \frac{3\pi}{4} + 2\pi k",1,1,False,symbolic,
+73.png,\cos 2x - \sqrt{2} \sin(x + \frac{\pi}{4}) - 1 = 0,"x = \pi n, x = \frac{\pi}{4} + 2\pi k, x = \frac{3\pi}{4} + 2\pi l",1,0,False,numeric,"[преобразование] корень x=-3.6212 не удовлетворяет шагу; [преобразование] корень x=-3.6212 не удовлетворяет шагу; [преобразование] корень x=-3.6212 не удовлетворяет шагу; [преобразование] корень x=-3.6212 не удовлетворяет шагу; [уравнение] ни один эталонный корень не удовлетворяет уравнению; [тригонометрия] формула даёт лишние корни: [-3.1416, 0.0, 3.1416, 6.2832, 9.4248]; [уравнение] ни один эталонный корень не удовлетворяет уравнению; [тригонометрия] формула даёт лишние корни: [0.7854, 7.0686]; [тригонометрия] формула даёт лишние корни: [2.3562, 8.6394]"
+74.png,\cos 2x - \sqrt{2} \sin(x + \pi) - 1 = 0,"\begin{cases} x = \pi k \\ x = \frac{\pi}{4} + \pi n \\ x = \frac{3\pi}{4} + \pi m \end{cases}, k, n, m",0,0,False,symbolic,"[тригонометрия] формула даёт лишние корни: [-2.3562, 3.927, 10.2102]; [тригонометрия] формула даёт лишние корни: [-0.7854, 5.4978, 11.781]"
+75.png,\sin x \cdot \cos 2x + \sqrt{2} \cos^2 x + \sin x = 0,"x = \pm \frac{\pi}{2} + \pi n, x = -\frac{\pi}{4} + 2\pi n, x = -\frac{3\pi}{4} + 2\pi n",1,-1,True,symbolic,[преобразование] корень x=-2.3562 не удовлетворяет шагу; [преобразование] корень x=-4.7124 не удовлетворяет шагу
+76.png,\sin x \cdot \cos 2x + \sqrt{2} \cos^2 x + \sin x = 0,"x = \frac{\pi}{2} + \pi k, k ; x = -\frac{\pi}{4} + 2\pi n, n ; x = -\frac{3\pi}{4} + 2\pi m, m",1,-1,True,symbolic,
+77.png,\sin x \cdot \cos 2x + \sqrt{2} \cos^2 x + \sin x = 0,"\begin{cases} x = \frac{\pi}{2} + \pi n \\ x = -\frac{\pi}{4} + 2\pi n \\ x = -\frac{3\pi}{4} + 2\pi n \end{cases}, n",1,-1,True,symbolic,
+78.png,\sin x \cos 2x + \sqrt{2} \cos^4 x + \sin x = 0,"x = \frac{\pi}{2} + \pi k, x = -\frac{\pi}{4} + 2\pi n, x = -\frac{3\pi}{4} + 2\pi n",0,0,False,numeric,[преобразование] корень x=-2.5975 не удовлетворяет шагу; [преобразование] корень x=-2.5975 не удовлетворяет шагу; [преобразование] корень x=-2.5975 не удовлетворяет шагу; [преобразование] корень x=-2.5975 не удовлетворяет шагу; [преобразование] корень x=-2.5975 не удовлетворяет шагу
+79.png,\sin(2x) + 2\sin(-x) + \cos(-x) - 1 = 0,"x = 2\pi k; x = -\frac{\pi}{6} + 2\pi k; x = -\frac{5\pi}{6} + 2\pi k, k",1,-1,True,symbolic,
+80.png,\sin 2x + 2\sin(-x) + \cos(-x) - 1 = 0,"\begin{cases} x = -\frac{\pi}{6} + 2\pi k, k \\ x = -\frac{5}{6}\pi + 2\pi n, n \\ x = 2\pi w, w \end{cases}",1,-1,True,symbolic,
+81.png,\sin 2x + 2\sin(-x) + \cos(-x) - 1 = 0,"\begin{cases} x = 2\pi n \\ x = -\frac{\pi}{6} + 2\pi k \\ x = -\frac{5\pi}{6} + 2\pi k \end{cases}, n, k",1,-1,True,symbolic,
+82.png,\sin 2x + 2\sin(-x) + \cos(-x) - 1 = 0,"\begin{cases} x = \frac{\pi}{6} + 2\pi n_1 \\ x = \frac{5\pi}{6} + 2\pi n_2 \\ x = 2\pi n_3 \end{cases}, n_{1,2,3}",0,0,False,symbolic,[преобразование] корень x=-2.6180 не удовлетворяет шагу
+83.png,2\sin\left(x - \frac{\pi}{6}\right) - 2\sqrt{3}\cos\left(\frac{\pi}{2} - x\right) = 0,"x = -\frac{\pi}{6} + \pi k, k",0,1,False,symbolic,
+84.png,4\cos\left(x + \frac{\pi}{4}\right) + 2\sqrt{2}\cos(\pi - x) = 2,"\begin{cases} x = -\frac{\pi}{4} + 2\pi k \\ x = -\frac{3\pi}{4} + 2\pi k \end{cases}, k",1,-1,True,symbolic,
+85.png,4 \cos\left(x + \frac{\pi}{6}\right) + 2\sqrt{3} \cos(\pi + x) = 1,"x = -\frac{\pi}{6} + 2\pi k, x = -\frac{5\pi}{6} + 2\pi k",1,-1,True,failed,
+86.png,4\cos\left(x + \frac{\pi}{3}\right) + 2\cos(\pi - x) = 3,"\begin{cases} x = -\frac{\pi}{3} + 2\pi k \\ x = -\frac{2\pi}{3} + 2\pi k \end{cases}, k",1,-1,True,symbolic,
+87.png,4\cos\left(x + \frac{\pi}{4}\right) + 2\sqrt{2}\cos(\pi - x) = 2,"x = \frac{5\pi}{4} + 2\pi k, x = \frac{7\pi}{4} + 2\pi k, k",1,1,False,symbolic,
+88.png,2\cos^2 x + \sin x - 1 = 0,"\begin{cases} x = -\frac{\pi}{6} + 2\pi k \\ x = -\frac{5\pi}{6} + 2\pi k \\ x = \frac{\pi}{2} + 2\pi k \end{cases}, k",1,-1,True,symbolic,
+89.png,2\cos^2 x - \sin(x + \sqrt{\pi}) - 1 = 0,"\begin{cases} x = \frac{\pi}{6} + 2\pi k \\ x = \frac{5\pi}{6} + 2\pi k \\ x = \frac{3\pi}{2} + 2\pi k \end{cases}, k",0,0,False,numeric,"[преобразование] корень x=-6.0815 не удовлетворяет шагу; [уравнение] после обратной замены корень x=-6.0815 не удовлетворяет уравнению; [тригонометрия] формула даёт лишние корни: [-5.7596, 0.5236, 6.8068]; [тригонометрия] формула даёт лишние корни: [-3.6652, 2.618, 8.9012]; [тригонометрия] формула даёт лишние корни: [-1.5708, 4.7124, 10.9956]"
+90.png,2\sin^2 x + \sqrt{2}\sin(2\pi - x) + \sqrt{3}\sin 2x - \sqrt{6}\cos x = 0,"x = \frac{\pi}{4} + 2\pi k, x = \frac{3\pi}{4} + 2\pi k, x = -\frac{\pi}{3} + \pi k",1,1,False,numeric,
+91.png,2\sin\left(x + \frac{\pi}{3}\right) + \cos 2x - \sqrt{3}\cos x - 1 = 0,"x = \pi k, x = \frac{\pi}{6} + \pi k, x = \frac{5\pi}{6} + \pi k",1,0,False,symbolic,"[тригонометрия] формула даёт лишние корни: [-2.618, 3.6652, 9.9484]; [тригонометрия] формула даёт лишние корни: [-0.5236, 5.7596, 12.0428]"
+92.png,\sqrt{3}\sin 2x + \cos 2x - \cos x - 2\sqrt{3}\sin 4x \cdot \cos x + 1 = 0,"x = \frac{\pi}{2} + \pi k, x = \pm \frac{\pi}{3} + 2\pi k",1,0,False,numeric,"[преобразование] корень x=-6.1846 не удовлетворяет шагу; [преобразование] корень x=-6.1846 не удовлетворяет шагу; [преобразование] корень x=-6.1846 не удовлетворяет шагу; [уравнение] ни один эталонный корень не удовлетворяет уравнению; [тригонометрия] формула даёт лишние корни: [-5.236, -1.0472, 1.0472, 5.236, 7.3304, 11.5192]"
+93.png,\cos 2x - \sqrt{2} \cos \left( \frac{3\pi}{2} + x \right) - 1 = 0,"x = \pi k, x = -\frac{\pi}{4} + 2\pi k, x = -\frac{3\pi}{4} + 2\pi k",0,-1,True,symbolic,[преобразование] корень x=-2.3562 не удовлетворяет шагу; [преобразование] корень x=-2.3562 не удовлетворяет шагу; [преобразование] корень x=-2.3562 не удовлетворяет шагу; [преобразование] корень x=-2.3562 не удовлетворяет шагу
+94.png,2\sin^2\left(\frac{3\pi}{2} + x\right) + \cos(\pi - x) = 0,"x = \frac{\pi}{2} + \pi k, x = \pm \frac{\pi}{3} + 2\pi k",1,1,False,symbolic,
+95.png,2\cos^2 x + 3\sin(x + \pi) - 3 = 0,"x = -\frac{\pi}{2} + 2\pi k, x = -\frac{\pi}{6} + 2\pi k, x = -\frac{5\pi}{6} + 2\pi k",1,1,False,symbolic,
+96.png,\cos 2x - 3\sin(-x) - 2 = 0,"x = \frac{\pi}{6} + 2\pi k, x = \frac{5\pi}{6} + 2\pi k",1,0,False,symbolic,
+97.png,nan,nan,1,-1,True,failed,
+98.png,\sqrt{3} + tg^2 x - 4tg x + \sqrt{3} = 0,"x = \frac{\pi}{6} + \pi k, x = \frac{\pi}{3} + \pi k",1,-1,True,failed,
+99.png,\sin 2x + \sqrt{2} \sin(x + \pi) = 0,"x = \pi k, x = \pm \frac{\pi}{4} + 2\pi k",1,1,False,symbolic,
+100.png,\sin 2x - \sin(-x) + 2\cos(-x) + 1\frac{1}{2} = 0,"x = -\frac{\pi}{2} + 2\pi k, x = \pm\frac{2\pi}{3} + 2\pi k",1,-1,True,failed,
+101.png,2\sin(x - \frac{\pi}{3}) - 2\cos(\frac{\pi}{2} - x) = 0,"x = -\frac{\pi}{3} + \pi n, n",1,1,False,symbolic,
+102.png,"4\cos\left(x + \frac{\pi}{3}\right) + 2\cos(\pi - x) = 3, x [\frac{13\pi}{2}; 8\pi]","\begin{cases} x_1 = \frac{4\pi}{3} + 2\pi k, k \\ x_2 = \frac{5\pi}{3} + 2\pi k, k \end{cases}",1,-1,True,failed,
+103.png,4\cos\left(x + \frac{\pi}{3}\right) + 2\cos(\pi - x) = 3,"x = \frac{4\pi}{3} + 2\pi k, k",1,-1,True,symbolic,
+104.png,4\cos\left(x + \frac{\pi}{4}\right) + 2\sqrt{2}\cos(\pi - x) = 2,"\begin{cases} x = -\frac{\pi}{4} + 2\pi k, \\ x = -\frac{3\pi}{4} + 2\pi l \end{cases}, k, l",1,-1,True,symbolic,
+105.png,2\cos 2x - 2 - \sqrt{8}\sin x = \sqrt{6} + \sqrt{12}\sin x,"\begin{cases} x = -\frac{\pi}{3} + 2\pi k \\ x = -\frac{2\pi}{3} + 2\pi k \\ x = -\frac{\pi}{4} + 2\pi k \\ x = -\frac{3\pi}{4} + 2\pi k \end{cases}, k",1,-1,True,symbolic,
+106.png,2tg^2 x + \frac{5}{\cos x} + 4 = 0,"x = \pm \frac{2\pi}{3} + 2\pi k, k",1,-1,True,failed,
+107.png,2\sin^2 x - \cos(-x) - 1 = 0,"\pi + \pi k; \frac{\pi}{3} + 2\pi k; -\frac{\pi}{3} + 2\pi k, k",0,0,False,symbolic,"[преобразование] корень x=-5.2360 не удовлетворяет шагу; [тригонометрия] формула даёт лишние корни: [0.0, 6.2832]"
+108.png,5^{2\log_{2}^{2}(\sin x)} = \frac{5}{5^{\log_{2}(\sin x)}},"x = \frac{\pi}{6} + 2\pi k; \frac{5\pi}{6} + 2\pi k, k",1,-1,True,failed,
+109.png,\sqrt{6} \sin^2 x + \cos x = 2 \sin(x + \frac{\pi}{6}),"x = \frac{\pi}{4} + 2\pi k, x = \frac{3\pi}{4} + 2\pi k",1,-1,True,failed,
+110.png,(27^{\cos x})^{\sin x} = 3^{\frac{3\cos x}{2}},"x = \frac{\pi}{2} + \pi k, x = \frac{\pi}{6} + 2\pi k, x = \frac{5\pi}{6} + 2\pi k",1,1,False,symbolic,
+111.png,\sin^2 x - 5\cos\left(x - \frac{\pi}{2}\right) - 6 = 0,x = \frac{3\pi}{2} + 2\pi k,1,-1,True,failed,
+112.png,\left(\frac{1}{49}\right)^{\cos x} = 7^{\sqrt{2} \sin 2x},"x = \frac{\pi}{2} + \pi k, x = -\frac{\pi}{4} + 2\pi k",1,0,False,symbolic,[преобразование] корень x=-4.7124 не удовлетворяет шагу
+113.png,2\cos^2\left(\frac{\pi}{2} + x\right) = \sqrt{2}\sin x,"x = \frac{\pi}{4} + 2\pi k, x = \frac{3\pi}{4} + 2\pi k",0,0,False,symbolic,[уравнение] после обратной замены корень x=-5.4978 не удовлетворяет уравнению
+114.png,2\sin^2\left(\frac{3\pi}{2}-x\right) = \cos x,"x = \frac{\pi}{2} + \pi k, x = \pm \frac{\pi}{3} + 2\pi k",1,1,False,symbolic,
+115.png,\sin x + \sqrt{2} \sin x = 2 \cos x + \sqrt{2},"x = \frac{\pi}{2} + 2\pi k, x = \pm \frac{3\pi}{4} + 2\pi k",1,-1,True,failed,
+116.png,"\cos 2x + 0,5 = \cos^2 x","\cos^2 x = 0,5",0,-1,True,symbolic,
+117.png,4\sin^3 x = 3\cos\left(x - \frac{\pi}{2}\right),x = \pi k,0,0,False,symbolic,
+118.png,\cos 2x + \sin(\frac{\pi}{2} + x) + 1 = 0,x = \frac{\pi}{2} + \pi k,0,0,False,symbolic,[тригонометрия] ни один эталонный корень не удовлетворяет уравнению
+119.png,\cos 2x + \sin\left(\frac{\pi}{2} + x\right) + 1 = 0,"x = \frac{\pi}{2} + \pi k, x = \pm \frac{2\pi}{3} + 2\pi k",1,1,False,symbolic,
+120.png,2x\cos x - 8\cos x + x - 4 = 0,"x = 4; x = \pm \frac{2\pi}{3} + 2\pi k, k",1,-1,True,failed,
+121.png,2\sin\left(x + \frac{\pi}{4}\right) + \cos 2x = \sqrt{2}\cos x + 1,"x = \pi k, x = \frac{\pi}{4} + 2\pi k, x = \frac{3\pi}{4} + 2\pi k, k",1,1,False,symbolic,
+122.png,\frac{\sin x}{\cos^2 \frac{x}{2}} = 4\sin^2 \frac{x}{2},"x = \frac{\pi}{2} + 2\pi k, k",0,-1,True,failed,
+123.png,16^{\sin x} = \left(\frac{1}{4}\right)^{2\sin 2x},"x = -\frac{2\pi}{3} + 2\pi k, k",0,-1,True,symbolic,
+124.png,10^{\sin x} = 2^{\sin x} \cdot 5^{-\cos x},"x = -\frac{\pi}{4} + \pi k, k",1,1,False,symbolic,
+125.png,6\sin^2x + \sqrt{3}\cos x = 0,"\frac{5\pi}{6} + 2\pi k; -\frac{5\pi}{6} + 2\pi k, k",1,0,False,numeric,[преобразование] корень x=-3.6652 не удовлетворяет шагу
+126.png,\sin x + \sqrt{3}\cos\left(\frac{3\pi}{2} - \frac{x}{2}\right) = 0,"2\pi k, \frac{\pi}{3} + 2\pi k, -\frac{\pi}{3} + 2\pi k, k",0,0,False,numeric,[преобразование] корень x=-1.0472 не удовлетворяет шагу; [преобразование] корень x=-1.0472 не удовлетворяет шагу; [преобразование] корень x=-1.0472 не удовлетворяет шагу; [тригонометрия] формула даёт лишние корни: [7.3304]; [тригонометрия] формула даёт лишние корни: [5.236]
+127.png,\cos x \cdot \cos 2x = \sqrt{2} \sin^2 x + \cos x,"\pi k, \frac{3\pi}{4} + 2\pi k, -\frac{3\pi}{4} + 2\pi k, k",1,0,False,symbolic,[преобразование] корень x=-3.1416 не удовлетворяет шагу; [преобразование] корень x=-3.1416 не удовлетворяет шагу
+128.png,\cos 2x + \cos(-x) = 0,"\pi + 2\pi k; \frac{\pi}{3} + \frac{2\pi k}{3}, k",1,-1,True,symbolic,
+129.png,4\sin x \cos^2 x - 2\sqrt{3}\sin 2x + 3\sin x = 0,2\pi k; \frac{\sqrt{3}}{2}; k,0,-1,True,symbolic,
+130.png,\cos 2x - \sqrt{2}\cos\left(\frac{3\pi}{2} + x\right) - 1 = 0,"x = \pi k, x = -\frac{\pi}{4} + 2\pi k, x = \frac{5\pi}{4} + 2\pi k, k",1,1,False,symbolic,
+131.png,2\sin^2\left(\frac{3\pi}{2} + x\right) + \cos(\pi - x) = 0,"x = \frac{\pi}{2} + \pi k, x = \pm \frac{\pi}{3} + 2\pi k, k",1,1,False,symbolic,
+132.png,2\cos^2 x + 3\sin(x + \pi) - 3 = 0,"x = -\frac{\pi}{2} + 2\pi k, x = -\frac{\pi}{6} + 2\pi k, x = \frac{7\pi}{6} + 2\pi k, k",1,1,False,symbolic,
+133.png,\cos 2x - 3\sin(-x) - 2 = 0,"x = \frac{\pi}{6} + 2\pi k, x = \frac{5\pi}{6} + 2\pi k, x = \frac{\pi}{2} + 2\pi k, k",1,1,False,symbolic,
+134.png,2 + 2\cos(\pi - 2x) + \sqrt{8}\sin x = \sqrt{6} + \sqrt{12}\sin x,"\begin{cases} x = -\frac{\pi}{4} + 2\pi k \\ x = \frac{5\pi}{4} + 2\pi k \\ x = \frac{\pi}{3} + 2\pi k \\ x = \frac{2\pi}{3} + 2\pi k \end{cases}, k",1,0,False,symbolic,[преобразование] корень x=-5.2360 не удовлетворяет шагу
+135.png,\sqrt{3}tg^2 x - 4tg x + \sqrt{3} = 0,"x = \frac{\pi}{3} + \pi k, x = \frac{\pi}{6} + \pi k, k",1,-1,True,failed,
+136.png,\sin 2x + \sqrt{2} \sin(x + \pi) = 0,"x = \pi k, x = \pm \frac{\pi}{4} + 2\pi k, k",1,1,False,symbolic,
+137.png,\sin 2x - \sin(-x) + 2\cos(-x) + 1 = 0,"\begin{cases} x = \frac{2\pi}{3} + 2\pi k \\ x = \frac{4\pi}{3} + 2\pi k \\ x = -\frac{\pi}{2} + 2\pi k \end{cases}, k",1,-1,True,symbolic,
+138.png,2\cos^3 x + \sqrt{3}\cos^2 x + 2\cos x + \sqrt{3} = 0,"x = \pm \frac{5\pi}{6} + 2\pi k, k",1,1,False,numeric,
+139.png,\cos x \cdot \cos 2x = \sqrt{2} \sin^2 x + \cos x,"x = \pi k, x = \pm \frac{3\pi}{4} + 2\pi k, k",1,1,False,symbolic,
+140.png,2\sin x \cdot \cos^2 x + \sqrt{3} = \sqrt{3} \sin^2 x,"x = \frac{\pi}{2} + \pi k, x = -\frac{\pi}{3} + 2\pi k, x = \frac{4\pi}{3} + 2\pi k, k",1,1,False,symbolic,
+141.png,2\sin^2 x + \sqrt{2} \cdot \sin(2\pi - x) + \sqrt{3} \cdot \sin 2x = \sqrt{6} \cdot \cos x,"\begin{cases} x = \frac{\pi}{4} + 2\pi k \\ x = \frac{3\pi}{4} + 2\pi k \\ x = -\frac{\pi}{3} + \pi k \end{cases}, k",1,-1,True,numeric,
+142.png,2\sqrt{3}\sin^2\left(x + \frac{3\pi}{2}\right) + \sin 2x = 0,"x = \frac{\pi}{2} + \pi k, x = -\frac{\pi}{3} + \pi k, k",1,1,False,symbolic,
+143.png,2\sin\left(x + \frac{\pi}{6}\right) - 2\sqrt{3}\cos^2 x = \cos x - 2\sqrt{3},"x = \pi k, x = -\frac{\pi}{6} + 2\pi k, x = \frac{7\pi}{6} + 2\pi k, k",1,1,False,symbolic,
+144.png,2\sin(x + \frac{\pi}{3}) + \cos 2x = \sqrt{3}\cos x + 1,"\begin{cases} x = \pi k \\ x = \frac{\pi}{6} + 2\pi k \\ x = \frac{5\pi}{6} + 2\pi k \end{cases}, k",1,-1,True,symbolic,
+145.png,2\sin(2x + \frac{\pi}{6}) - \cos x = \sqrt{3}\sin 2x - 1,"x = \frac{\pi}{2} + \pi k, x = \pm \frac{\pi}{3} + 2\pi k",1,1,False,numeric,
+146.png,\log_{2}(\cos x + \sin 2x + 8) = 3,"x = \frac{\pi}{2} + \pi k, x = -\frac{5\pi}{6} + 2\pi k",1,0,False,numeric,[преобразование] корень x=-4.7124 не удовлетворяет шагу
+147.png,\cos x + \sin 2x + 8 = 8,"x = \frac{\pi}{2} + \pi k, x = -\frac{\pi}{6} + 2\pi k, x = -\frac{5\pi}{6} + 2\pi k",1,-1,True,symbolic,[преобразование] корень x=-4.7124 не удовлетворяет шагу
+148.png,2\sin^2\left(\frac{3\pi}{2} - x\right) = \cos x,"x = \frac{\pi}{2} + \pi k, x = \pm \frac{2\pi}{3} + 2\pi k",0,0,False,symbolic,"[преобразование] корень x=-5.2360 не удовлетворяет шагу; [преобразование] корень x=-5.2360 не удовлетворяет шагу; [преобразование] корень x=-5.2360 не удовлетворяет шагу; [преобразование] корень x=-5.2360 не удовлетворяет шагу; [преобразование] корень x=-5.2360 не удовлетворяет шагу; [преобразование] корень x=-5.2360 не удовлетворяет шагу; [тригонометрия] формула даёт лишние корни: [-4.1888, -2.0944, 2.0944, 4.1888, 8.3776, 10.472]"
+149.png,\sin 2x = 2\sin x - \cos x + 1,x = \pm \frac{2\pi}{3} + 2\pi k,1,0,False,symbolic,"[преобразование] корень x=-2.6180 не удовлетворяет шагу; [уравнение] ни один эталонный корень не удовлетворяет уравнению; [тригонометрия] формула даёт лишние корни: [-2.0944, 2.0944, 4.1888, 8.3776, 10.472]"
+150.png,"\cos 2x + 0,5 = \cos^2 x",x = \pm \frac{\pi}{4} + \pi k,1,1,False,symbolic,
+151.png,1 - \cos 2x + \sqrt{2} \sin x = \sqrt{2} - 2 \sin(x + \frac{\pi}{4}),"\begin{cases} x = \frac{\pi}{2} + 2\pi n, n \\ x = -\frac{\pi}{4} + 2\pi n, n \\ x = -\frac{3\pi}{4} + 2\pi n, n \end{cases}",1,-1,True,failed,
+152.png,"\cos 2x + 0,5 = \cos^2 x","x = \pm \frac{\pi}{4} + 2\pi k; x = \pm \frac{3\pi}{4} + 2\pi k, k",1,-1,True,symbolic,
+153.png,4\sin^3 x = 3\cos(x - \frac{\pi}{2}),"x = \pi k; x = \pm \frac{\pi}{3} + 2\pi k; x = \pm \frac{2\pi}{3} + 2\pi k, k",1,0,False,symbolic,
+154.png,\sin 2x = 2\sin x - \cos x + 1,"x = 2\pi k; x = -\frac{\pi}{6} + 2\pi k; x = -\frac{5\pi}{6} + 2\pi k, k",1,0,False,symbolic,[преобразование] корень x=0.0000 не удовлетворяет шагу; [преобразование] корень x=0.0000 не удовлетворяет шагу
+155.png,2\sin^2\left(\frac{\pi}{2} - x\right) = \cos x,"x = \frac{\pi}{2} + \pi k; x = \pm \frac{\pi}{3} + 2\pi k, k",1,0,False,symbolic,[преобразование] корень x=-4.7124 не удовлетворяет шагу
+156.png,\cos 2x + 3\sin(-x) - 2 = 0,"x = -\frac{\pi}{6} + 2\pi k; x = -\frac{5\pi}{6} + 2\pi k; x = \frac{3\pi}{2} + 2\pi k, k",1,0,False,symbolic,[преобразование] корень x=-2.6180 не удовлетворяет шагу
+157.png,2\sin x \cos^2 x - \sqrt{2} \sin 2x + \sin x = 0,x = \pi k; x = \pm \frac{\pi}{4} + 2\pi k; k,1,0,False,symbolic,[преобразование] корень x=-3.1416 не удовлетворяет шагу
+158.png,2\cos(2\pi + 2x) - 2 - \sqrt{8}\sin x = \sqrt{6} + \sqrt{12}\sin x,"\begin{cases} x_1 = -\frac{\pi}{4} + 2\pi k \\ x_2 = -\frac{3\pi}{4} + 2\pi k \\ x_3 = -\frac{\pi}{3} + 2\pi k \\ x_4 = -\frac{2\pi}{3} + 2\pi k \end{cases}, k",1,-1,True,symbolic,
+159.png,2\sin^2(\frac{\pi}{2} - x) + \sin 2x = 0,"x = \frac{\pi}{2} + \pi k, x = -\frac{\pi}{4} + \pi k, k",1,1,False,symbolic,
+160.png,2\sin^2\left(\frac{3\pi}{2} - x\right) = \cos x,"x = \frac{\pi}{2} + \pi k, x = \pm \frac{\pi}{3} + 2\pi k, k",1,1,False,symbolic,
+161.png,\sin 2x = 2\sin x - \cos x + 1,"x = 2\pi k, x = -\frac{\pi}{6} + 2\pi k, x = -\frac{5\pi}{6} + 2\pi k, k",1,1,False,symbolic,
+162.png,2\cos^2\left(\frac{\pi}{2} + x\right) = \sqrt{2}\sin x,"x = \pi k, x = \frac{\pi}{4} + 2\pi k, x = \frac{3\pi}{4} + 2\pi k, k",1,1,False,symbolic,
+163.png,\sin^2 x - 5\cos(x - \frac{\pi}{2}) - 6 = 0,"x = -\frac{\pi}{2} + 2\pi k, k",1,-1,True,failed,
+164.png,\left(\frac{1}{9}\right)^{\cos x} = 7^{\sqrt{2}\sin(2x)},"x = \frac{\pi}{2} + \pi k, x = -\frac{\pi}{4} + 2\pi k, x = -\frac{3\pi}{4} + 2\pi k, k",1,0,False,numeric,"[преобразование] корень x=-2.7309 не удовлетворяет шагу; [преобразование] корень x=-2.7309 не удовлетворяет шагу; [тригонометрия] формула даёт лишние корни: [-0.7854, 5.4978, 11.781]; [тригонометрия] формула даёт лишние корни: [-2.3562, 3.927, 10.2102]"
+165.png,2\log_{2}^{2}(2\cos x) - 9\log_{2}(2\cos x) + 4 = 0,"x = \pm\frac{\pi}{4} + 2\pi k, k",1,-1,True,failed,
+166.png,\log_{8} (7\sqrt{3}\sin x - \cos 2x - 10) = \log_{8} 1,"x = \frac{\pi}{3} + 2\pi k, x = \frac{2\pi}{3} + 2\pi k, k",1,1,False,numeric,
+167.png,27^{\cos x / \sin x} = 3^{\frac{3\cos x}{2}},"x = \frac{\pi}{2} + \pi k, x = \frac{\pi}{6} + 2\pi k, x = \frac{5\pi}{6} + 2\pi k, k",1,0,False,numeric,"[преобразование] корень x=-3.1416 не удовлетворяет шагу; [преобразование] корень x=-3.1416 не удовлетворяет шагу; [тригонометрия] формула даёт лишние корни: [0.5236, 6.8068]; [тригонометрия] формула даёт лишние корни: [-3.6652, 2.618, 8.9012]"
+168.png,\cos 2x + \sqrt{3} \cdot \sin(x + \pi) - 1 = 0,"x_1 = \pi k, x_2 = -\frac{\pi}{3} + 2\pi n, x_3 = -\frac{2\pi}{3} + 2\pi n",1,0,False,symbolic,
+169.png,\sqrt{6}\sin^{2}x + \cos x = 2\sin(x + \frac{\pi}{6}),"x = \pi k, x = \frac{\pi}{4} + 2\pi k, x = \frac{3\pi}{4} + 2\pi k, k",1,1,False,symbolic,
+170.png,(3^{\cos x})^{\sin x} = 3^{\frac{3\cos x}{2}},"x = \frac{\pi}{2} + \pi k, x = \frac{\pi}{6} + 2\pi n, x = \frac{5\pi}{6} + 2\pi n",1,0,False,numeric,"[тригонометрия] формула даёт лишние корни: [0.5236, 6.8068]; [тригонометрия] формула даёт лишние корни: [-3.6652, 2.618, 8.9012]"
+171.png,\sin 2x = 2\sin x - \cos x + 1,"x = 2\pi k, x = -\frac{\pi}{6} + 2\pi k, x = -\frac{5\pi}{6} + 2\pi k, k",1,1,False,symbolic,
+172.png,2\sin^2(\frac{\pi}{2}-x) + \sin 2x = 0,"x = \frac{\pi}{2} + \pi k, x = -\frac{\pi}{4} + \pi k",0,1,False,symbolic,
+173.png,\left(\frac{2}{5}\right)^{\cos x} = 1,"x = \frac{\pi}{2} + \pi k, k",1,1,False,symbolic,
+174.png,2\log_{2}^{2}(2\cos x) - 9\log_{2}(2\cos x) + 4\frac{1}{2} = 0,"x = \pm \frac{\pi}{4} + 2\pi k, k",1,-1,True,failed,
+175.png,nan,nan,1,-1,True,failed,
+176.png,\sqrt{6} \sin^2 x + \cos x = 2 \sin\left(x + \frac{\pi}{6}\right),"x = \pi k, x = \frac{\pi}{4} + 2\pi k, x = \frac{3\pi}{4} + 2\pi k",1,-1,True,failed,
+177.png,\left(\frac{2}{5}\right)^{\cos x} + \left(\frac{5}{2}\right)^{\cos x} \ge 2,"x = \frac{\pi}{2} + \pi k, k",1,-1,True,failed,
+178.png,\cos 2x + 3\sin(-x) - 2 = 0,"x = -\frac{\pi}{6} + 2\pi k, x = -\frac{5\pi}{6} + 2\pi k, x = -\frac{\pi}{2} + \pi k, k",1,-1,True,symbolic,
+179.png,2\sin x \cos^2 x - \sqrt{2}\sin 2x + \sin x = 0,"x = \pi k, x = \pm \frac{\pi}{4} + 2\pi k, k",1,1,False,symbolic,
+180.png,4\sin^3 x = 3\cos(x - \frac{\pi}{2}),"\pi k, \pm\frac{\pi}{3} + 2\pi n, \pm\frac{2\pi}{3} + 2\pi n, k, n",1,-1,True,symbolic,
+181.png,"\cos 2x + 0,5 = \cos^2 x","x = \pm \frac{\pi}{4} + 2\pi k, x = \pm \frac{3\pi}{4} + 2\pi k",1,1,False,symbolic,
+182.png,2\sin^2\left(\frac{3\pi}{2}-x\right) = \cos x,"x = \frac{\pi}{2} + \pi k, x = \pm\frac{\pi}{3} + 2\pi n, k, n",1,1,False,symbolic,
+183.png,4\sin^3 x = 3\cos(x - \frac{\pi}{2}),"x = \pi k, x = \pm \frac{\pi}{3} + 2\pi k, k",0,-1,True,symbolic,
+184.png,2\sin^2\left(\frac{3\pi}{2} - x\right) = \cos x,"x = \frac{\pi}{2} + \pi k, x = \pm\frac{\pi}{3} + 2\pi k, k",1,-1,True,symbolic,[преобразование] корень x=-5.2360 не удовлетворяет шагу; [преобразование] корень x=-5.2360 не удовлетворяет шагу
+185.png,"\cos 2x + 0,5 = \cos^2 x",x = \frac{\pi}{4} + \frac{\pi}{2}k,0,-1,True,symbolic,
+186.png,2\sin x \cdot \cos^2 x + \sqrt{3} = \sqrt{3} \sin^2 x,"x = \frac{\pi}{2} + \pi k, x = -\frac{\pi}{3} + 2\pi k, x = -\frac{2\pi}{3} + 2\pi k, k",1,1,False,symbolic,
+187.png,2\sin^2 x \cos x + \sqrt{3} \cos^2 x = \sqrt{3},"x = \pi n; x = \pm \frac{\pi}{6} + 2\pi n, n",1,-1,True,failed,
+188.png,\cos 2x - \sqrt{2} \sin(x + \pi) - 1 = 0,"\begin{cases} x = \pi k \\ x = \frac{\pi}{4} + 2\pi k \\ x = \frac{3\pi}{4} + 2\pi k \end{cases}, k",1,-1,True,symbolic,
+189.png,2\sin^2\left(\frac{3\pi}{2} - x\right) = \cos x,"x = \frac{\pi}{2} + \pi k; x = \pm \frac{\pi}{3} + 2\pi k, k",1,-1,True,symbolic,
+190.png,2\cos^2\left(\frac{\pi}{2} + x\right) = \sqrt{2}\sin x,"x = \pi k; x = \frac{\pi}{4} + 2\pi k; x = \frac{3\pi}{4} + 2\pi k, k",1,-1,True,symbolic,
+191.png,\sin x \cdot \cos 2x + \sqrt{2} \cos^2 x + \sin x = 0,"x = \frac{\pi}{2} + \pi k, x = -\frac{3\pi}{4} + 2\pi n, k, n",1,-1,True,symbolic,
+192.png,\cos x \cdot \cos 2x + \sqrt{3} \sin^2 x = \cos x,"x = \pi k, x = \pm \frac{\pi}{6} + 2\pi k, k",1,1,False,symbolic,
+193.png,\cos x \cdot \cos 2x + \sqrt{3} \sin^2 x = \cos x,"x = \pi k, x = \pm \frac{\pi}{6} + 2\pi k, k",1,1,False,symbolic,
+194.png,2\sin(x + \frac{\pi}{3}) - \sqrt{3}\cos 2x = \sin x + \sqrt{3},"x = \frac{\pi}{2} + \pi k, x = \pm \frac{\pi}{3} + 2\pi k, k",1,1,False,symbolic,
+195.png,4\sin^3 x + 2\sqrt{3}\cos 2x + 3\sin x = 2\sqrt{3},"\begin{cases} x = \pi k, k \\ x = \frac{\pi}{3} + 2\pi k, k \\ x = \frac{2\pi}{3} + 2\pi k, k \end{cases}",1,-1,True,symbolic,
+196.png,2^{\sin x} = 5^{\sin x} - 5^{-\cos x},"x = \frac{3\pi}{4} + \pi k, k",1,0,False,numeric,[тригонометрия] ни один эталонный корень не удовлетворяет уравнению; [тригонометрия] ни один эталонный корень не удовлетворяет уравнению
+197.png,2\sin\left(x + \frac{\pi}{4}\right) + \cos 2x = \sqrt{2}\cos x + 1,"x = \pi k, x = \frac{\pi}{4} + 2\pi k, x = \frac{3\pi}{4} + 2\pi k, k",1,1,False,symbolic,
+198.png,\cos x \cdot \cos 2x = \sqrt{2} \sin^2 x + \cos x,"x = \pi k, x = \pm \frac{3\pi}{4} + 2\pi k, k",1,1,False,symbolic,
+199.png,\cos 2x + \cos(-x) = 0,"x = \pm \frac{\pi}{3} + 2\pi k, x = \pi + 2\pi k, k",1,1,False,symbolic,
+200.png,4\sin x \cos^3 x - 2\sqrt{3}\sin 2x + 3\sin x = 0,"\begin{cases} x = \pm\frac{\pi}{6} + 2\pi k \\ x = \pi k \end{cases}, k",1,0,False,symbolic,[тригонометрия] ни один эталонный корень не удовлетворяет уравнению
