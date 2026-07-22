@@ -27,7 +27,7 @@ try:
     import joblib as _joblib
     _EQ_TYPE_CLF = _joblib.load(
         os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                     'ege_checker_project/models/equation_type_logreg.joblib'))
+                     '..', 'models', 'equation_type_logreg.joblib'))
 except Exception:
     _EQ_TYPE_CLF = None
 
@@ -93,6 +93,13 @@ def latex_to_str(latex: str) -> str:
     s = re.sub(r'\\(sin|cos|tan)\^\{(\d+)\}\s*\(', r'TRIG_\1_\2_(', s)
     s = re.sub(r'\\(sin|cos|tan)\^(\d+)\s*\(', r'TRIG_\1_\2_(', s)
 
+    # 3.9. Обратные тригонометрические — ДО обычных (\arcsin содержит \sin... нет,
+    # но \arctan содержит tan после замены — конвертируем первыми)
+    s = re.sub(r'\\arcsin', 'asin', s)
+    s = re.sub(r'\\arccos', 'acos', s)
+    s = re.sub(r'\\arctan', 'atan', s)
+    s = re.sub(r'\\arctg',  'atan', s)
+
     # 4. Обычные trig/константы
     s = re.sub(r'\\sin', 'sin', s)
     s = re.sub(r'\\cos', 'cos', s)
@@ -103,7 +110,12 @@ def latex_to_str(latex: str) -> str:
 
     # 5. \sqrt{a} → sqrt(a) — ДО \frac, чтобы \frac{\sqrt{2}}{2} правильно парсился
     s = re.sub(r'\\sqrt\{([^{}]+)\}', r'sqrt(\1)', s)
+    s = re.sub(r'\\sqrt\s*(\d)', r'sqrt(\1)', s)   # \sqrt2 без скобок
     s = re.sub(r'\\sqrt', 'sqrt', s)
+    # \frac12, \frac{1}2, \frac1{2} — варианты без скобок
+    s = re.sub(r'\\frac\s*(\d)\s*(\d)', r'((\1)/(\2))', s)
+    s = re.sub(r'\\frac\s*(\d)\s*\{([^{}]+)\}', r'((\1)/(\2))', s)
+    s = re.sub(r'\\frac\s*\{([^{}]+)\}\s*(\d)', r'((\1)/(\2))', s)
 
     # 6. \frac{a}{b} → ((a)/(b)) — несколько проходов для вложенных;
     # паттерн допускает один уровень вложенных {} внутри числителя/знаменателя
@@ -168,7 +180,9 @@ def latex_to_str(latex: str) -> str:
             i += 1
     s = ''.join(result2)
 
-    # 8.3 Разворачиваем TRIG_cos_2_NOPAREN_ x → cos(x)**2
+    # 8.3 Разворачиваем TRIG_cos_2_NOPAREN_ x → cos(x)**2 (в т.ч. кратный угол 2x)
+    s = re.sub(r'TRIG_(sin|cos|tan)_(\d+)_NOPAREN_\s*(\d+\*?[a-z])',
+               lambda m: f"{m.group(1)}({m.group(3).replace('*','') if False else m.group(3)})**{m.group(2)}", s)
     s = re.sub(r'TRIG_(sin|cos|tan)_(\d+)_NOPAREN_\s*([a-z])', r'\1(\3)**\2', s)
     s = re.sub(r'TRIG_(sin|cos|tan)_(\d+)_NOPAREN_\s*\(', r'\1(**\2*(', s)  # fallback
 
@@ -235,6 +249,8 @@ def _solve_symbolic(equation_latex: str):
     expr = parse_equation(equation_latex)
     if expr is None:
         return None
+    if expr.free_symbols - {x}:
+        return None  # посторонние символы (битый LaTeX) — эталону нельзя верить
 
     import signal
 
@@ -280,6 +296,8 @@ def _solve_numeric(equation_latex: str, lo=-2*math.pi, hi=4*math.pi, n_pts=2000)
     expr = parse_equation(equation_latex)
     if expr is None:
         return None
+    if expr.free_symbols - {x}:
+        return None  # посторонние символы (битый LaTeX) — эталону нельзя верить
 
     def f(v):
         try:
@@ -424,12 +442,18 @@ def get_correct_roots(equation_latex: str, use_wolfram: bool = False,
         roots = _solve_wolfram(equation_latex)
         if roots is not None:
             return {'method': 'wolfram', 'roots': roots}
-    roots = _solve_symbolic(equation_latex)
-    if roots is not None:
-        return {'method': 'symbolic', 'roots': roots}
-    roots = _solve_numeric(equation_latex)
-    if roots is not None:
-        return {'method': 'numeric', 'roots': roots}
+    # Символьный + численный ОБЪЕДИНЯЕМ: символьный разворачивает корни
+    # сдвигами π/2π и теряет семейства с меньшим периодом (sin 4x → период π/2);
+    # численный находит все смены знака в окне, но слеп к касаниям нуля.
+    sym = _solve_symbolic(equation_latex)
+    num = _solve_numeric(equation_latex)
+    if sym is not None or num is not None:
+        roots = list(sym or [])
+        for r in (num or []):
+            if not any(abs(r - e) < 1e-6 for e in roots):
+                roots.append(r)
+        method = 'symbolic' if sym is not None else 'numeric'
+        return {'method': method, 'roots': sorted(roots)}
     if use_wolfram and not prefer_wolfram:
         roots = _solve_wolfram(equation_latex)
         if roots is not None:
@@ -707,7 +731,9 @@ def _parse_trig_formula(latex: str) -> list:
             continue
 
         for param_sym in used:
-            for k_val in range(-6, 7):
+            # диапазон должен покрывать окно [-2π, 4π] и для серий с малым
+            # периодом (πk/2, πk/3 после кратных углов)
+            for k_val in range(-40, 41):
                 try:
                     val = float(expr.subs(param_sym, k_val))
                     val = round(val, 8)
@@ -1042,7 +1068,9 @@ def check_solution(equation_latex: str,
     #  - остальное (противоречия, нет эталонных корней) → LLM
     if correct_roots is None or answer_check is None:
         score = None
-    elif answer_ok and not has_sympy_error:
+    elif answer_ok and not has_sympy_error and len(correct_roots) >= 3:
+        # ≥3 эталонных корней: вырожденный эталон (1-2 корня из-за битого
+        # LaTeX или частичного решения) не даёт права на уверенную единицу
         score = 1
     elif not answer_ok and has_sympy_error:
         score = 0

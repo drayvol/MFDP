@@ -1,0 +1,9 @@
+﻿id,source,stage_cause,stage
+203_1.png,holdout,OCR: аргумент π/6 прочитан как π/3,OCR
+235_1.png,holdout,OCR/чтение: период 2πk прочитан как πk (потеряна «2»),OCR
+236_1.png,holdout,OCR: потеряна вторая серия корней (неполный ответ),OCR
+482665_0.jpg,labels_full,Описка ученика в условии: 2√2(π−x) без cos (пограничный),Описка ученика в условии
+482672_0.jpg,labels_full,OCR: аргумент cos(π/3−x) искажён,OCR
+483482_0.jpg,labels_full,OCR: аргумент cos(π/3−x) искажён,OCR
+483601_0.jpg,labels_full,OCR: потерян коэффициент 4 в 4cos(x+π/4),OCR
+483663_0.jpg,labels_full,OCR: потеряна вторая серия корней (неполный ответ),OCR

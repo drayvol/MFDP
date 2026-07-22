@@ -1,0 +1,953 @@
+image,latex_pred,latex_gt,cer,seconds,status
+18_em_0.png,x_k x_k + y_k y_k,x_k xx_k + y_k yx_k,0.2105,73.66,ok
+18_em_1.png,\sqrt{48},\sqrt{48},0.0,21.52,ok
+18_em_10.png,26,26,0.0,28.72,ok
+18_em_11.png,q_t = 2q,q_t=2q,0.0,23.11,ok
+18_em_12.png,$$\frac{pe^t}{1-(1-p)e^t}$$,\frac{pe^t}{1-(1-p) e^t}\!,0.0357,24.46,ok
+18_em_13.png,4^2 + 4^2 + \frac{4}{4},4^2+4^2+\frac{4}{4},0.0,20.57,ok
+18_em_14.png,\frac{dy}{dx} = \frac{1}{\frac{dx}{dy}},\frac{dy}{dx} = \frac{1}{\frac{dx}{dy}},0.0,16.52,ok
+18_em_15.png,k=100000000,k = 1000000000,0.0714,51.96,ok
+18_em_16.png,m \ge 2,m\geq2,0.125,34.89,ok
+18_em_17.png,u(t) = \frac{u(0)}{1 - t u(0)},u(t)=\frac{u(0)}{1-tu(0)},0.0,28.54,ok
+18_em_18.png,\theta_3 = \theta_1 + \theta_2,\theta_3=\theta_1+\theta_2,0.0,16.21,ok
+18_em_19.png,y \neq x,y \neq x,0.0,25.18,ok
+18_em_2.png,C_1 y_1^{(n-1)} + C_2 y_2^{(n-1)} + \dots + C_n y_n^{(n-1)} = 0,C_1y_1^{(n-1)}+C_2y_2^{(n-1)}+\ldots+C_ny_n^{(n-1)}=0,0.0149,31.02,ok
+18_em_20.png,\frac{1}{p} + \frac{1}{q} = 1,\frac1p + \frac1q=1 \!,0.0,27.12,ok
+18_em_21.png,1011\ 1110\ 1110\ 0101_2,1011\ 1110\ 1110\ 0101_2,0.0,31.85,ok
+18_em_22.png,p_1^{\gamma_1} p_2^{\gamma_2} \dots p_n^{\gamma_n},p_1^{\gamma_1}p_2^{\gamma_2}\cdots p_n^{\gamma_n},0.0204,32.46,ok
+18_em_23.png,$$\frac{18 \div 6}{24 \div 6} = \frac{3}{4}$$,\frac{18 \div 6}{24 \div 6} = \frac{3}{4},0.0,30.92,ok
+18_em_24.png,\frac{7529536}{15625},\frac{7529536}{15625},0.0,52.36,ok
+18_em_3.png,"q_1, q_2, \dots, q_m","q_1, q_2, \ldots , q_m",0.0556,23.8,ok
+18_em_4.png,e^{-n},e^{-n} \!,0.0,36.89,ok
+18_em_5.png,\int g = \lim_{n \to \infty} \int g_n,\int g = \lim_{n \rightarrow \infty} \int g_n \!,0.1818,45.81,ok
+18_em_6.png,g(b) - g(a) = b - a,g(b)-g(a)=b-a,0.0,23.41,ok
+18_em_7.png,\sin^2 \theta,\sin^2\theta,0.0833,36.13,ok
+18_em_8.png,\chi_{LLL} \le \chi_{LL},x_{LLL}\leq x_{LL},0.5263,26.02,ok
+18_em_9.png,\frac{a}{b + \sqrt{c}},\frac{a}{b+\sqrt{c}},0.0,36.04,ok
+20_em_25.png,\sin(x+y) = \sin x \cos y + \cos x \sin y,\sin \left(x+y\right)=\sin x \cos y + \cos x \sin y,0.0227,44.54,ok
+20_em_26.png,ERROR: Gemma не ответила после всех попыток,\frac{9}{9 + \sqrt{9}},,25.53,error
+20_em_27.png,h_0 = \frac{\left(\frac{\rho+1}{\rho}\right)re + \left(\rho + 2 + \frac{2}{\rho}\right)r}{2 + \frac{2}{\rho}},R_o=\frac{\left( \frac{\beta + 1}{\beta} \right)r_e+ \left(\beta + 2 +\frac{2}{\beta}\right)r_{o}}{2 + \frac{2}{\beta}},0.3871,124.68,ok
+20_em_28.png,1.379|94171,1.379194171,0.0909,84.02,ok
+20_em_29.png,"(-\infty, \infty)","(-\infty,\infty) \!",0.0,15.29,ok
+20_em_30.png,\int S,I_\mathrm{S},1.3333,60.43,ok
+20_em_31.png,X X^{-1} = X^{-1} X = I,XX^{-1} = X^{-1}X = I,0.0,38.31,ok
+20_em_32.png,\frac{\Pi}{3},\frac{\pi}{3},0.0,38.82,ok
+20_em_33.png,$$h_a = \frac{h_1b_2 + h_2b_3 + h_3b_1}{b_1 - b_2}$$,R_\mathrm{a} = \frac{R_1R_2 + R_2R_3 + R_3R_1}{R_2},0.3333,159.77,ok
+20_em_34.png,\sin(a + b),\sin(a+b),0.0,30.19,ok
+20_em_35.png,\mu > 0,\mu \geq 0,0.4,29.87,ok
+20_em_36.png,e_5 - 5e_4,e_5-5e_4,0.0,37.79,ok
+20_em_37.png,$$\frac{3 \times 8^{2}}{2} + \frac{5 \times (-5)^{2}}{2} = \frac{3 \times 4^{2}}{2} + \frac{5 \times 4^{2}}{2}$$,\frac{3 \times 3^2}{2} + \frac{5 \times (-5)^2}{2} = \frac{3 \times {v_1}^2}{2} + \frac{5 \times {v_2}^2}{2},0.11,172.86,ok
+20_em_38.png,Y = t + H,Y_{t+1},0.5556,162.09,ok
+20_em_39.png,n^2 + n - n,n^2 + n - n,0.0,10.41,ok
+20_em_40.png,\sqrt{4x^5 + x},\sqrt{4x^5+x},0.0,31.78,ok
+20_em_41.png,g/5,9/5,0.3333,30.84,ok
+20_em_42.png,"The provided image does not contain a handwritten mathematical expression; it is a sketch of a graph showing a curve with axes. Therefore, there is no LaTeX formula to provide.",17,87.5,122.4,ok
+20_em_43.png,(648 + 648)^{\frac{1}{4}} + 8,(648+648)^\frac{1}{4}+8,0.087,36.83,ok
+20_em_44.png,8\text{ cm},8cm,0.3333,18.08,ok
+20_em_45.png,\sqrt{C_n},\sqrt{C_n},0.0,18.07,ok
+20_em_46.png,\frac{d_1 - 2}{d_1} \frac{d_2}{d_2 + 2},\frac{d_1-2}{d_1}\;\frac{d_2}{d_2+2}\!,0.0,25.62,ok
+20_em_47.png,5395,5395,0.0,8.71,ok
+20_em_48.png,f(1.77) = 3.19219201,f(1.99)=3.99219201,0.15,111.05,ok
+20_em_49.png,6\text{ft},6 ft,0.25,35.62,ok
+23_em_50.png,d^{-7},d^{-7},0.0,34.47,ok
+23_em_51.png,n = p_1^{e_1} p_2^{e_2} \dots p_m^{e_m},n = p_1^{e_1}p_2^{e_2} \ldots p_m^{e_m},0.0263,59.74,ok
+23_em_52.png,2p,2p,0.0,26.72,ok
+23_em_53.png,\frac{1}{3} + \frac{1}{3},\frac{1}{3} + \frac{1}{3},0.0,44.72,ok
+23_em_54.png,\beta_0 = 1000,\beta_0 = 1000,0.0,32.86,ok
+23_em_55.png,\sqrt{113},\sqrt{113},0.0,16.85,ok
+23_em_56.png,9 + 2,9 + 2,0.0,21.22,ok
+23_em_57.png,\sqrt{3^2 + 2^2} = \sqrt{13},\sqrt{3^2+2^2}=\sqrt{13},0.0,44.54,ok
+23_em_58.png,Z^d + Z,z^d+z,0.0,29.6,ok
+23_em_59.png,$$\sum_{r=1}^{n} ar^{b} = a \sum_{r=1}^{n} r^{b}$$,\sum_{r=1}^n ar^b = a\sum_{r=1}^n r^b,0.25,37.23,ok
+23_em_60.png,$$\frac{2}{3} + \frac{1}{9} = \left(\frac{7}{9}\right)$$,\frac{2}{3} + \frac{1}{9} = (\frac{7}{9}),0.0,39.08,ok
+23_em_61.png,ERROR: Gemma не ответила после всех попыток,\cos2\alpha,,27.78,error
+23_em_62.png,t^2 + t + x,t^2 + t + x,0.0,34.51,ok
+23_em_63.png,F = \sqrt{F_x^2 + F_y^2},F \ = \sqrt{F_x^2+F_y^2},0.0769,26.74,ok
+23_em_64.png,\log_{e}x,\log_e x,0.0,21.86,ok
+23_em_65.png,f(n-1),f(n-1),0.0,52.12,ok
+23_em_66.png,z^3 + z = z,z^3 + z = z,0.0,43.9,ok
+23_em_67.png,2((x+2)^2-4+1),2\left((x+2)^2 -4 +1\right),0.0,67.38,ok
+23_em_68.png,$$\frac{a-p}{\sqrt{pq}}$$,\frac{q-p}{\sqrt{pq}},0.0435,34.0,ok
+23_em_69.png,x \le 15,X \leq 15,0.1111,41.11,ok
+23_em_70.png,ERROR: Gemma не ответила после всех попыток,\alpha+\beta = \beta+\alpha,,25.34,error
+23_em_71.png,ERROR: Gemma не ответила после всех попыток,cT^{\prime},,25.61,error
+23_em_72.png,\sum_{i=1}^{n} x_n = \sum_{i=1}^{n} y_n,\sum_{i=1}^n x_n=\sum_{i=1}^n y_n,0.2162,20.56,ok
+23_em_73.png,B_{m+1},B_{m+1},0.0,9.42,ok
+26_em_75.png,ERROR: Gemma не ответила после всех попыток,1-2a+b-2ab=1-2b+a-2ab,,26.02,error
+26_em_76.png,-mp,-mp,0.0,20.08,ok
+26_em_77.png,x^i e_i = \sum_i x^i e_i,x^ie_i=\sum_i x^ie_i,0.0,18.83,ok
+26_em_78.png,169,169,0.0,20.11,ok
+26_em_79.png,-a + b + c,-a+b+c,0.0,12.35,ok
+26_em_80.png,\frac{319}{28} = 11.39,\frac{319}{28}=11.39,0.0,11.11,ok
+26_em_81.png,-2x + \sin(2x + 2) - 2,-2 x+\sin (2 x+2)-2,0.0417,24.65,ok
+26_em_82.png,\frac{1}{2}t^2u(t),\frac{1}{2}t^2u(t),0.0,13.84,ok
+26_em_83.png,d_t = \frac{a(t) - a(t-1)}{a(t)},\ d_t = \frac{a(t)-a(t-1)}{a(t)},0.0556,13.25,ok
+26_em_84.png,S_{\infty} = \lim_{n \to \infty} \frac{a(1-r^n)}{1-r} = \frac{a}{1-r},S_{\infty}=\lim_{n \rightarrow \infty}\frac{a(1-r^n)}{1-r}= \frac{a}{1-r},0.1,13.47,ok
+26_em_85.png,"\log u \, dg",\log_ug \!,0.4286,20.74,ok
+26_em_86.png,\log_a x,\log_a x,0.0,146.16,ok
+26_em_87.png,"\int x \cos(x) \, dx = x \sin(x) - \int \sin(x) \, dx",\int x\cos (x) dx = x\sin (x) - \int \sin (x) dx,0.1042,13.72,ok
+26_em_88.png,\vartheta^2 - \vartheta_{\vartheta}^2 = \vartheta_{\vartheta}^2,v^2-{v_v}^2=v_v^2,2.1429,85.15,ok
+26_em_89.png,x^2 + y^2 = l_1^2 + l_2^2 + 2l_1l_2c_2,x^2 + y^2 = l_1^2 + l_2^2 + 2 l_1 l_2 c_2,0.0,72.31,ok
+26_em_90.png,$$\int \frac{19}{\sqrt{9x-38}} dx$$,\int\frac{19}{\sqrt{9x-38}}dx,0.0323,14.63,ok
+26_em_91.png,k[a^{-1}],k[a^{-1}],0.0,24.56,ok
+26_em_92.png,-\frac{11r}{8},-\frac{11\pi}{8},0.2,51.97,ok
+26_em_93.png,4 \times 4 + 4 - 4,4\times4+4-4 \!,0.125,17.69,ok
+26_em_94.png,\left[\frac{1}{2}\sin^2(1)\right]-\left[\frac{1}{2}\sin^2(0)\right],\left[\frac {1}{2} \sin ^2 (1) \right] - \left[\frac {1}{2} \sin ^2 (0) \right],0.0488,42.7,ok
+26_em_95.png,\sqrt{a}\sqrt{b}=\sqrt{ab},\sqrt{a} \sqrt{b} = \sqrt{ab},0.0,13.79,ok
+26_em_96.png,4 + 4 + \frac{4}{4},4+4+\frac{4}{4},0.0,48.24,ok
+26_em_97.png,\sqrt{-4} = \sqrt{-1}\sqrt{4},\sqrt{-4} = \sqrt{-1}\sqrt{4},0.0,30.15,ok
+26_em_98.png,(\sqrt{2}x + 2)(x + 3),(\sqrt{2}x+2)(x+3),0.0,25.35,ok
+26_em_99.png,"10,000 + 1,000 = 11,000","\ 10,000 + 1,000 = 11,000",0.08,83.18,ok
+27_em_100.png,\sqrt{45},\sqrt{45},0.0,17.84,ok
+27_em_101.png,1 + \sqrt{5} = x_1 + y_1 \sqrt{5},1 + \sqrt{5} = x_1 + y_1\sqrt{5},0.0357,45.08,ok
+27_em_102.png,\lim_{a \to \infty} f(a),\lim_{a \rightarrow \infty} f(a) \!,0.2581,38.02,ok
+27_em_103.png,\exists y \exists x \in F,\exists y \exists x F,0.25,99.38,ok
+27_em_104.png,w = q_H - q_C,w = q_H - q_C,0.0,37.87,ok
+27_em_105.png,(a-2x)(a+2x),{(a - 2x)(a + 2x)},0.1111,31.68,ok
+27_em_106.png,\alpha^2 + \beta^2 = (\alpha + \beta)^2 - 2\alpha\beta,\alpha^2 + \beta^2 = (\alpha+\beta)^2-2\alpha\beta,0.0,30.27,ok
+27_em_107.png,\int kx^n dx = k \int x^n dx,\int kx^n dx = k \int x^n dx,0.0,15.2,ok
+27_em_108.png,0 + A,0+A,0.0,23.65,ok
+27_em_109.png,f^{(i+k)}(0) = f^{(i)}(0)f^{(k)}(0),f^{(i+k)}(0)=f^{(i)}(0)f^{(k)}(0),0.0,71.65,ok
+27_em_110.png,(29)-2(16)+(3)=29-32+3=0,(29)-2(16)+(3)=29-32+3=0,0.0,44.34,ok
+27_em_111.png,x^2 - y^2 - x^2 + 2xy + y^2 - 2xy - 2y^2,x^2 - y^2 = x^2 +2xy + y^2 - 2xy - 2y^2,0.025,114.69,ok
+27_em_112.png,M3,\mathrm{M}_3,0.3333,18.01,ok
+27_em_113.png,x = \frac{af(b) - bf(a)}{f(b) - f(a)},x = \frac {af(b) - bf(a)} {f(b) - f(a)},0.0,26.11,ok
+27_em_114.png,"\int \sin 2\theta \, d\theta",\int { \sin 2 \theta } d \theta,0.1481,26.6,ok
+27_em_115.png,7\sqrt{2},7\sqrt{2},0.0,22.09,ok
+27_em_116.png,v_7 + v_3 + v_4 - v_8 = 0,v_7 + v_3 + v_4- v_8 = 0,0.0,63.4,ok
+27_em_117.png,\cos \theta \sin \theta + \theta + \theta^2,\cos \theta \sin \theta +  \theta +  \theta^2,0.0,18.33,ok
+27_em_118.png,\sqrt{32} + \sqrt{32},\sqrt{32} + \sqrt{32},0.0,18.29,ok
+27_em_119.png,6778,6778,0.0,34.97,ok
+27_em_120.png,\sqrt{15},{\sqrt{15}},0.1818,23.59,ok
+27_em_121.png,1 - z + z^2 - z^3 + z^4 - z^5 + \dots,1 - z + z^2 - z^3 + z^4 - z^5 + \ldots,0.0263,34.41,ok
+27_em_122.png,\pm x \sqrt{b},\pm \sqrt[x] b,0.4286,80.94,ok
+27_em_123.png,\int 2x^{-2} dx,\int 2x^{-2}  dx,0.0,21.53,ok
+27_em_124.png,a \frac{0}{0} b,a \div b,0.75,32.78,ok
+28_em_125.png,\frac{2}{\sqrt{2} + \sqrt{2}},\frac{2}{\sqrt{2+\sqrt{2}}},0.08,38.07,ok
+28_em_126.png,\frac{\sum_{k=1}^{N} k^2}{a},\frac{\sum_{k=1}^N k^2}{a},0.16,17.71,ok
+28_em_127.png,"x, x_t","X,X_t",0.0,48.57,ok
+28_em_128.png,\frac{x^2}{9} - \frac{y^2}{49} = 1,\frac{x^2}{9}-\frac{y^2}{49}=1,0.0,30.59,ok
+28_em_129.png,-\frac{1}{\sqrt{2}}\left(\frac{b}{\sqrt{2}}-0\right),-\frac 1 {\sqrt 2} (\frac b {\sqrt 2} - 0 ),0.1,29.36,ok
+28_em_130.png,\log x + \log y = \log xy,\log{x} + \log{y} = \log{xy} \!,0.1667,21.75,ok
+28_em_131.png,zy + 2ey + 2z + 2y,zy + 2zy + 2z + 2y,0.0556,147.92,ok
+28_em_132.png,S/N,S/V,0.3333,51.65,ok
+28_em_133.png,3 = \frac{3}{2}(3^1 - 1) = 3,3=\frac{3}{2}(3^1-1)=3,0.0,57.06,ok
+28_em_134.png,\frac{\eta_A}{n},\frac{n_{A}}{n},0.3636,33.03,ok
+28_em_135.png,e_2 - 2e_1,e_2-2e_1,0.0,39.49,ok
+28_em_136.png,\Pi_t + 1,\pi_{t+1},0.1818,50.17,ok
+28_em_138.png,R_{0}^{0},\mathrm{R^0_0}\!,0.0,70.32,ok
+28_em_139.png,xyx + xy + yx + y = x^2y + xy + xy + y,xyx+xy+yx+y=x^2y+xy+xy+y,0.0,185.55,ok
+28_em_140.png,3(-5)^2 + 2(-5 - 2) - (-5)(2)^2,3(-5)^2+3(-5-2)-(-5)(2)^2,0.027,34.92,ok
+28_em_141.png,\frac{2AB}{A+B},\frac{2AB}{A + B},0.0,42.42,ok
+28_em_142.png,\frac{44467}{38973},\frac{44467}{38973},0.0,46.45,ok
+28_em_143.png,[[[s]]] = [s],[ [S] ]=[S],0.1818,36.17,ok
+28_em_144.png,\sum_c K_i^c,\sum_{i}{ k}_{i },0.3333,55.86,ok
+28_em_145.png,f(x) = \frac{\infty}{\infty},f(x)=\frac{\infty}{\infty},0.0,42.88,ok
+28_em_146.png,\frac{199}{11},\frac{199}{11},0.0,18.17,ok
+28_em_147.png,[B],[B],0.0,16.05,ok
+28_em_148.png,x(t) = x_1(t) + x_2(t),x(t) = x_1(t) + x_2(t),0.0,57.49,ok
+28_em_149.png,\frac{1}{x+y} - \frac{1}{x-y} = \frac{-2y}{x^2-y^2},\frac{1}{x+y} - \frac{1}{x-y} = \frac{-2y}{x^2-y^2},0.0,23.49,ok
+29_em_150.png,60^\circ,{60}^o\!,0.3333,30.9,ok
+29_em_151.png,Pa,\!\mathrm{Pa},0.0,44.71,ok
+29_em_152.png,\sqrt{-n} = i\sqrt{n},\sqrt{-n} = i\sqrt{n} \!,0.0,21.02,ok
+29_em_153.png,(a-b)^2 = a^2 - 2ab + b^2,(a-b)^2=a^2-2ab+b^2,0.0,15.26,ok
+29_em_154.png,$$\frac{4z-5}{(z-1)(z-2)}$$,\frac{4z-5}{(z-1)(z-2)},0.0,22.85,ok
+29_em_155.png,z^5 + z = z,z^5 + z = z,0.0,26.2,ok
+29_em_156.png,"(2, 2, 2, 0)","(2,2,2,0)",0.0,38.07,ok
+29_em_157.png,y = y',y = y \prime,0.5833,44.88,ok
+29_em_158.png,a^4 + a^6 + a^7 + a^9,\alpha^4+\alpha^6+\alpha^7+\alpha^9,0.4878,39.36,ok
+29_em_159.png,18,18,0.0,40.53,ok
+29_em_160.png,\sum a_j x_j,\sum a_j x_j,0.0,8.12,ok
+29_em_161.png,f(z_0) = \lim_{z \to z_0} f(z),f(z_0)=\lim_{z\rightarrow z_0} f(z),0.25,29.67,ok
+29_em_162.png,$$\frac{f'(x)}{g'(x)}$$,\frac{f \prime (x)}{g \prime (x)},0.4848,21.66,ok
+29_em_163.png,C_t = C + C = 2C,C_t = C + C = 2C,0.0,30.41,ok
+29_em_164.png,\cos \pi \frac{3}{2},\cos \pi z,0.7,52.23,ok
+29_em_165.png,7x^{2^{-1}} + 4x^{4^{-1}} + 1x^{1^{-1}},7x^{7-1}+4x^{4-1}+1x^{1-1},0.2778,118.16,ok
+29_em_166.png,\int \frac{-3x + 1}{x^2 + x} dx,\int \frac{3x+1}{x^2+x} dx,0.1034,25.23,ok
+29_em_167.png,\cos(nx) = 2\cos(x)\cos[(n-1)x] - \cos[(n-2)x],\cos(nx)=2\cos(x)\cos[(n-1)x]-\cos[(n-2)x],0.0,41.53,ok
+29_em_169.png,\frac{df}{dx} = \frac{1}{\frac{dx}{df}},\frac{df}{dx} = \frac{1}{\frac{dx}{df}},0.0,21.72,ok
+29_em_170.png,E(t) \le \bar{E}(0),E(t)\leq E(0),0.0714,22.28,ok
+29_em_171.png,\lim_{t \to c} a_1(t) = a_1,\lim_{t \rightarrow c} a_1(t) = a_1,0.2353,26.71,ok
+29_em_172.png,n > 0,n \geq 0,0.5,27.25,ok
+29_em_173.png,$$\frac{x^2 + \beta x + 40}{2x^3 + 27x^2 + 111x + 140}$$,\frac{x^2+13x+40}{2x^3+27x^2+111x+140},0.125,78.87,ok
+29_em_174.png,\lim \left| \frac{a_{n+1}}{a_n} \right| < 1,\lim \frac{|a_{n+1}x|}{|a_n|} <1,0.5429,40.31,ok
+31_em_175.png,\lim_{x \to c} f(x) = f(c),\lim_{x \rightarrow c} f(x) = f(c),0.2424,25.5,ok
+31_em_176.png,\left( \frac{\pi}{\sqrt{2}} \right),\left (\frac{\pi}{\sqrt{2}} \right),0.0,18.59,ok
+31_em_177.png,\alpha = 1,\alpha^{-1},0.3077,108.49,ok
+31_em_178.png,q + \omega,q+w\;,0.0,24.44,ok
+31_em_180.png,x^5 + y^5 - 5xy + 1 = 0,x^5+y^5-5xy+1=0,0.0,58.9,ok
+31_em_181.png,\frac{az^{-1}}{(1-az^{-1})^2},\frac{az^{-1} }{ (1-a z^{-1})^2 },0.0,14.5,ok
+31_em_182.png,$$\langle y \rangle (x) = (x) \left( \frac{y}{\bar{y}} \right)$$,(Y)(1) = (Y)(\frac{Y}{Y}),0.9524,110.62,ok
+31_em_183.png,\sqrt{9} \times \sqrt{5},\sqrt{9}\times\sqrt{5},0.0556,27.07,ok
+31_em_184.png,$$\frac{\sqrt{81} \times \sqrt{2}}{\sqrt{100} \times \sqrt{2}}$$,\frac{\sqrt{81}\times\sqrt{2}}{\sqrt{100}\times\sqrt{2}},0.0385,23.08,ok
+31_em_185.png,-P(\nu_2 - \nu_1),-P\left ( V_2-V_1 \right )\;,0.4286,17.78,ok
+31_em_187.png,50,50,0.0,21.49,ok
+31_em_188.png,\tan a = \frac{\sin a}{\cos a},\tan a = \frac {\sin a}{\cos a},0.0,31.18,ok
+31_em_189.png,x \cdot y,x.y,2.3333,27.55,ok
+31_em_190.png,\frac{1}{25} y^2 - \frac{8}{25} y,\frac{1}{25}y^2-\frac{8}{25}y,0.0,11.25,ok
+31_em_191.png,\sum_{j=1}^{m} a_j e_j,\sum_{j=1}^m a_j e_j,0.2,21.64,ok
+31_em_192.png,\int_{a}^{x} f(x) dx,\int_{a}^x f(x)dx,0.3571,30.35,ok
+31_em_193.png,"r_i + dr_i, p_i + dp_i","r_i+dr_i,p_i+dp_i",0.0,25.6,ok
+31_em_194.png,$$\frac{b^{22}}{5^y}$$,\frac{b^{2x}}{b^y},0.1111,34.08,ok
+31_em_195.png,1 \times 2 \times 3 \times 4 \times 5 \times 6 = 720,1 \times 2 \times 3 \times 4 \times 5 \times 6 = 720,0.0,39.36,ok
+31_em_196.png,\frac{3+9+7+3+6+10+4}{7}=6,\frac{3 + 9 + 7 + 3 + 6 + 10 + 4}{7} = 6,0.0,61.55,ok
+31_em_197.png,ERROR: Gemma не ответила после всех попыток,x^2-xy+xy-y^2,,27.69,error
+31_em_198.png,ERROR: Gemma не ответила после всех попыток,\lim_{x \rightarrow -\infty} p_2(x)>0 \!,,26.89,error
+31_em_199.png,ERROR: Gemma не ответила после всех попыток,\log a + \log b = \log ab,,27.49,error
+32_em_200.png,\frac{11}{8},\frac{\pi}{8},0.2727,82.35,ok
+32_em_201.png,\sum_{k=1}^{n}(ca_{k}) = c \sum_{k=1}^{n}(a_{k}),\sum_{k=1}^n (ca_k) = c \sum_{i=1}^n (a_k),0.2391,83.64,ok
+32_em_202.png,3N - 3 - 2 = 3N - 5,3N-3-2 = 3N-5,0.0,117.6,ok
+32_em_203.png,(\rightarrow),l-1,2.6,66.18,ok
+32_em_204.png,\pm\sqrt{x},\pm \sqrt x,0.1818,5.76,ok
+32_em_205.png,(a+bi)-(c+di)=(a-c)+(b-d)i,(a + bi) - (c + di) = (a - c) + (b - d)i,0.0,81.26,ok
+32_em_206.png,[S],[[S]],0.4,77.2,ok
+32_em_207.png,\int -\cos \phi d\phi,\int {  -\cos \phi } d \phi,0.125,42.4,ok
+32_em_208.png,b_u,b_\mathrm{u},0.0,39.95,ok
+32_em_209.png,\frac{f}{a} = \frac{b}{f},\frac{f}{a} = \frac{b}{f},0.0,20.52,ok
+32_em_210.png,\frac{1-2p}{\sqrt{np(1-p)}},\frac{1-2p}{\sqrt{np(1-p)}},0.0,21.64,ok
+32_em_211.png,Hcl,H_{cl},0.5,19.02,ok
+32_em_212.png,q - \sqrt{2},q-\sqrt{2},0.0,6.24,ok
+32_em_213.png,\sqrt{a} \times \sqrt{b} = \sqrt{ab},\sqrt a \times \sqrt b = \sqrt {ab},0.0882,9.87,ok
+32_em_214.png,"\int c \, dx",\int c dx,0.0,9.21,ok
+32_em_215.png,n^3,\!\mathrm{m}^3,0.3333,8.51,ok
+32_em_216.png,g(y) - g(x),g(y) - g(x),0.0,7.16,ok
+32_em_217.png,\sqrt{-1},\sqrt{-1},0.0,14.44,ok
+32_em_218.png,q^2 = qg = e,g^2=gg=e,0.1667,126.77,ok
+32_em_219.png,E_1 < E < E_2,E_1 < E < E_2,0.0,7.54,ok
+32_em_220a.png,$$d = (24c^3 + 48c^2z + 8z^3 + 24c^2z + 16cz)$$,d = (24z^5+48cz^3+8z^3+24c^2z+16cz),0.1163,288.93,ok
+32_em_220b.png,8z^7 + 24cz^5 + 24c^2z^3,8z^7+29cz^5+29c^2z^3,0.0833,55.71,ok
+32_em_220c.png,4e^3 + 6e^2 + 2e + 1,4c^3+6c^2+2c+1,0.15,59.64,ok
+32_em_221.png,n > 2,n\geq N,0.625,179.2,ok
+32_em_222.png,$$\frac{da}{dc} = \frac{c}{a}$$,\frac {da}{dc} = \frac {c}{a},0.0,37.59,ok
+32_em_223.png,The provided image contains illegible scribbles that do not form a recognizable mathematical expression.,(\pi),20.4,110.43,ok
+32_em_224.png,z = \sqrt{3}(\sqrt{2} + i),z=\sqrt{3}(\sqrt{2}+i),0.0,14.64,ok
+34_em_225.png,x^3 + 3x^2y + 3xy^2 + y^3,\!x^3+\!3x^2y+\!3xy^2+\!y^3,0.0,26.78,ok
+34_em_226.png,t - s,t-s,0.0,65.4,ok
+34_em_227.png,6588,6588,0.0,13.96,ok
+34_em_228.png,-y - 5(1),-y - 5(1),0.0,23.19,ok
+34_em_229.png,\sqrt{t},1 / t,1.0,22.78,ok
+34_em_230.png,(a+b)^2 = a^2 + 2ab + b^2,(a+b)^2=a^2+2ab+b^2,0.0,16.05,ok
+34_em_231.png,q_{eq} = 1 - p_{eq},q_{eq}=1-p_{eq},0.0,22.18,ok
+34_em_232.png,t_0^{-1} = t - \theta,{t_{\theta}}^{-1}=t_{-\theta},0.3714,26.17,ok
+34_em_233.png,f(5) = 25 = f(-5),f(5)=25=f(-5),0.0,23.63,ok
+34_em_234.png,$$\int_{0}^{\pi}(\sin(t)-t)dt=2-\frac{1}{2}\pi^{2}$$,\int^{\pi}_{0}\left(\sin(t)-t\right)dt=2-\frac{1}{2}\pi^2,0.0,45.13,ok
+34_em_235.png,1-\omega,1 - w,0.0,18.98,ok
+34_em_236.png,$$\frac{1}{25}[y^2 - 8y + 16 - 16]$$,\frac{1}{25}[y^2-8y+16-16],0.0,36.93,ok
+34_em_237.png,$$\frac{(n+1)((n+1)+1)}{2}$$,\frac{(n+1)((n+1)+1)}{2},0.0,62.75,ok
+34_em_238.png,x_1 + x_2 + \dots + x_n \neq 0,x_1+x_2+\cdots+x_n\neq 0,0.0323,43.38,ok
+34_em_239.png,\Delta x \Delta k \ge 1/2,\Delta x\Delta k \geq 1/2,0.08,43.28,ok
+34_em_240.png,\cos(3x) = 4\cos^3(x) - 3\cos(x),\cos(3x)=4\cos^{3}(x)-3\cos(x),0.0,51.11,ok
+34_em_241.png,\phi(\phi(n)),\phi \left( \phi \left( n \right) \right),0.1333,36.57,ok
+34_em_242.png,\frac{x^{2}}{x^{2}} \frac{x+1}{x+2},\frac{x^2}{x^2}\frac{x+1}{x+2},0.0,135.96,ok
+34_em_243.png,\frac{1}{\sqrt{\pi}} \sqrt{\pi} = 1,\frac{1}{\sqrt{ \pi}} \sqrt{\pi}=1,0.0,27.42,ok
+34_em_244.png,$$\frac{10}{3} = 3.333\dots$$,\frac{10}{3} = 3.333333333333333\ldots,0.3611,45.38,ok
+34_em_245.png,\gamma \to \infty,r \rightarrow\infty,0.5789,38.09,ok
+34_em_246.png,"v = (v_x, v_y, v_z)",{v} = (v_x v_y v_z),0.1333,102.09,ok
+34_em_247.png,$$\left(\sum_{k=1}^{n} a_{k}\right)^{\frac{1}{2}} \leq \sum_{k=1}^{n} a_{k}^{\frac{1}{2}}$$,\left( \sum_{k=1}^n a_k \right)^{\frac{1}{2}} \leq \sum_{k=1}^n a_k^{\frac{1}{2}} \!,0.129,67.36,ok
+34_em_248.png,q_i + a,q_i+a,0.0,43.04,ok
+34_em_249.png,\frac{2}{n\pi}(1 - \cos(n\pi)),\frac{2}{n \pi}\left(1 - \cos(n \pi)\right),0.0667,15.0,ok
+35_em_0.png,299 \quad 792 \quad 458,299\ 792\ 458,0.3077,20.87,ok
+35_em_1.png,EPE,\mathrm{EPE},0.0,17.01,ok
+35_em_10.png,gab,g_{ab},0.5,45.01,ok
+35_em_11.png,B = e_1 + e_2 + \dots + e_n,B  =  C_1 + C_2 + \ldots + C_n,0.1429,33.08,ok
+35_em_12.png,\int \frac{1}{p} dp = \int \frac{2}{a} dt,\int{\frac{1}{p}} dp = \int{\frac{z}{a}} dt,0.1515,13.27,ok
+35_em_13.png,(x \times x \times x \times x) \times (x \times x \times x),(x \times x \times x) \times (x \times x),0.439,16.77,ok
+35_em_14.png,x^3(x-(2a+3)(2a-3)),x^3 (  x - ( 2x + 3 ) (2x - 3) ),0.1481,67.4,ok
+35_em_15.png,0 \times 1 + 1 \times 2 + 2 \times 3,1 \times 1 + 1 \times 2 + 2 \times 2,0.0556,23.04,ok
+35_em_16.png,$$\sum_{m=1}^{\infty} \sum_{n=1}^{\infty} \frac{m^2 n}{3^m (m 3^n + n 3^m)}$$,\sum_{m=1}^\infty\sum_{n=1}^\infty\frac{m^2n}{3^m\left(m3^n+n3^m\right)},0.3881,52.45,ok
+35_em_17.png,x^2 + x + 1,x^2+x+1,0.0,12.16,ok
+35_em_18.png,"\pi \int_{0}^{x} x \, dx",\pi\int^1_0 x  dx,0.1333,203.61,ok
+35_em_19.png,2 \div 3,2\div3,0.3333,9.71,ok
+35_em_2.png,(x+2y)(x^2-2xy+4y^2),{(x + 2y)(x^2 - 2xy + 4y^2)},0.0714,13.0,ok
+35_em_20.png,\sqrt{38},\sqrt{38},0.0,5.96,ok
+35_em_21.png,-\sin \theta,- \sin \theta,0.0,12.09,ok
+35_em_22.png,\pi - \pi(x),x - \pi(x),0.3,46.19,ok
+35_em_23.png,y = y_0 + m(x - x_0),y =  y_o + m (x - x_o),0.1429,15.15,ok
+35_em_24.png,\sqrt{\left(\frac{\Delta x}{a}\right)^{2}+\left(\frac{\Delta y}{y}\right)^{2}},\sqrt{(\frac{\Delta x}{x})^2 + (\frac{\Delta y}{y})^2},0.02,45.05,ok
+35_em_3.png,\rho(F),\beta(F),0.625,7.13,ok
+35_em_4.png,\omega_1 + \omega_2,w_1+w_2,0.0,6.0,ok
+35_em_5.png,"E/[E,E]","E / [E, E]",0.2222,13.46,ok
+35_em_6.png,15 \div 5 = 3,{15} \div {5} = 3,0.2308,7.45,ok
+35_em_7.png,\sin(-45) = -\sin 45,\sin(-45) = -\sin 45,0.0,10.73,ok
+35_em_8.png,\lim_{z \to z_0} f(z) = k,\lim_{z \rightarrow z_0} f(z) = k,0.25,6.92,ok
+35_em_9.png,\sin(\theta) = \sin \theta,\sin(\theta) = \sin\theta,0.04,6.82,ok
+36_em_25.png,$$\frac{a^2}{a + \sqrt{a}}$$,\frac{a^2}{a+\sqrt{a}},0.0,6.35,ok
+36_em_26.png,\sum_{n=1}^{5}(2n+1),\sum_{n=1}^{5} (2n+1),0.0,11.74,ok
+36_em_27.png,f_d = \frac{A_{max} - A}{A_{max} - A_{min}},f_d = \frac{A_{max}-A}{A_{max}-A_{min}},0.0,15.58,ok
+36_em_28.png,12 \div 3,12 \div 3,0.0,6.47,ok
+36_em_29.png,c_1 y_1 + c_2 y_2,C_1y_1+C_2y_2,0.0,62.47,ok
+36_em_30.png,\tan V_i,\tan \gamma_{i},0.4615,29.66,ok
+36_em_31.png,\frac{\sqrt{162}}{\sqrt{200}},\frac{\sqrt{162}}{\sqrt{200}},0.0,8.24,ok
+36_em_32.png,\lim_{x \to 0} f(x),\lim_{x \rightarrow 0} f(x),0.3077,8.01,ok
+36_em_33.png,$$\beta_0(i) + \beta_1(i) + \beta_2(j) + \beta_3(k)$$,\beta_0(1)+\beta_1(i)+\beta_2(j)+\beta_3(k),0.0204,130.78,ok
+36_em_34.png,\sqrt{2}\sqrt{2}=2,\sqrt{2}\sqrt{2} = 2,0.0,7.54,ok
+36_em_35.png,Z_1 Z_2,z_1 z_2 \!,0.0,6.86,ok
+36_em_36.png,L_t = L + L = 2L,L_t = L + L = 2L,0.0,11.38,ok
+36_em_37.png,-f(-x),-f(-x),0.0,13.35,ok
+36_em_38.png,24\Pi,24\pi,0.0,52.9,ok
+36_em_39.png,$$\frac{(3)(3+1)}{2} = 6 = 1+2+3$$,\frac{(3)(3+1)}{2} = 6 = 1 + 2 + 3,0.0,20.3,ok
+36_em_40.png,\frac{15!}{10!5!},\frac{15!}{10!5!},0.0,9.63,ok
+36_em_41.png,y = c_1 y_1 + c_2 y_2 + \dots + c_n y_n,y=C_1y_1+C_2y_2+\ldots+C_ny_n,0.027,16.0,ok
+36_em_42.png,m \times p,m \times p,0.0,16.36,ok
+36_em_43.png,"(x', t')","(x^\prime,t^\prime)",0.7368,22.91,ok
+36_em_44.png,\phi > 1,p\geq 1,0.75,54.2,ok
+36_em_45.png,x + (-x) \ge 0 + (-x),x+(-x)\geq0+(-x),0.0385,13.52,ok
+36_em_46.png,x \neq 4,x\neq 4,0.0,9.52,ok
+36_em_47.png,70^\circ,70^o,0.0,6.65,ok
+36_em_48.png,\sum_{k} j[k],\sum_k j[k],0.0,9.95,ok
+36_em_49.png,1.6946961,1.6946961,0.0,24.91,ok
+37_em_0.png,g\theta = g\sin\theta,g_\theta = g  \sin\theta,0.087,57.4,ok
+37_em_1.png,P_1 = -P_2 + P_5 - P_6,p_1=-p_2+p_5-p_6,0.0,13.39,ok
+37_em_10.png,\frac{X}{V},\frac{X}{V},0.0,6.68,ok
+37_em_11.png,\omega - 2,w^{-2},0.375,6.25,ok
+37_em_12.png,u(x_b) = u_b(x_b),u(x_b)=u_b(x_b),0.0,16.49,ok
+37_em_13.png,80^\circ,80^o,0.0,8.09,ok
+37_em_14.png,\lim_{x \to 0} f(x) = 0,\lim_{x \rightarrow 0} f(x) = 0,0.2667,10.04,ok
+37_em_15.png,u \ge 0,u\geq 0,0.125,9.72,ok
+37_em_16.png,8\sqrt{5},8\sqrt{5},0.0,8.09,ok
+37_em_17.png,a\sqrt{b} \pm c\sqrt{b} = (a \pm c)\sqrt{b},a\sqrt b \pm c\sqrt b = \left( {a \pm c} \right)\sqrt b,0.1429,13.21,ok
+37_em_18.png,$$\frac{x \times x \times x \times x}{x \times x} = x \times x = x^2$$,\frac{x \times x \times x \times x}{x \times x} = x \times x = x^2,0.0,13.41,ok
+37_em_19.png,-\frac{\sqrt{2-\sqrt{2}}}{2},-\frac{\sqrt{2-\sqrt{2}}}{2},0.0,12.87,ok
+37_em_2.png,\left(\frac{1}{n\pi} - \frac{\cos(n\pi)}{n\pi}\right) + \left(\frac{1}{n\pi} - \frac{\cos(n\pi)}{n\pi}\right),\left(\frac{1}{n \pi} - \frac{\cos(n \pi)}{n \pi}\right) + \left(\frac{1}{n \pi} - \frac{\cos(n \pi)}{n \pi}\right),0.0674,113.7,ok
+37_em_20.png,0.9 - 0.9 = 0,0.9 - 0.9 = 0,0.0,6.45,ok
+37_em_21.png,(I - T)^{-1} = I + T + T^2 + T^3,(I-T)^{-1}=I+T+T^2+T^3,0.0,21.31,ok
+37_em_22.png,\int X(x) e^{-ax} a^x dx,\int X(x) e^{- a x } a^x dx,0.0,51.6,ok
+37_em_23.png,\sum p_i = \sum p_f,\sum p_i = \sum p_f,0.0,30.89,ok
+37_em_24.png,$$\lim_{n \to \infty} \frac{2}{n} \sum_{i=1}^{n} \frac{4i^2}{n^2}$$,\lim_{n\rightarrow\infty}\frac{2}{n}\sum_{i=1}^n\frac{4i^2}{n^2},0.2097,23.68,ok
+37_em_25.png,\sqrt[x]{b},\sqrt[x] b,0.1,8.09,ok
+37_em_26.png,\int_{a}^{b} f(x) dx = \int_{a}^{b} g(x) dx,\int_a^b f(x) dx = \int_a^b g(x) dx \!,0.0,28.63,ok
+37_em_27.png,"\alpha, \beta","\alpha, \beta",0.0,14.49,ok
+37_em_28.png,\sum F_z = 0,\sum F_z = 0,0.0,8.76,ok
+37_em_29.png,\sum F_x,\sum F_x,0.0,42.13,ok
+37_em_3.png,t - 6,t-6,0.0,18.32,ok
+37_em_30.png,f(f(x)) = g(g(x)),f(f(x)) = g(g(x)),0.0,21.46,ok
+37_em_31.png,M = E - e \sin \xi,M = E-e\sin E,0.2667,150.18,ok
+37_em_32.png,a_0 + a_1x + a_2x^2 + \dots,a_0+a_1x+a_2x^2+\cdots,0.0357,30.51,ok
+37_em_4.png,"(a_1, b_1)(a_1, b_2) = (a_1, b_2)(b_1, b_2)",(a_1\ b_1)(a_1\ b_2)=(a_1\ b_2)(b_1\ b_2),0.186,169.62,ok
+37_em_5.png,\frac{\sqrt{2+\sqrt{2}}}{2},\frac{\sqrt{2+\sqrt{2}}}{2},0.0,21.05,ok
+37_em_6.png,f(\lambda),y^\prime (x),0.75,17.37,ok
+37_em_7.png,\cos 6\theta,\cos 6 \theta,0.0769,8.7,ok
+37_em_8.png,\tan(3x) = \frac{3\tan(x) - \tan^3(x)}{1 - 3\tan^2(x)},\tan(3x)=\frac{3\tan(x)-\tan^{3}(x)}{1-3\tan^{2}(x)},0.0,11.46,ok
+37_em_9.png,y < b,y < b,0.0,7.24,ok
+500_em_108.png,s > 1,s\geq 1,0.5,22.19,ok
+500_em_109.png,b_2,b_\mathrm{L},0.3333,13.76,ok
+500_em_110.png,x = \sum_{i} x_i,x=\sum_{i}x_{i},0.0,23.5,ok
+501_em_0.png,\int \frac{1}{(ax^2 + bx + c)^n} dx,\int\frac{1}{(ax^2+bx+c)^n}  dx,0.0323,31.82,ok
+501_em_1.png,\sqrt{50},{\sqrt{50}},0.1818,8.19,ok
+501_em_10.png,$$P_t = R_t - I_t = (1 + i) P_{t-1} + (R_t - R_{t-1})$$,P_t=R_t-I_t=(1+i)P_{t-1}+(R_t-R_{t-1}),0.0185,125.0,ok
+501_em_11.png,"F = \{ \{l_{1,1}, \dots, l_{1,n_1}\}, \dots, \{l_{k,1}, \dots, l_{k,n_k}\} \}","F = \{ \{L_{1,1}, \ldots, L_{1,{n_1}}\}, \ldots , \{L_{k,1}, \ldots, L_{k,{n_k}}\} \}",0.0921,78.88,ok
+501_em_12.png,$$\frac{T_{H}^{\frac{1}{2}}V_{2}}{T_{L}^{\frac{1}{2}}V_{1}} = \frac{T_{c}^{\frac{1}{2}}V_{3}}{T_{c}^{\frac{1}{2}}V_{4}}$$,\frac{T_H^{\frac{f}{2}}V_2}{T_H^{\frac{f}{2}}V_1} = \frac{T_C^{\frac{f}{2}}V_3}{T_C^{\frac{f}{2}}V_4},0.0588,168.76,ok
+501_em_13.png,y < y',y<y\prime,0.5455,14.13,ok
+501_em_14.png,2\pi n^i e = 2\pi n^i + \frac{2\pi n^i}{2!} + \frac{2\pi n^i}{3!} + \frac{2\pi n^i}{4!} + \dots,2\pi n!e=2\pi n!+\frac{2\pi n!}{2}+\frac{2\pi n!}{3!}+\frac{2\pi n!}{4!}+\ldots,0.1609,232.55,ok
+501_em_15.png,$$\frac{29302}{75803} = \frac{7 \times 7 \times 13 \times 46}{7 \times 7 \times 13 \times 119} = \frac{46}{119}$$,\frac{29302}{75803} = \frac{7\times 7\times 13\times 46} {7\times 7\times 13\times 119} = \frac{46}{119},0.0583,187.43,ok
+501_em_16.png,Nxy,N_{XY},0.5,16.38,ok
+501_em_17.png,\mu \pm \sigma,\mu \pm \sigma,0.0,6.21,ok
+501_em_18.png,$$\frac{2GMr - 2r^3 \pm \sqrt{4r^4 - 8GMr^2 + 4G^2M^2}}{2(r^2 - GM)}$$,\frac{2GMr - 2r^3 \pm r\sqrt{4r^4 - 8GMr^2 + 4G^2M^2 - 4r^4 + 4GMr^2}}{2(r^2 - GM)},0.2048,112.38,ok
+501_em_19.png,$$\tan(5x) = \frac{5\tan(x) - 10\tan^3(x) + \tan^5(x)}{1 - 10\tan^2(x) + 5\tan^4(x)}$$,\tan(5x)=\frac{5\tan(x)-10\tan^{3}(x)+\tan^{5}(x)}{1-10\tan^{2}(x)+5\tan^{4}(x)},0.0,36.45,ok
+501_em_2.png,"m_i, v_i, f_i","m_i, v_i, f_i",0.0,25.5,ok
+501_em_20.png,"q = (x_q, y_q, \beta_q, \omega_q)","q = (x_q, y_q, z_q, w_q)",0.2381,11.88,ok
+501_em_21.png,\theta \rightarrow 0,\theta \rightarrow 0 \!,0.0,6.8,ok
+501_em_22.png,\exists \gamma \in x,\forall\gamma\in X,0.4444,186.23,ok
+501_em_23.png,\phi > 0,\phi > 0,0.0,7.46,ok
+501_em_24.png,\log \theta = b \log 2,\log v = b \log 2,0.3529,6.16,ok
+501_em_3.png,Ke,k_\mathrm{e},0.3333,18.33,ok
+501_em_4.png,\sup E \le \sup F,Sup E \leq Sup F,0.1875,8.97,ok
+501_em_5.png,\sqrt{50},{\sqrt{50}},0.1818,3.93,ok
+501_em_6.png,f(1.99999) = 3.99999,f(1.99999)=3.99999,0.0,47.72,ok
+501_em_7.png,SSE + SSAB + SSB + SSA,SSE + SSAB + SSB + SSA,0.0,34.18,ok
+501_em_8.png,\sin \alpha \sin \beta = \frac{1}{2} [\cos(\alpha - \beta) - \cos(\alpha + \beta)],\sin \alpha \sin \beta = \frac{1}{2}[\cos( \alpha - \beta) - \cos( \alpha + \beta)],0.0,17.12,ok
+501_em_9.png,$$\int \sum_{j=0}^{\infty} a_j z^j dz = \sum_{j=1}^{\infty} \frac{a_{j-1}}{j} z^j$$,\int \sum_{j=0}^\infty a_jz^j dz = \sum_{j=1}^\infty \frac{a_{j-1}}{j}x^j,0.4026,25.43,ok
+502_em_0.png,63,63,0.0,5.35,ok
+502_em_1.png,x^8 + x^6 + x^4 + x^2 + 1,x^8+x^6+x^4+x^2+1,0.0,13.71,ok
+502_em_10.png,\beta = 1,\beta=1,0.0,5.15,ok
+502_em_11.png,(1 - 2^{-s})(1 + \frac{1}{2^s} + \frac{1}{3^s} + \frac{1}{4^s} + \frac{1}{5^s} + \dots),(1-2^{-s})(1+\frac{1}{2^s}+\frac{1}{3^s}+\frac{1}{4^s}+\frac{1}{5^s}+\ldots),0.0122,31.71,ok
+502_em_12.png,RL,R_\mathrm{L},0.3333,21.06,ok
+502_em_13.png,e^x + 18x + 12,e^x + 18x + 12,0.0,13.21,ok
+502_em_14.png,p(a) = a^n + b_{n-1}a^{n-1} + \dots + b_3a^3 + b_2a + b_1,p(\alpha )\;=\;\alpha^m+b_{m-2}\alpha^{m-1}+\ldots+b_3\alpha^4+b_1\alpha+b_0,0.3793,194.74,ok
+502_em_15.png,$$\theta_{i+1} = \theta_i - \alpha_i$$,\theta_{i+1} = \theta_i - \alpha_i,0.0,8.55,ok
+502_em_16.png,$$\sqrt{v^2 - v_{\nu}^2} = \frac{v_{\nu}^2}{\sqrt{v^2 - v_{\nu}^2}}$$,\sqrt{v^2-{v_v}^2}=\frac {{v_v}^2}{\sqrt{v^2-{v_v}^2}},0.2542,50.16,ok
+502_em_17.png,\frac{d}{d\theta} e^{i\theta} = i e^{i\theta},\frac{d}{d\theta}e^{i\theta}=ie^{i\theta},0.0,18.43,ok
+502_em_18.png,9\sqrt{2},9{\sqrt{2}},0.2222,20.16,ok
+502_em_19.png,\frac{a}{b} + \frac{c}{b} = \frac{a+c}{b},\frac{a}{b}+\frac{c}{b} = \frac{a+c}{b},0.0,8.87,ok
+502_em_2.png,492,492,0.0,19.2,ok
+502_em_20.png,"$$\int \frac{1}{y} \frac{dy}{dx} dx = \int a \, dx$$",\int\frac{1}{y}\frac{dy}{dx}dx=\int adx,0.0541,17.82,ok
+502_em_21.png,a_0 + 3a_1 + 9a_2 + 27a_3 = 0,a_0+3a_1+9a_2+27a_3=0,0.0,24.25,ok
+502_em_22.png,2x(9x + 1)(3x + 1)^3,2x { ( 9x + 1) } { ( 3x + 1 ) } ^3,0.1667,24.52,ok
+502_em_23.png,0 + 0 + 0 + 0 + 0 + 0 = 0,0+0+0+0+0+0 = 0,0.0,16.05,ok
+502_em_24.png,61 \le x \le 69,61 \leq x \leq 69,0.1176,8.36,ok
+502_em_3.png,(x - 2)[(x^2 - x) + (5x - 5)],{(x - 2)[(x^2 - x) + (5x - 5)]},0.0645,14.39,ok
+502_em_4.png,\frac{-\infty}{\infty},\frac{-\infty}{\infty},0.0,7.55,ok
+502_em_5.png,z = \cos \theta + j \sin \theta,z = \cos{\theta} + j\sin{\theta},0.1562,10.85,ok
+502_em_6.png,"\mu(x, y) = B \sin(n\pi x) (e^{n\pi y} - e^{-n\pi y})","u(x, y) = B \sin(n \pi x)\left(e^{n \pi y} - e^{-n \pi y}\right)",0.1111,41.66,ok
+502_em_7.png,\sum_{k=1}^{n} a_k + \sum_{k=1}^{n} b_k,\sum_{k=1}^{n} a_k + \sum_{k=1}^{n} b_k,0.0,9.23,ok
+502_em_8.png,\int_{-\infty}^{\infty} e^{-\omega^2} d\omega = \sqrt{\pi},\int_{-\infty}^\infty e^{-w^2}dw = \sqrt{\pi},0.2041,10.3,ok
+502_em_9.png,\beta = 1,\beta=1,0.0,7.03,ok
+503_em_25.png,\sum Y_i,\sum Y_i,0.0,8.79,ok
+503_em_26.png,\lim_{z \to z_0} g(z),\lim_{z \rightarrow z_0} f(z),0.3214,23.55,ok
+503_em_27.png,\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2},\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2},0.0,25.15,ok
+503_em_28.png,y^{\frac{1}{5}} \le x^{\frac{1}{5}},y^{\frac{1}{b}} \leq x^{\frac{1}{b}},0.1429,11.69,ok
+503_em_29.png,\sin \phi + c,\sin \phi + c,0.0,16.82,ok
+503_em_30.png,\frac{-6x}{-6} < \frac{18}{-6},\frac{-6x}{-6} <  \frac{18}{-6},0.0,24.52,ok
+503_em_31.png,-\frac{15\pi}{8},-\frac{15\pi}{8},0.0,13.48,ok
+503_em_32.png,$F \neq H$,F \neq H,0.25,16.88,ok
+503_em_33.png,\mu_{e88} = \mu_0 \mu_r,\mu_{eff}=\mu_0\mu_r,0.1364,9.65,ok
+503_em_34.png,$$\frac{\sin(k)}{k}$$,\frac{\sin(k)}{k},0.0,15.08,ok
+504_em_35.png,(x \times x) \times (x \times x) \times (x \times x) = x \times x \times x \times x \times x \times x,\left(x \times x\right) \times \left(x \times x\right) \times \left(x \times x\right)=x \times x \times x \times x \times x \times x,0.0,190.04,ok
+504_em_36.png,$$\frac{112 \div 2}{126 \div 2} = \frac{56}{63}$$,\frac{112 \div 2}{126 \div 2} = \frac{56}{63},0.0,17.32,ok
+504_em_37.png,|y_2 - y_1|,|y_2 - y_1|,0.0,8.03,ok
+504_em_38.png,-\frac{\sin(n\pi)}{n\pi} + \frac{\sin(n\pi)}{n\pi},-\frac{\sin(n \pi)}{n \pi} + \frac{\sin(n \pi)}{n \pi},0.0727,24.64,ok
+504_em_39.png,\frac{\sqrt{27}}{\sqrt[3]{9}},\frac{\sqrt{27}}{\sqrt[3]{9}},0.0,11.01,ok
+504_em_40.png,2^{n-1} + 2^{n-2} + \dots + 2 + 1 = 2^n - 1,2^{n-1}+2^{n-2}\cdots 2+1=2^{n}-1,0.1395,39.94,ok
+504_em_41.png,-j = -\sqrt{-1},-j = -\sqrt{-1},0.0,14.27,ok
+504_em_42.png,$$\frac{1}{1-z} = 1 + x + x^2 + \dots + x^n + \dots$$,\frac{1}{1 - z} = 1 + x + x^2 + \ldots + x^n + \ldots,0.0392,95.61,ok
+504_em_43.png,2 \times 3 \times 4 \times x^2 \times x \times xy \times y^3 \times z \times z^2,2 \times 3 \times 4 \times x^2 \times x \times y \times y^3 \times z \times z^2,0.0127,155.34,ok
+504_em_44.png,ERROR: Gemma не ответила после всех попыток,8_{16},,111.56,error
+504_em_45.png,5x^2 + 2x + 3x + 5 + 7,5x^2 + 2x + 3x + 5 + 7,0.0,64.46,ok
+504_em_46.png,e^{2x},e^{2x},0.0,16.07,ok
+505_em_47.png,5 + 3 = (1 + 1 + 1 + 1 + 1) + (1 + 1 + 1) = 8,\ 5 + 3 = (1 + 1 + 1 + 1 + 1) + (1 + 1 +1)  = 8,0.0426,29.37,ok
+505_em_48.png,(a-x)(d-x) - bc = x^2 - (a+d)x + (ad-bc),(a-x)(d-x)-bc=x^2-(a+d)x+(ad-bc),0.0,29.91,ok
+505_em_49.png,1\sqrt{7} + 2\sqrt{7},{1\sqrt{7}+2\sqrt{7}},0.1053,9.66,ok
+505_em_50.png,\tan(-\sigma) = -\tan(\sigma),\tan(-\theta)=-\tan(\theta),0.25,8.14,ok
+505_em_51.png,|x^k - c^k| \frac{|x^k + x^{k-1}c + \dots + c^k|}{|x^k + x^{k-1}c + \dots + c^k|},|x^{\frac{1}{n}} - c^{\frac{1}{n}}| = \frac{|x^{\frac{1}{n}} - c^{\frac{1}{n}}||x^{\frac{n-1}{n}} + x^{\frac{n-2}{n}}c^{\frac{1}{n}} + \cdots + x^{\frac{1}{n}}c^{\frac{n-2}{n}}|}{|x^{\frac{n-1}{n}} + x^{\frac{n-2}{n}}c^{\frac{1}{n}} + \cdots + x^{\frac{1}{n}}c^{\frac{n-2}{n}} + c^{\frac{n-1}{n}}|},0.718,255.27,ok
+505_em_52.png,or1,or1,0.0,67.64,ok
+505_em_53.png,\sigma_x = \sqrt{\sigma_x^2},\sigma_x = \sqrt{\sigma_x^2},0.0,10.74,ok
+505_em_54.png,$$\sum_{n=1}^{k} x_{n}z_{n}$$,\sum_{n=1}^{k}x_nz_n,0.0,15.26,ok
+505_em_55.png,"$$\int \frac{d\sigma}{\sigma} = \int 2 \, dx$$",\int \frac{dv}{v}=\int 2dx,0.5769,16.4,ok
+505_em_56.png,\frac{1}{\sqrt{2}} + \frac{1}{\sqrt{2}}i,\frac 1 {\sqrt 2} + \frac 1 {\sqrt 2} i,0.1111,12.48,ok
+506_em_57.png,\frac{4}{4} + \frac{4}{4},\frac{4}{4}+\frac{4}{4},0.0,23.84,ok
+506_em_58.png,\cos(x-y) = \cos x \cos y + \sin x \sin y,\cos \left(x-y\right)=\cos x \cos y + \sin x \sin y,0.0227,21.8,ok
+506_em_59.png,y \in B,y \in B,0.0,21.84,ok
+506_em_60.png,bag_1,bag_1,0.0,31.1,ok
+506_em_61.png,$$\sqrt{\sqrt{\sqrt{4^{4!}}}}}$$,\sqrt{\sqrt{\sqrt{4^{4!}}}},0.037,20.19,ok
+506_em_62.png,a^2 + a = a^2 + a + 1 - 1 = -1,a^2+a=a^2+a+1-1=-1,0.0,23.64,ok
+506_em_63.png,\sqrt{x}\sqrt{y} = \sqrt{xy},{\sqrt{x}}{\sqrt{y}}={{\sqrt{x}{y}}},0.2667,21.42,ok
+506_em_64.png,\sqrt{7} + 2\sqrt{7},{\sqrt{7}+2\sqrt{7}},0.1111,13.81,ok
+506_em_65.png,x + \pi y + 6\pi z = 3\pi,x+\pi y+6\pi z=3\pi,0.0,29.45,ok
+506_em_66.png,2 \le A \le 4,2 \leq A \leq 4,0.1333,15.69,ok
+506_em_67.png,\lim_{n \to \infty} \frac{8}{n^3} \sum_{i=1}^{n} i^2,\lim_{n\rightarrow\infty}\frac{8}{n^3}\sum_{i=1}^ni^2,0.2453,23.81,ok
+507_em_68.png,3x^3 e^{3x},3x^3 e^{3x},0.0,139.69,ok
+507_em_69.png,c = \frac{w}{2} - \frac{w^2}{4},c = \frac{w}{2} - \frac{w^2}{4},0.0,24.51,ok
+507_em_70.png,-\infty \le x \le \infty,-\infty \leq x \leq \infty,0.0741,11.62,ok
+507_em_71.png,\sum_{n=1}^{10000} (10001 - n)^{-2},\sum_{n=1}^{10000} (10001-n)^{-2},0.0,23.09,ok
+507_em_72.png,\frac{7}{3}(b-a)(b^2+ab+a^2),\frac{1}{3}(b-a)(b^2+ab+a^2),0.0333,26.97,ok
+507_em_73.png,a(t) = \int a^{(1)} dt = \int a_0^{(1)} dt,a(t)=\int a^{(1)}dt=\int a^{(1)}_0dt,0.1,101.97,ok
+507_em_74.png,\cos(4\theta) + i\sin(4\theta) = (\cos\theta + i\sin\theta)^4,\cos 4 \theta + i \sin 4 \theta = { ( \cos \theta + i \sin \theta ) }^4,0.1791,28.93,ok
+507_em_75.png,b,\left[ b \right],0.6667,42.73,ok
+507_em_76.png,4 \times 4 + 4 + 4,4\times4+4+4 \!,0.125,30.88,ok
+507_em_77.png,\sqrt[3]{(2)(9)(12)} = \sqrt[3]{216} = 6,\sqrt[3]{(2)(9)(12)} = \sqrt[3]{216} = 6,0.0,33.12,ok
+508_em_78.png,2^2 b_2 + 2b_1 + b_0,2^2{b_2} + 2{b_1} + b_0,0.1739,87.23,ok
+508_em_79.png,\frac{a^2-a\sqrt{a}}{a-1},\frac{{a^2}-a\sqrt{a}} {a-1},0.069,21.28,ok
+508_em_80.png,M_2,\mathrm{M}_2,0.0,16.08,ok
+508_em_82.png,-abx - b^2y + a^2y + aby = 0,-abx-b^2y+a^2y+abz=0,0.0345,125.84,ok
+508_em_83.png,"(a_1, b_3 - a_3, b_1)",(a_1 b_3 - a_3 b_1),0.1176,168.17,ok
+508_em_84.png,z = a + bj,z = a + bj,0.0,12.66,ok
+508_em_85.png,g \cdot 8,9.8,2.6667,51.04,ok
+508_em_86.png,\sqrt{45} = \sqrt{9 \times 5} = 3\sqrt{5},\sqrt{45} = \sqrt{ 9 \times 5} = 3 \sqrt{5},0.025,29.18,ok
+508_em_87.png,v_v = v \sin \Theta,v_v=v \sin \theta \;,0.0,68.68,ok
+508_em_88.png,f(a)f(b)=f(a+b),f(a)f(b)=f(a+b),0.0,15.56,ok
+509_em_89.png,$(21 + 7j) \div 7 = 21 \div 7 + 7j \div 7 = 3 + j$,(21 + 7j) \div 7 = 21 \div 7 + 7j \div 7 = 3 + j,0.0417,46.73,ok
+509_em_90.png,\pm\sqrt{6},\pm\sqrt{6},0.0,20.29,ok
+509_em_91.png,\mu < 6,\mu < 6,0.0,9.33,ok
+509_em_92.png,\lim_{x \to \infty} p_{th}(x) = \infty,\lim_{x \rightarrow \infty} p_k(x) = \infty \!,0.2857,30.78,ok
+509_em_93.png,|S|,\left|S\right|,0.7857,11.15,ok
+509_em_94.png,b_1 B_1 + b_2 B_2 + b_3 B_3,b_1B_1 + b_2B_2 + b_3B_3,0.0,30.2,ok
+509_em_95.png,e_{PVT},e_{PVT},0.0,26.93,ok
+509_em_96.png,"x, y, z, t","x,y,z,t",0.0,9.94,ok
+509_em_97.png,(d-1)(d+1),(d - 1)(d + 1) \!,0.0,9.44,ok
+509_em_98.png,\sigma_p = \sqrt{\sigma_p^2},\sigma_p = \sqrt {\sigma_p^2},0.0,18.87,ok
+509_em_99.png,"\int \frac{x \, dx}{s^3} = -\frac{1}{s}",\int\frac{x\;dx}{s^3} = -\frac{1}{s},0.0645,53.94,ok
+510_em_100.png,\int \frac{dx}{x} + \int \frac{2}{x+1} dx,\int \frac{dx}{x} + \int \frac{2}{x+1} dx,0.0,38.91,ok
+510_em_101.png,$$\frac{6 \div 2}{10 \div 2} = \frac{3}{5}$$,\frac{6 \div 2}{10 \div 2} = \frac{3}{5},0.0,37.44,ok
+510_em_102.png,m \vee v,mv,3.0,156.37,ok
+510_em_103.png,"\int x \sin x \, dx",\int x \sin x  dx,0.0,51.21,ok
+510_em_104.png,u^2 = u_1^2 + u_2^2 + u_3^2,u^2 = {u_1}^2 + {u_2}^2 + {u_3}^2 \!,0.4848,40.64,ok
+510_em_105.png,\frac{5}{3},\frac{4}{3},0.1429,30.08,ok
+510_em_106.png,\sqrt{ab} = \sqrt{a}\sqrt{b},\sqrt{ab} = \sqrt{a}\sqrt{b},0.0,33.95,ok
+510_em_107.png,\sqrt{ab} = \sqrt{a}\sqrt{b},\sqrt{ab} = \sqrt{a}\sqrt{b},0.0,23.98,ok
+511_em_250.png,rot,\mbox{ rot },0.7,40.65,ok
+511_em_251.png,\frac{3}{7} - \frac{2}{7} = \frac{1}{7},\frac{3}{7} - \frac{2}{7} = \frac{1}{7},0.0,13.41,ok
+511_em_252.png,n(-1)^n,n (-1)^n,0.1,30.53,ok
+511_em_253.png,Xfg,X_{fg},0.5,35.52,ok
+511_em_255.png,[A]A,[A]A,0.0,38.04,ok
+511_em_256.png,ERROR: Gemma не ответила после всех попыток,{(x^4 + 4x^2 + 4) - 4x^2},,26.61,error
+511_em_257.png,He,Hz,0.5,53.23,ok
+511_em_258.png,\sum_{i=1}^{n} a_i,\sum_{i=1}^n a_i,0.2353,21.08,ok
+511_em_259.png,\sin x + \sin y = 2 \sin \left( \frac{x+y}{2} \right) \cos \left( \frac{x-y}{2} \right),\sin x+\sin y=2\sin \left( \frac{x+y}{2} \right) \cos \left( \frac{x-y}{2} \right),0.0167,56.91,ok
+511_em_260.png,\int \pm dH,\int I dt,0.4444,27.28,ok
+511_em_262.png,ERROR: Gemma не ответила после всех попыток,\lim_{n\rightarrow\infty}\frac{x^3}{n^3}\frac{2n^3+3n^2+n}{6},,27.02,error
+511_em_264.png,(e^8 - 9) / 0,(e^8-9)/9,0.2727,99.96,ok
+511_em_265.png,bR,b_\mathrm{R},0.3333,9.79,ok
+511_em_266.png,F=0,\mathrm{F^1_0}\!,0.6,135.27,ok
+511_em_267.png,\frac{\sqrt{a}}{\sqrt{b}} = \sqrt{\frac{a}{b}},\frac{\sqrt{a}}{\sqrt{b}} = \sqrt{\frac{a}{b}},0.0,28.61,ok
+511_em_268.png,\log(1+x),\log(1+x),0.0,25.7,ok
+511_em_269.png,\sum_{k=2}^{100} (-1)^k \frac{1}{k^2},\sum_{k=2}^{100} (-1)^k \frac{1}{k^2},0.0,22.18,ok
+511_em_270.png,$$\frac{1}{2} \int_{1}^{5} \cos(u) du$$,\frac{1}{2} \int_{1}^{5}\cos(u)du,0.0417,22.11,ok
+511_em_271.png,f+g,f+g,0.0,54.58,ok
+511_em_272.png,\tan(-\theta) = -\tan \theta,\tan (- \theta)= -\tan \theta,0.0312,16.96,ok
+511_em_273.png,x = \beta,\ x = \beta,0.1818,19.86,ok
+512_em_275.png,3m,3m,0.0,23.35,ok
+512_em_276.png,y_{i+1} = y_i + \int_{x_i}^{x_{i+1}} f dx,y_{i+1} = y_i + \int_{x_i}^{x_{i+1}} f dx \!,0.0,24.58,ok
+512_em_277.png,ab^2 + a(b-c) - bc^2,ab^2+a(b-c)-bc^2,0.0,56.84,ok
+512_em_278.png,\sqrt{75},\sqrt{75},0.0,27.74,ok
+512_em_279.png,$$\frac{\bar{z}^{-1}(1 + 4\bar{z}^{-1} + \bar{z}^{-2})}{(1 - \bar{z}^{-1})^4}$$,\frac{z^{-1} (1 + 4 z^{-1} + z^{-2} )}{(1-z^{-1})^4},0.0,54.87,ok
+512_em_280.png,30000003,3.00000003,0.2,17.96,ok
+512_em_281.png,\frac{P}{t},\frac{p}{t},0.0,34.27,ok
+512_em_282.png,\sqrt[3]{x^2},\sqrt[3]{x^2},0.0,34.94,ok
+512_em_283.png,x^2 + 2xy + y^2 = (x + y)^2,{x^2+2xy+y^2=(x+y)^2},0.069,45.26,ok
+512_em_284.png,(6)(6)(6)=216,(6)(6)(6) = 216,0.0,46.93,ok
+512_em_285.png,X_n^2,X_n^2,0.0,23.91,ok
+512_em_286.png,\frac{e^a}{e^b} = e^{a-b},\frac {e^a} {e^b} = e^{a-b},0.0,24.08,ok
+512_em_287.png,\sqrt{17} \div \sqrt{5},{{\sqrt{17}}\div{\sqrt{5}}},0.24,42.67,ok
+512_em_288.png,2\text{ m},2 \mbox{ m},0.75,49.36,ok
+512_em_289.png,\frac{1}{8},\frac{1}{8},0.0,24.09,ok
+512_em_290.png,2 \sum_{x=1}^{n} x - \sum_{x=1}^{n} 1,2\sum_{x=1}^n x - \sum_{x=1}^n 1,0.2647,36.87,ok
+512_em_291.png,2.9999,2.9999,0.0,9.82,ok
+512_em_292.png,\int (\sin(t) - t) dt = -\cos(t) - \frac{1}{2}t^2,\int \left(\sin(t)-t\right)dt=-\cos(t)-\frac{1}{2}{t}^{2},0.0222,17.61,ok
+512_em_293.png,$$\lim_{n \to \infty} \frac{4}{3} \frac{2n^2 + 3n + 1}{n^2}$$,\lim_{n\rightarrow\infty}\frac{4}{3}\frac{2n^2+3n+1}{n^2},0.1579,68.82,ok
+512_em_294.png,4x = x + x + x + x,4x = x+x+x+x,0.0,27.95,ok
+512_em_295.png,"a, \dots, f","a,\ldots,f",0.1,833.07,ok
+512_em_296.png,Kg,\mathrm{kg},0.0,27.87,ok
+512_em_297.png,\forall z,\mbox{all }z,0.4545,57.73,ok
+512_em_298.png,\frac{1}{5} + \frac{3}{5} = \frac{1+3}{5} = \frac{4}{5},\frac{1}{5} + \frac{3}{5} = \frac{1+3}{5} = \frac{4}{5},0.0,13.83,ok
+512_em_299.png,p(1-p),p(1-p),0.0,17.91,ok
+513_em_300.png,\log_a xy = \log_a x + \log_a y,\log_{a}xy = \log_{a}x + \log_{a}y,0.0357,26.47,ok
+513_em_301.png,\sin(-B) = -\sin B,\sin(-B) = -\sin B,0.0,24.52,ok
+513_em_302.png,c \ge b,c\geq b,0.125,13.61,ok
+513_em_303.png,$$\frac{2}{\sqrt{3}-1} \times \frac{\sqrt{3}+1}{\sqrt{3}+1} = \frac{2(\sqrt{3}+1)}{3-1} = \sqrt{3}+1$$,\frac{2}{\sqrt{3} - 1} \times \frac{\sqrt{3}+1}{\sqrt{3}+1} = \frac{2\left(\sqrt{3}+ 1\right)}{3-1} = \sqrt{3}+1,0.0,26.29,ok
+513_em_304.png,C = 2\pi r,\pi d\ = 2\pi r,0.4,33.84,ok
+513_em_305.png,\cos(\beta),\cos (\beta),0.0833,13.92,ok
+513_em_306.png,R_f,R_\mathrm{f},0.0,22.57,ok
+513_em_307.png,x(x^2 - 2xy + 4y^2) + 2y(x^2 - 2xy + 4y^2),{x(x^2 - 2xy + 4y^2) + 2y(x^2 - 2xy + 4y^2)},0.0455,40.89,ok
+513_em_308.png,[a][b] = [ab],[a][b]=[ab],0.0,25.15,ok
+513_em_309.png,(c + id)(c - id),(c+id) (c-id),0.0588,52.81,ok
+513_em_310.png,8 + 7,8 + 7,0.0,10.21,ok
+513_em_311.png,10^{\frac{1}{10}},10^\frac{1}{10},0.1538,22.19,ok
+513_em_312.png,(\cos \theta + i \sin \theta)^n = \cos n\theta + i \sin n\theta,{ ( \cos \theta + i \sin \theta ) }^n = \cos n \theta + i \sin n \theta,0.0597,28.68,ok
+513_em_313.png,P_1,\mathrm{P_1}\!,0.0,24.93,ok
+513_em_314.png,$$\int_{-1}^{1} (f(x) - 1/2)^2 dx$$,\int_{-1}^1 (f(z)-1/2)^2 dx,0.1935,86.0,ok
+513_em_316.png,$$\lim_{x_n} F_{x_n}(a) = F_x(a)$$,\lim F_{x_n}(a) = F_x(a),0.25,122.32,ok
+513_em_317.png,\frac{7x}{7} = \frac{14}{7},\frac{7x}{7}  = \frac{14}{7},0.0,10.34,ok
+513_em_318.png,z - w \neq w - z,z-w\neq w-z,0.0,14.43,ok
+513_em_319.png,x > A,x > A,0.0,23.27,ok
+513_em_320.png,kN,kN,0.0,41.66,ok
+513_em_321.png,"q_1, q_2, \dots, q_m","q_1, q_2, \ldots , q_m",0.0556,18.4,ok
+513_em_322.png,x_{LL} \le x_L,x_{LL}\leq x_{L},0.1333,24.0,ok
+513_em_323.png,\sum \pi r^2 = \pi \sum r^2,\sum \pi r^2 = \pi \sum r^2,0.0,22.01,ok
+513_em_324.png,\sqrt{a} + \sqrt{b},\sqrt {a } + \sqrt {b},0.0,17.31,ok
+514_em_325.png,\frac{x \times x \times x \times x \times x}{x \times x \times x},\frac{x \times x \times x \times x \times x}{x \times x \times x},0.0,179.55,ok
+514_em_326.png,\frac{1}{6} \int \frac{u^6}{2} du + \frac{1}{6} \int \frac{7u^5}{2},\frac{1}{6}\int \frac{u^6}{2} du + \frac{1}{6} \int \frac{2u^5}{2},0.0192,74.71,ok
+514_em_330.png,kg,\!\mathrm{kg},0.0,51.28,ok
+514_em_332.png,20x - 8y = 20,20x - 8y = 20,0.0,22.85,ok
+514_em_333.png,\beta_n + 1,\beta_{n+1},0.1538,26.21,ok
+514_em_334.png,\sum_{n=1}^{10} (2n+1) - \sum_{n=1}^{4} (2n+1),\sum_{n=1}^{10} (2n+1)- \sum_{n=1}^{4} (2n+1),0.0,33.11,ok
+514_em_335.png,$$\frac{\sqrt{2-\sqrt{2}}}{2}$$,\frac{\sqrt{2-\sqrt{2}}}{2},0.0,9.46,ok
+514_em_336.png,$ds$,\mathrm{d}s,1.0,14.67,ok
+514_em_337.png,vv^{-1},\!VV^{-1},0.0,40.29,ok
+514_em_338.png,8c^{2}+24c^{3}z+24c^{2}z^{4}+8c^{3}z^{3}+8c^{4}z+8c^{5}z,8z^7 + 24cz^5 + 24c^2z^3 + 8cz^3 + 8c^3z + 8c^2z,0.2083,190.28,ok
+514_em_339.png,\frac{f(a) - f(b)}{a - b},\frac{f(a) - f(b)}{a-b},0.0,33.72,ok
+514_em_340.png,-1001y = -999,-1001y=-999,0.0,23.6,ok
+514_em_341.png,\tan \alpha_i,\tan \alpha_i,0.0,40.91,ok
+514_em_342.png,\sqrt{x} - \frac{x}{\sqrt{x}},\sqrt {x} = \frac {x} {\sqrt {x}},0.0435,28.7,ok
+514_em_343.png,-e^{x}\cos(x) + \int e^{x}\cos(x)dx,-e^{x} \cos (x) + \int e^{x} \cos (x) dx,0.0857,76.27,ok
+514_em_345.png,\frac{\pm \infty}{\pm \infty},\frac{\pm \infty}{\pm \infty},0.0,11.3,ok
+514_em_346.png,m^2,\!\mathrm{m}^2,0.0,37.4,ok
+514_em_347.png,r = \lim \frac{|a_n|}{|a_{n+1}|},r=\lim \frac{|a_n|}{|a_{n+1}|},0.0,58.43,ok
+514_em_348.png,\frac{-2y}{x^2-y^2} = \frac{-2y}{x^2-y^2},\frac{-2y}{x^2-y^2} = \frac{-2y}{x^2-y^2},0.0,14.7,ok
+515_em_350.png,\sin(\beta),\sin (\beta),0.0833,24.32,ok
+515_em_351.png,1 = 1(1)(1),1 = 1(1)(1),0.0,20.08,ok
+515_em_352.png,AA^T = A^TA,AA^T = A^TA,0.0,26.92,ok
+515_em_353.png,a(b+k) = ab + ak,a(b+k)=ab+ak,0.0,19.66,ok
+515_em_354.png,4\sqrt{3},4\sqrt{3},0.0,8.57,ok
+515_em_355.png,\frac{1}{1} - \frac{1}{n+1} = \frac{n}{n+1},\frac{1}{1}-\frac{1}{n+1}=\frac{n}{n+1},0.0,29.31,ok
+515_em_356.png,X \rightarrow O,x \rightarrow 0 \!,0.0667,28.67,ok
+515_em_358.png,f(t) \quad g(t),f(t)g(t),0.125,38.12,ok
+515_em_359.png,"(\frac{4}{3}, \frac{2}{3}, \frac{4}{3})","(4/3,2/3,4/3)",1.3846,24.48,ok
+515_em_360.png,C^\alpha,\mathrm{C}^{\alpha},0.2,22.42,ok
+515_em_361.png,\sqrt{7} + 2\sqrt{7} = 1\sqrt{7} + 2\sqrt{7} = 3\sqrt{7},{\sqrt{7}+2\sqrt{7}}={1\sqrt{7}+2\sqrt{7}}={3\sqrt{7}},0.1154,24.69,ok
+515_em_362.png,v \ge 0,v \geq 0,0.125,27.36,ok
+515_em_363.png,\frac{d_2}{d_2 - 2},\frac{d_2}{d_2-2}\!,0.0,16.97,ok
+515_em_364.png,$$\sin x - \sin y = 2\cos\left(\frac{x+y}{2}\right)$$,\sin x-\sin y=2\cos \left( \frac{x+y}{2} \right),0.0256,83.15,ok
+515_em_365.png,\frac{16}{16} - \frac{1}{16},\frac{16}{16} - \frac{1}{16},0.0,48.37,ok
+515_em_367.png,(\tan x - 3)(\tan x + 1) = 0,(\tan x -3)(\tan x +1) = 0,0.0,18.83,ok
+515_em_368.png,\text{Im},\mathrm{Im},0.0,17.87,ok
+515_em_369.png,a^2 + ab + ba + b^2 = a + b,a^2+ab+ba+b^2=a+b,0.0,17.2,ok
+515_em_370.png,X \times 35,x_{B5},1.6667,98.61,ok
+515_em_371.png,\frac{1}{4\pi\epsilon_0},\frac {1}{4\pi E_0},0.4375,32.76,ok
+515_em_372.png,\int -9e^{-3x} dx,\int { -9e^{-3x}} dx,0.0952,36.6,ok
+515_em_373.png,R \Delta,\mathrm{R_1},2.3333,61.24,ok
+515_em_374.png,\sin(\theta) + i\cos(\theta),\sin(\theta) + i\cos(\theta),0.0,8.56,ok
+516_em_376.png,e^{-1},2^{-4},0.25,125.68,ok
+516_em_377.png,\frac{1}{2}x + \frac{1}{2} - \frac{1}{2} = \frac{1}{2} - \frac{1}{2},\frac{1}{2}x + \frac{1}{2} - \frac{1}{2} = \frac{1}{2}- \frac{1}{2},0.0,36.45,ok
+516_em_378.png,5\partial + 3\partial,5j + 3j,2.2857,34.47,ok
+516_em_379.png,$$\lim_{n \to \infty} f_n(x) = 0$$,\lim_{n \rightarrow \infty} f_n(x) =0 \!,0.2162,9.5,ok
+516_em_380.png,4 + 4 - 4 + \sqrt{4},4 + 4 - 4 + {\sqrt4},0.1,37.0,ok
+516_em_382.png,0 = x^3 + 2x^2 - x + 1,0 = X^3 + 2X^2 - X + 1,0.0,18.0,ok
+516_em_383.png,v(x),r(x),0.25,37.03,ok
+516_em_384.png,x_k x y_k + y_k y y_k,x_k xy_k + y_k yy_k,0.2105,176.85,ok
+516_em_385.png,\int [g(x)]^n d[g(x)],\int [g(x)]^n d[g(x)],0.0,19.86,ok
+516_em_386.png,"\{a, z\}",\{a\},0.4,129.07,ok
+516_em_387.png,5 - 3 = (1 + 1 + 1 + 1 + 1) - (1 + 1 + 1) = 2,\ 5 - 3 = (1+1+1+1+1) - (1+1+1) = 2,0.0426,49.1,ok
+516_em_388.png,$$\sqrt{\alpha^2 - \beta^2 t}$$,\sqrt{\alpha^2 - \beta^2} t,0.0769,36.92,ok
+516_em_389.png,92.08553692\dots,92.08553692\ldots \,0.1579,22.89,ok
+516_em_392.png,"-\sqrt{z-c}, +\sqrt{z-c}","-\sqrt{z-c} ,  +\sqrt{z-c}",0.0,46.29,ok
+516_em_393.png,Nm,\!\mathrm{Nm},0.0,39.22,ok
+516_em_394.png,\int f(ax) dx = \frac{1}{a} \int f(x) dx,\int f(ax) dx = \frac{1}{a} \int f(x)  dx,0.0,49.54,ok
+516_em_395.png,n \neq 0,n\neq 0,0.0,50.91,ok
+516_em_396.png,\left(\frac{a}{b}\right)^n = \frac{a^n}{b^n},\left( \frac{a}{b} \right)^{n}=\frac{a^n}{b^n},0.0,12.49,ok
+516_em_397.png,v_1^2 + 2v_1v_2 + v_2^2 = \vec{v}_1^2 + \vec{v}_2^2,{v_1}^2 + 2v_1v_2 + {v_2}^2 = {v_1}^2 + {v_2}^2,0.4255,211.62,ok
+516_em_398.png,\sin(x-y) = \sin x \cos y - \cos x \sin y,\sin \left(x-y\right)=\sin x \cos y - \cos x \sin y,0.0227,13.72,ok
+516_em_399.png,\frac{3}{8},\frac{3}{8},0.0,19.7,ok
+517_em_400.png,\frac{a+b}{2},\frac{a + b}{2},0.0,28.65,ok
+517_em_401.png,x(t) = x_0(t),x(t)=x_0(t),0.0,19.23,ok
+517_em_402.png,\frac{P}{q},\frac{p}{q},0.0,12.09,ok
+517_em_404.png,Pa,\mathrm{Pa},0.0,27.63,ok
+517_em_405.png,4 + 4 + \frac{4}{\sqrt{4}},4 + 4 +\frac{4}{\sqrt4},0.0,10.76,ok
+517_em_406.png,E b_{n},\sum b_n,0.625,75.58,ok
+517_em_407.png,\log_n a = \frac{\log_c a}{\log_c b},\log_{b} a = \frac{\log_{c} a}{\log_{c} b},0.0303,34.6,ok
+517_em_408.png,"\theta_1, \dots, \theta_n","\theta_1, \ldots,   \theta_n",0.0417,90.87,ok
+517_em_409.png,1(1) = (1)\left(\frac{1}{1}\right),1(1) = (1)( \frac{1}{1} ),0.0,42.44,ok
+517_em_410.png,C^B,\mathrm{C}^{\beta},0.6667,58.17,ok
+517_em_411.png,ERROR: Gemma не ответила после всех попыток,B + B = B,,29.89,error
+517_em_412.png,(x^2 + 2x + 2)(x^2 - 2x + 2),{(x^2 + 2x + 2)(x^2 - 2x + 2)},0.0667,62.62,ok
+517_em_413.png,$$\frac{9+3\sqrt{65}}{-56}$$,\frac{9 + 3\sqrt{65}}{-56},0.0,6.91,ok
+518_em_414.png,\lim_{z \to z_0} f(z) = f(z_0),\lim_{z\rightarrow z_0} f(z)=f(z_0),0.25,27.75,ok
+518_em_415.png,lu_1,lu_1,0.0,28.44,ok
+518_em_416.png,x^3 + 8y^3,{x^3+8y^3},0.1667,19.49,ok
+518_em_417.png,$$\frac{d}{dx}\sqrt{x} = \frac{1}{2\sqrt{x}}$$,\frac{d}{dx}\sqrt{x}=\frac{1}{2\sqrt x},0.0286,12.6,ok
+518_em_418.png,\gamma \times n,r \! \times \! n,0.6,15.76,ok
+518_em_419.png,p^{\alpha} - p^{\alpha-1},p^\alpha - p^{\alpha - 1} \,0.1154,27.16,ok
+518_em_420.png,$$\frac{3 \div 3}{9 \div 3} = \frac{1}{3}$$,\frac{3 \div 3}{9 \div 3} = \frac{1}{3},0.0,22.73,ok
+518_em_421.png,\sum F_y,\sum F_y,0.0,16.06,ok
+518_em_422.png,a_n = a_{n-2} + a_{n-1} + 1,a_n = a_{n}-2 + a_{n-1} + 1,0.069,76.16,ok
+518_em_423.png,U_m,u_{\mathrm{m}},0.0,13.62,ok
+518_em_424.png,2 \tan x,2 \tan x,0.0,7.58,ok
+518_em_425.png,(\sin(x))^2 + (\cos(x))^2,\left (\sin(x)\right )^{2}+\left (\cos(x)\right )^{2},0.0,30.28,ok
+518_em_426.png,$$\pi \int_{-R}^{R} R^2 dx - \pi \int_{-R}^{R} x^2 dx$$,\pi \int_{-R}^R R^2dx-\pi\int_{-R}^R x^2dx,0.2391,30.11,ok
+518_em_427.png,\sqrt{7} + \sqrt{28},{\sqrt{7}+\sqrt{28}},0.1,7.83,ok
+518_em_428.png,1110 \ 0011_2,1110\ 0011_2,0.0833,70.0,ok
+518_em_429.png,\infty \times \infty = \infty,\infty \times \infty = \infty,0.0,26.75,ok
+518_em_430.png,\frac{4 + 4 + 4}{4},\frac{4+4+4}{4},0.0,14.75,ok
+518_em_431.png,ax - by = 5t + by - by,ax - by = 5t + by - by,0.0,60.38,ok
+518_em_432.png,q \ge 1,q\geq 1,0.125,22.39,ok
+518_em_433.png,M^n,\mathrm{M}^n,0.0,28.51,ok
+518_em_434.png,$$\sum_{r=1}^{n} r^2 = \frac{1}{6} n(2n+1)(n+1)$$,\sum_{r=1}^n r^2 = \frac{1}{6}n\left(2n+1\right)\left(n+1\right),0.093,44.94,ok
+518_em_435.png,e^\phi + \frac{2}{\phi^3} - 3\phi,e^\phi + \frac 2 {\phi^3} - 3 \phi,0.0606,24.37,ok
+518_em_436.png,E(c),E(c),0.0,15.32,ok
+518_em_437.png,|x + y| \le |x| + |y|,|x+y| \leq |x| + |y|,0.0455,17.34,ok
+518_em_438.png,\frac{2}{\sqrt{2-\sqrt{2}}},\frac{2}{\sqrt{2-\sqrt{2}}},0.0,31.65,ok
+519_em_439.png,"-k(ka_{i,j} + a_{i,j}) + ka_{i,j} + a_{i,j}","-k(ka_{i,j}+a_{i,j})+ka_{i,j}+a_{i,j}",0.0,59.9,ok
+519_em_440.png,\frac{8995}{7873},\frac{8993}{7873},0.0588,26.21,ok
+519_em_441.png,\frac{1}{\tan(\theta)} = \frac{\cos(\theta)}{\sin(\theta)},\frac{1}{\tan\left(\theta\right)} = \frac{\cos\left(\theta\right)}{\sin\left(\theta\right)},0.0,11.78,ok
+519_em_442.png,t' = t,t^{\prime}=t,0.6429,12.7,ok
+519_em_443.png,$121 = 1 \times 10^2 + 2 \times 10^1 + 1 \times 10^0 = 100 + 20 + 1$,121 = 1x10^2 + 2x10^1 + 1x10^0 = 100 + 20 + 1,0.5778,29.55,ok
+519_em_444.png,x^{\frac{a}{b}} = \sqrt[b]{x^a} = \sqrt[b]{x}^a,x^{\frac{a}{b}} = \sqrt[b]{x^a} = {\sqrt[b]{x}}^a,0.0465,18.17,ok
+519_em_445.png,N_s,\!\mathrm{Ns},0.5,38.4,ok
+519_em_447.png,\frac{252 - 2}{5},\frac{252 - 2}{5},0.0,17.64,ok
+519_em_448.png,\left(\left(\frac{1}{4}(3)^{4}-3(3)^{2}\right)-\left(\frac{1}{4}(2)^{4}-3(2)^{2}\right)\right),\left (  \left ( \frac{1}{4} \left ( 3 \right )^4 - 3 \left ( 3 \right )^2 \right ) - \left ( \frac{1}{4} \left ( 2 \right )^4 - 3 \left ( 2 \right )^2 \right )  \right ),0.0377,45.34,ok
+519_em_450.png,ERROR: Gemma не ответила после всех попыток,z\rightarrow -z,,25.97,error
+519_em_451.png,x = 2 \times 3 \times 5 \times \dots \times n,x = 2 \times 3 \times 5 \times \ldots \times n \!,0.0217,15.74,ok
+519_em_452.png,-\frac{1}{6x^6} + C,- \frac {1} {6 x^6} + c,0.0,10.64,ok
+519_em_454.png,\int f(x) - g(x) dx = \int f(x) dx - \int g(x) dx,\int f(x)-g(x)dx = \int f(x)dx- \int g(x)dx,0.0652,46.53,ok
+519_em_456.png,\sin 2a = 2 \sin a \cos a,\sin 2a = 2 \sin a \cos a,0.0,57.07,ok
+519_em_457.png,\sqrt{x-16}-\sqrt{7-16}+\sqrt{-9},\sqrt{x-16}=\sqrt{7-16}=\sqrt{-9},0.0465,38.19,ok
+519_em_458.png,\frac{ac+b}{c},\frac{ac + b}{c},0.0,10.97,ok
+519_em_459.png,1 = \frac{y}{y},1 = \frac{Y}{Y},0.0,25.79,ok
+519_em_460.png,2x + 4y + 8z - 3x - 7y - 2z + 4x,2x+4y+8z-3x-7y-2z+4x,0.0,90.84,ok
+519_em_461.png,\frac{\alpha}{2} - \frac{\alpha+1}{2} = \frac{1}{2},\frac{\alpha}{2} - \frac{\alpha +1}{2} = \frac{1}{2},0.0,51.32,ok
+519_em_462.png,$$\sum_{r=1}^{\mu} r$$,\sum_{r=1}^{n} r,0.3333,38.28,ok
+519_em_463.png,P_\alpha,\mathrm{P_0}\!,2.0,27.54,ok
+520_em_464.png,"\forall \lambda \in [\lambda_0, \lambda_\infty], \exists \lambda_i","\forall \lambda \in [\lambda_0,\lambda_\infty ],\exists \lambda_i",0.0,27.89,ok
+520_em_465.png,h(s) = \frac{1}{1+sT},h(s)=\frac{1}{1+sT},0.0,41.64,ok
+520_em_466.png,h(t) = h_0(1 - e^{-\frac{t}{\lambda}}),\lambda (t) = \lambda_0 (1-e ^{-\frac{t}{\lambda}}),0.3077,54.82,ok
+520_em_467.png,"\exists h, h^2 = a^2 + b^2","\exists  h, h^2 = a^2 + b^2",0.0,12.05,ok
+RIT_2014_1.png,k \ll 1,k \lt 1,0.6,135.69,ok
+RIT_2014_10.png,A + A + B + B + C,A + A + B + B + C,0.0,32.5,ok
+RIT_2014_100.png,a \ge b,a \geq b,0.125,8.96,ok
+RIT_2014_101.png,\frac{1}{2}\left(1-\sqrt{\frac{\gamma}{1+\gamma_{0}}}\right),\frac {1} {2} (1 - \sqrt {\frac {\gamma} {1 + \gamma _ {0}}}),0.0,29.68,ok
+RIT_2014_102.png,m' + N = [m'],m ^ {'} + N = \lbrack m ^ {'} \rbrack,0.6071,24.8,ok
+RIT_2014_103.png,\frac{1-2a}{1+a} = \frac{1-2b}{1+b},\frac {1 - 2 a} {1 + a} = \frac {1 - 2 b} {1 + b},0.0,16.08,ok
+RIT_2014_104.png,-2 \le x \le 2,- 2 \leq x \leq 2,0.1176,16.79,ok
+RIT_2014_105.png,"\sin \theta, \sin \theta_2",\sin \theta _ {1} \sin \theta _ {2},0.0769,22.35,ok
+RIT_2014_106.png,\sin 6\theta,\sin 6 \theta,0.0769,30.94,ok
+RIT_2014_107.png,\sum_{n=1}^{\infty} \frac{(-1)^n}{\sin n},\sum \limits ^ {\infty} _ {n = 1} \frac {(- 1) ^ {n}} {\sin n},0.0,10.91,ok
+RIT_2014_108.png,$$\frac{2^2+7}{2^5 7^2}$$,\frac {2 ^ {2} + 7} {2 ^ {5} 7 ^ {2}},0.0,13.2,ok
+RIT_2014_109.png,e^z + \frac{z^8}{2} + \frac{6}{z^3},e ^ {z} + \frac {z ^ {8}} {2} + \frac {6} {z ^ {3}},0.0,23.11,ok
+RIT_2014_11.png,n_N = N_N,n _ {N} = N _ {N},0.0,13.98,ok
+RIT_2014_110.png,f_a^7,f ^ {7} _ {a},0.0,30.31,ok
+RIT_2014_111.png,"P_1^{\beta_1}, P_2^{\beta_2}, \dots, P_n^{\beta_n}",p ^ {\beta _ {1}} _ {1} p ^ {\beta 2} _ {2} \ldots p ^ {\beta n} _ {n},0.3478,63.33,ok
+RIT_2014_112.png,\int |,s _ {1},2.0,94.98,ok
+RIT_2014_113.png,\int \sin(x)\sin(2x)dx,\int \sin (x) \sin (2 x) d x,0.1538,16.76,ok
+RIT_2014_114.png,i \neq l,i \neq 1,0.125,112.71,ok
+RIT_2014_115.png,G_{eaq},G _ {e q},0.1667,75.45,ok
+RIT_2014_116.png,$$\frac{a}{b+\sqrt{c}} = \frac{a}{b+\sqrt{c}} \times \frac{b-\sqrt{c}}{b-\sqrt{c}}$$,\frac {a} {b + \sqrt {c}} = \frac {a} {b + \sqrt {c}} \times \frac {b - \sqrt {c}} {b - \sqrt {c}},0.0,41.86,ok
+RIT_2014_117.png,\frac{1}{[(k+1)\pi]},\frac {1} {\lbrack (k + 1) \pi \rbrack},0.4857,30.56,ok
+RIT_2014_118.png,a \neq b,a \neq b,0.0,43.51,ok
+RIT_2014_119.png,n^2 - n + 3,n ^ {3} - n + 3,0.0909,14.41,ok
+RIT_2014_12.png,$k_{n+1} = n^2 + k_n^2 - k_{n-1}$,k _ {n + 1} = n ^ {2} + k ^ {2} _ {n} - k _ {n - 1},0.0571,10.69,ok
+RIT_2014_120.png,\sqrt{67},\sqrt {67},0.0,6.74,ok
+RIT_2014_121.png,f(z)=z,f (z) = z,0.1111,12.4,ok
+RIT_2014_122.png,182,18 z,0.3333,52.12,ok
+RIT_2014_123.png,"\int_{x_{i-1}}^{x_i} f(x) \, dx",\int ^ {x _ {i}} _ {x _ {i - 1}} f (x) d x,0.4333,32.29,ok
+RIT_2014_124.png,\pi e \sqrt{x},\pi e \sqrt {x},0.0,18.12,ok
+RIT_2014_125.png,Z + W,z + w,0.0,6.97,ok
+RIT_2014_126.png,\frac{1}{1-z^{-1}},\frac {1} {1 - z ^ {- 1}},0.0,18.5,ok
+RIT_2014_127.png,"q = q_1, q_2",q _ {=} q _ {1} q _ {2},0.1818,25.6,ok
+RIT_2014_128.png,F_2 = 2^{2^2} + 1 = 17,F _ {2} = 2 ^ {2 ^ {2}} + 1 = 17,0.0,34.82,ok
+RIT_2014_129.png,\int_{a}^{b} f d\alpha,\int ^ {b} _ {2} f d \alpha,0.1765,16.69,ok
+RIT_2014_13.png,$[P]$,\lbrack P \rbrack,0.9412,36.78,ok
+RIT_2014_130.png,8 - 7,8 - 7,0.0,12.07,ok
+RIT_2014_131.png,\sqrt{91},\sqrt {91},0.0,6.14,ok
+RIT_2014_132.png,\text{Im},1 m,0.5,22.64,ok
+RIT_2014_133.png,0 \le x \le 2\pi,0 \leq x \leq 2 \Pi,0.1579,16.38,ok
+RIT_2014_134.png,(a+x)-(b+y)=(a-b),(a + x) - (b + y) = (a - b),0.0,82.81,ok
+RIT_2014_135.png,b^{\log_b X} = X,b ^ {\log _ {b} X} = X,0.0,29.3,ok
+RIT_2014_136.png,"F_1, \dots, \bar{F}_k","F _ {1}, \ldots, F _ {k}",0.0714,25.52,ok
+RIT_2014_137.png,$$1 - d = \left(1 - \frac{d^{(m)}}{m}\right)^m$$,1 - d = (1 - \frac {d ^ {(m)}} {m}) ^ {m},0.0,55.91,ok
+RIT_2014_138.png,$$\frac{\frac{\sqrt{3}}{2}}{\frac{1}{2}} = \sqrt{3}$$,\frac {\frac {\sqrt {3}} {2}} {\frac {1} {2}} = \sqrt {3},0.0,24.82,ok
+RIT_2014_139.png,$M$,M _ {1},1.0,58.32,ok
+RIT_2014_14.png,\sum f_x = 0,\sum f _ {x} = 0,0.0,11.06,ok
+RIT_2014_140.png,\sum a_n,\sum a _ {n},0.0,39.73,ok
+RIT_2014_141.png,"u \, du = -\frac{dy}{2y^2}",u d u = - \frac {d y} {2 y ^ {2}},0.0833,43.32,ok
+RIT_2014_142.png,\frac{1}{\sqrt{k+1}},\frac {1} {\sqrt {k + 1}},0.0,8.0,ok
+RIT_2014_143.png,|x||y|=|xy|,| x \parallel y | = | x y |,0.5769,23.16,ok
+RIT_2014_144.png,y^4 - 9y^2 - 18 + e^y,y ^ {4} - 9 y ^ {2} - 18 + e ^ {y},0.0,30.93,ok
+RIT_2014_145.png,$$\int \frac{dy}{dx} dx = \int (x^2 + 7) dx$$,\int \frac {d y} {d x} d x = \int (x ^ {2} + 7) d x,0.0,28.03,ok
+RIT_2014_146.png,\partial_{11}\partial_{22} - \partial_{12}\partial_{21},a _ {11} a _ {22} - a _ {12} a _ {2 _ {1}},1.0357,34.23,ok
+RIT_2014_147.png,(a(b^2)) + (d^3),(a (b ^ {2})) + (d ^ {3}),0.0588,38.81,ok
+RIT_2014_148.png,\frac{5}{6} \neq \frac{4}{3},\frac {5} {6} \neq \frac {4} {3},0.0,10.83,ok
+RIT_2014_149.png,\frac{\sin z}{z},\frac {\sin z} {z},0.0,9.75,ok
+RIT_2014_15.png,\sum_{n=1}^{\infty} x_n,\sum \limits ^ {\infty} _ {n = 1} x _ {n},0.0,28.06,ok
+RIT_2014_150.png,\cos \theta = \frac{e^{i\theta} + e^{-i\theta}}{2},\cos \theta = \frac {e ^ {i \theta} + e ^ {- i \theta}} {2},0.0385,30.31,ok
+RIT_2014_151.png,15\pi,15 \pi,0.1667,97.79,ok
+RIT_2014_152.png,44 - \frac{4}{4},44 - \frac {4} {4},0.0,32.26,ok
+RIT_2014_153.png,\log_b b^x = x,\log _ {b} b ^ {x} = X,0.0,8.01,ok
+RIT_2014_154.png,\int,\frac {1} {9},0.8571,94.9,ok
+RIT_2014_155.png,y-z,y - z,0.0,6.66,ok
+RIT_2014_156.png,-1,- 1,0.0,207.42,ok
+RIT_2014_157.png,\text{CH}_2=\text{CHCH}_2\text{CH}_2\text{CH}_3},C H _ {2} = C H C H _ {2} C H _ {2} C H _ {3},0.0909,54.52,ok
+RIT_2014_158.png,$$\sum_{i=1}^{\infty} \frac{1}{2^i}$$,\sum \limits ^ {\infty} _ {i = 1} \frac {1} {2},0.1429,26.01,ok
+RIT_2014_159.png,\frac{(x)(x)(x)(x)(x)}{(x)},\frac {(X) (X) (X) (X) (X)} {(X)},0.129,26.42,ok
+RIT_2014_16.png,\sqrt{2} + \sqrt{8},\sqrt {2} + \sqrt {8},0.0,8.29,ok
+RIT_2014_160.png,"\sigma_a, \theta_m","\sigma _ {a}, \sigma _ {m}",0.2353,21.21,ok
+RIT_2014_163.png,\frac{4x^{2}-9}{4x^{2}+12x+9},\frac {4 x ^ {2} - 9} {4 x ^ {2} + 12 x + 9},0.0,22.69,ok
+RIT_2014_164.png,n - n_1 - \dots - n_{p-1},n - n _ {1} - \ldots - n _ {p _ {- 1}},0.129,40.59,ok
+RIT_2014_167.png,\sqrt{c^2} = \sqrt{810000 + 562500},\sqrt {c ^ {2}} = \sqrt {810000 + 562500},0.0,17.56,ok
+RIT_2014_168.png,2\pi n! e = 2\pi n! + \frac{2\pi n!}{2!} + \frac{2\pi n!}{3!} + \frac{2\pi n!}{4!} + \dots,2 \pi n ! e = 2 \pi n ! + \frac {2 \pi n !} {2} + \frac {2 \pi n !} {3 !} + \frac {2 \pi n ^ {!}} {4 !} + \ldots,0.16,106.87,ok
+RIT_2014_169.png,\beta_{j+1},\beta _ {j + 1},0.0,91.65,ok
+RIT_2014_17.png,"P, P_3",P _ {1} P _ {3},0.3333,241.16,ok
+RIT_2014_172.png,\frac{\sin(\pi) - \sin(0)}{\pi - 0} = 0,\frac {\sin (\pi) - \sin (0)} {\pi - 0} = 0,0.0488,11.67,ok
+RIT_2014_174.png,"The provided image appears to be a geometric sketch of a three-dimensional box or rectangular prism rather than a handwritten mathematical expression or formula. Therefore, there is no LaTeX expression to transcribe.",\frac {7} {6} y _ {n} (- y _ {n + 1} + 2 y _ {n} - y _ {n - 1}),4.6279,43.73,ok
+RIT_2014_175.png,\cos(\theta) > 1 - 2\left(\frac{\theta}{2}\right)^2 = 1 - \frac{\theta^2}{2},\cos (\sigma) > 1 - 2 (\frac {\sigma} {2}) ^ {2} = 1 - \frac {\sigma ^ {2}} {2},0.2222,68.44,ok
+RIT_2014_176.png,"The provided image appears to be a hand-drawn doodle or a simple schematic rather than a mathematical formula. Therefore, there is no mathematical expression to transcribe into LaTeX.",18 z,61.3333,115.27,ok
+RIT_2014_178.png,x^{\frac{p}{q}} = \sqrt[q]{x^p} = \sqrt[q]{x^p},x ^ {\frac {p} {q}} = \sqrt {x ^ {p}} ABOVE {q} = \sqrt {x ^ {p}} ABOVE {q},0.3673,94.83,ok
+RIT_2014_179.png,y = 3x + 7 + \frac{x+5}{x},y = 3 x + 7 + \frac {x + 8} {x},0.0385,104.02,ok
+RIT_2014_18.png,\int dx = \int g(t) dt,\int d _ {X} = \int g t d t,0.1429,112.08,ok
+RIT_2014_182.png,$$\sum_{i=1}^{\infty} (a_i - b_i)^2$$,\sum \limits ^ {\infty} _ {i = 1} (a _ {i} - b _ {i}) ^ {2},0.0,8.99,ok
+RIT_2014_183.png,\lim_{x \to \infty} P_2(x) > 0,\lim \limits _ {x \rightarrow \infty} p _ {2} (x) > 0,0.2162,25.31,ok
+RIT_2014_184.png,$$\lim_{b \to \infty} f(b) = 0$$,\lim \limits _ {b \rightarrow \infty} f (b) = 0,0.25,6.96,ok
+RIT_2014_186.png,\sin(3x) = -4\sin^3(x) + 3\sin(x),\sin (3 x) = - 4 \sin ^ {3} (x) + 3 \sin (x),0.1053,12.13,ok
+RIT_2014_187.png,\sin(x) + \delta(x),1 m,9.5,262.05,ok
+RIT_2014_189.png,\sqrt[4]{648+648}+8,\sqrt {648 + 648} ABOVE {4} + 8,0.3462,13.72,ok
+RIT_2014_19.png,$$2^{2^{2^{65536}}} - 3$$,2 ^ {2 ^ {2 ^ {65536}}} - 3,0.0,306.09,ok
+RIT_2014_192.png,$$\frac{\log_b x}{\log_b a}$$,\frac {\log _ {b} x} {\log _ {b} a},0.0,17.28,ok
+RIT_2014_193.png,E_{\text{tot}} = \sum_{n} E_{n},E _ {t o t} = \sum \limits _ {n} E _ {n},0.05,11.44,ok
+RIT_2014_194.png,x^2(x-1)(x^2+x+1)+(x^2+x+1),x ^ {2} (x - 1) (x ^ {2} + x + 1) + (x ^ {2} + x + 1),0.025,82.16,ok
+RIT_2014_195.png,\sqrt[m]{y}\sqrt[n]{y}x,\sqrt {\sqrt {x} ABOVE {n}} ABOVE {m},0.68,51.41,ok
+RIT_2014_196.png,"\int \sin^2 x \, dx",\int \sin ^ {2} x d x,0.1333,27.44,ok
+RIT_2014_197.png,k_i = \frac{x_i}{\sum x_i},k _ {i} = \frac {x _ {i}} {\sum x _ {i}},0.0,13.04,ok
+RIT_2014_199.png,"X_{t_2}-X_{t_1}, \dots, X_{t_n}-X_{t_{n-1}}","X _ {t _ {2}} - X _ {t _ {1}}, \ldots, X _ {t _ {n}} - X _ {t _ {n - 1}}",0.0208,86.09,ok
+RIT_2014_2.png,\lim_{x \to c} f(x) = L,\lim\limits _ {x \rightarrow c} f (x) = L,0.2903,17.72,ok
+RIT_2014_20.png,[e],\lbrack e \rbrack,0.9412,38.44,ok
+RIT_2014_200.png,$$\lim_{n \to \infty} y_n = 0$$,\lim \limits _ {n \rightarrow \infty} y _ {n} = 0,0.2353,20.32,ok
+RIT_2014_201.png,\cos 3\theta = 4\cos^3\theta - 3\cos\theta,\cos 3 \theta = 4 \cos ^ {3} \theta - 3 \cos \theta,0.087,21.09,ok
+RIT_2014_203.png,\frac{\pi r^2}{2\pi r},\frac {\pi r ^ {2}} {2 \pi},0.1429,7.18,ok
+RIT_2014_204.png,47474 + 5272 = 52746,47474 + 5272 = 52746,0.0,10.1,ok
+RIT_2014_205.png,"\sigma_a, \theta_m","\sigma _ {a}, \sigma _ {m}",0.2353,18.63,ok
+RIT_2014_206.png,(a-b)-c=a-(b+c)=a+(-b-c),(a - b) - c = a - (b + c) = a + (- b - c),0.0,28.79,ok
+RIT_2014_207.png,\sum_{i=1}^{n} [i^{k+1} - (i-1)^{k+1}] = n^{k+1},\sum \limits ^ {n} _ {i = 1} \lbrack i ^ {k + 1} - (i - 1) ^ {k + 1} \rbrack = n ^ {k + 1},0.2206,24.83,ok
+RIT_2014_208.png,\sum_{k=1}^{1} a_k = a_1,\sum \limits ^ {1} _ {k = 1} a _ {k} = a _ {1},0.0,9.96,ok
+RIT_2014_209.png,\int 3 \sin nx dx,\int 3 \sin x d x,0.1875,63.93,ok
+RIT_2014_21.png,$$\frac{n+1}{\sum_{i=1}^n i}$$,\sum \limits ^ {n + 1} _ {i = 1} i,0.5714,895.8,ok
+RIT_2014_210.png,$$\frac{1}{4} + \frac{2}{5} = \frac{1 \times 5}{4 \times 5} + \frac{2 \times 4}{5 \times 4} = \frac{5}{20} + \frac{8}{20}$$,\frac {1} {4} + \frac {2} {5} = \frac {1 \times 5} {4 \times 5} + \frac {2 \times 4} {5 \times 4} = \frac {5} {20} + \frac {8} {20},0.0,24.96,ok
+RIT_2014_212.png,t_0 \leq t \leq b,t _ {0} \leq t \leq b,0.0,8.0,ok
+RIT_2014_214.png,\sum_{i=1}^{n} (i+1) = \frac{n(n+1)}{2} + n,\sum \limits ^ {n + 1} _ {i = 1} i = \sum \limits ^ {n} _ {i = 1} i + (n + 1) = \frac {n (n + 1)} {2} + n + 1,0.4416,171.15,ok
+RIT_2014_215.png,\left(-\frac{1}{2} - \frac{\sqrt{3}}{2}i\right)\left(-\frac{1}{2} + \frac{\sqrt{3}}{2}i\right),(- \frac {1} {2} - \frac {\sqrt {3}} {2} i) (- \frac {1} {2} + \frac {\sqrt {3}} {2} i),0.0164,29.16,ok
+RIT_2014_217.png,"V_{\pm 1, \pm 2, \pm 3}","v _ {\pm 1, \pm 2 _ {}, \pm 3}",0.125,17.72,ok
+RIT_2014_218.png,$$\frac{\sin A + \sin 3A}{\cos A + \cos 3A} = \tan 2A$$,\frac {\sin A + \sin 3 A} {\cos A + \cos 3 A} = \tan 2 A,0.0,17.69,ok
+RIT_2014_219.png,\alpha q,m / q,1.2,10.9,ok
+RIT_2014_22.png,3.00000001,3.00000001,0.0,133.29,ok
+RIT_2014_220.png,x^{n-1} + x^{n-2} + \dots + x^2 + x + 1,x ^ {n - 1} + x ^ {n - 2} + \ldots + x ^ {2} + x + 1,0.0227,18.91,ok
+RIT_2014_221.png,A + B + B = A + B,A + B + B = A + B,0.0,6.82,ok
+RIT_2014_223.png,$$\sin(4x) = 4\sin(x)\cos(x) - 8\sin^3(x)\cos(x)$$,\sin (4 x) = 4 \sin (x) \cos ^ {3} (x) - 4 \sin ^ {3} (x) \cos (x),0.1818,160.68,ok
+RIT_2014_224.png,\pm \frac{0.05}{50} = \pm 0.001,\pm \frac {0.05} {50} = \pm 0.001,0.0,11.88,ok
+RIT_2014_226.png,b^{-1}c^{-1}=b^{-1}a^{-1},b ^ {- 1} c ^ {- 1} = b ^ {- 1} a ^ {- 1},0.0,50.84,ok
+RIT_2014_227.png,(x^3 - 2x^2y + 4xy^2) + (2x^2y - 4xy^2 + 8y^3),(x ^ {3} - 2 x ^ {2} y + 4 x y ^ {2}) + (2 x ^ {2} y - 4 x y ^ {2} + 8 y ^ {3}),0.0417,72.55,ok
+RIT_2014_228.png,$$\int \frac{u^8 du}{12}$$,\int u ^ {8} \frac {d u} {12},0.3333,15.51,ok
+RIT_2014_229.png,\frac{d}{d\theta} \sqrt{\theta} = \frac{1}{2\sqrt{\theta}},\frac {d} {d \theta} \sqrt {\theta} = \frac {1} {2 \sqrt {\theta}},0.0364,20.93,ok
+RIT_2014_23.png,/S^2 2S^2 2p',1 s ^ {2} 2 s ^ {2} 2 p ^ {1},0.25,103.2,ok
+RIT_2014_230.png,(x^2 + 2)^2 - (2x)^2,(x ^ {2} + 2) ^ {2} - (2 x) ^ {2},0.0,26.54,ok
+RIT_2014_231.png,3\sqrt{7},3 \sqrt {7},0.125,8.68,ok
+RIT_2014_232.png,\sqrt{\frac{9.81}{\ell}} = \pi,\sqrt {\frac {9.81} {l}} = \pi,0.2,14.88,ok
+RIT_2014_233.png,A^T,A ^ {T},0.0,6.22,ok
+RIT_2014_234.png,\frac{1-\sqrt{3}}{1+\sqrt{3}},\frac {1 - \sqrt {3}} {1 + \sqrt {3}},0.0,6.76,ok
+RIT_2014_235.png,\lim_{x \to c} f(x),\lim \limits _ {x \rightarrow c} f (x),0.3333,10.04,ok
+RIT_2014_236.png,n \neq a,n \neq a,0.0,5.42,ok
+RIT_2014_237.png,y^4 + y^3 + y^2 + 1 = 0,y ^ {4} + y ^ {3} + y ^ {2} + 1 = 0,0.0,17.51,ok
+RIT_2014_238.png,r^{-k},r ^ {- k},0.0,13.98,ok
+RIT_2014_239.png,\frac{z^{-1}(1 + z^{-1})}{(1 - z^{-1})^3},\frac {z ^ {- 1} (1 + z ^ {- 1})} {(1 - z ^ {- 1}) ^ {3}},0.0,25.85,ok
+RIT_2014_24.png,\frac{n+1-1}{n+1} = \frac{n}{n+1},\frac {n + 1 - 1} {n + 1} = \frac {n} {n + 1},0.0,13.63,ok
+RIT_2014_240.png,|z - z_1| = |z - z_2|,| z - z _ {1} | = | z - z _ {2} |,0.087,16.79,ok
+RIT_2014_241.png,\sqrt{a}\sqrt{a} = a,\sqrt {a} \sqrt {a} = a,0.0,8.09,ok
+RIT_2014_242.png,"\{a_1, a_2, a_3, a_4\}","\{ a _ {1}, a _ { 2 }, a _ {3}, a _ {4} \}",0.0,11.66,ok
+RIT_2014_243.png,\sum_{n=5}^{10} (2n + 1),\sum \limits ^ {10} _ {n = 5} (2 _ {n} + 1),0.0385,10.66,ok
+RIT_2014_244.png,1x^3 + 3x^2 + 3x + 1,1 x ^ {3} + 3 x ^ {2 _ {+}} 3 x + 1,0.1304,17.41,ok
+RIT_2014_245.png,b^3 - \frac{3}{2}b,b ^ {3} - 3 / 2 b,0.5,38.19,ok
+RIT_2014_246.png,7588,7588,0.0,9.5,ok
+RIT_2014_247.png,1 \pm \sqrt{2},1 \pm \sqrt {2},0.0,7.52,ok
+RIT_2014_248.png,$$\frac{2 - P}{\sqrt{1 - P}}$$,\frac {2 - p} {\sqrt {1 - p}},0.0,8.8,ok
+RIT_2014_249.png,N-1,N - 1,0.0,20.26,ok
+RIT_2014_25.png,\sin(t)/\cos(t) = \sin(t)/\cos(t),\sin (t) / \cos (t) = \sin (t) / \cos (t),0.1951,43.45,ok
+RIT_2014_250.png,R_{re},R _ {r l},0.1667,32.33,ok
+RIT_2014_251.png,$$\frac{\sqrt{6}+\sqrt{2}}{4}$$,\frac {\sqrt {6} + \sqrt {2}} {4},0.0,15.46,ok
+RIT_2014_252.png,\cos \alpha + i \sin \alpha,\cos \alpha + i \sin \alpha,0.0,15.97,ok
+RIT_2014_253.png,$$\left(y^{\frac{1}{b}}\right)^b \le \left(x^{\frac{1}{b}}\right)^b$$,(y ^ {\frac {1} {b}}) ^ {b} \leq (x ^ {\frac {1} {b}}) ^ {b},0.0278,18.32,ok
+RIT_2014_254.png,\frac{1}{2} \div \frac{3}{4},\frac {1} {2} \div \frac {3} {4},0.0,13.22,ok
+RIT_2014_255.png,m_k = p_k - p_{k-1},m _ {k} = p _ {k} - p _ {k - 1},0.0,27.28,ok
+RIT_2014_256.png,"C_1, C_2, \dots, C_n, C_{n+1}","c _ {1}, c _ {2 }, \ldots , c _ {m }, c _ {m + 1}",0.1071,79.6,ok
+RIT_2014_257.png,\frac{11}{3}\sqrt{3},\frac {11} {3} \sqrt {3},0.0,31.77,ok
+RIT_2014_258.png,\frac{1}{2} \quad \frac{1}{4} \quad \frac{1}{8} \quad \frac{1}{16},\frac {1} {2} \frac {1} {4} \frac {1} {8} \frac {1} {16},0.0,36.93,ok
+RIT_2014_259.png,-\sum_{i} p_i \log p_i,- \sum \limits _ {i} P _ {i} \log _ {n} P _ {i},0.15,11.44,ok
+RIT_2014_26.png,a - \frac{3}{a} + \frac{1}{a^2+1},a - \frac {3} {a} + \frac {1} {a ^ {2} + 1},0.0,15.53,ok
+RIT_2014_260.png,\beta \neq 0,\beta \neq 0,0.0,8.09,ok
+RIT_2014_261.png,d \neq 0,d \neq 0,0.0,6.76,ok
+RIT_2014_262.png,2x^2 + 8x + 8 - 6,2 x ^ {2} + 8 x + 8 - 6,0.0,12.96,ok
+RIT_2014_263.png,x_1 = a_{11}y_1 + a_{12}y_2,x _ {1} = a _ {11} y _ {1} + a _ {12} y _ {2},0.0,20.8,ok
+RIT_2014_264.png,\frac{38\sqrt{9x-38}}{g} + C,\frac {38 \sqrt {9 x - 38}} {9} + C,0.069,116.23,ok
+RIT_2014_265.png,u u_x + u_y + u_t = y,u u _ {x} + u _ {y} + u _ {t} = y,0.0,46.93,ok
+RIT_2014_266.png,\sum \alpha = 3p = -2|,\sum \alpha = 3 p = - 21,0.0435,24.58,ok
+RIT_2014_267.png,\int_{a}^{c} f + \int_{c}^{b} f = \int_{a}^{b} f,\int ^ {c} _ {a} f + \int ^ {b} _ {c} f = \int ^ {b} _ {a} f,0.0,16.8,ok
+RIT_2014_268.png,\int \frac{1}{x} \sqrt{\frac{1-x}{x}} dx,\int \frac {1} {x} \sqrt {\frac {1 - x} {x}} d x,0.0,15.96,ok
+RIT_2014_269.png,BB^{-1},B B ^ {- 1},0.0,8.19,ok
+RIT_2014_27.png,\log_b(y^a) = a \log_b(y),\log _ {b} (y ^ {a}) = a \log _ {b} (y),0.0,13.79,ok
+RIT_2014_270.png,C \neq 2,c \neq 2,0.0,10.24,ok
+RIT_2014_271.png,\log_u N,\log _ {u} N,0.0,7.17,ok
+RIT_2014_272.png,40,40,0.0,13.68,ok
+RIT_2014_273.png,\frac{1}{3} + \frac{2}{3} = \frac{3}{3},\frac {1} {3} + \frac {2} {3} = \frac {3} {3},0.0,8.23,ok
+RIT_2014_274.png,\alpha(ab) = (\alpha a)b = a(\alpha b),\alpha (a b) = (\alpha a) b = a (\alpha b),0.0732,46.4,ok
+RIT_2014_275.png,s \neq 1,s \neq 1,0.0,8.69,ok
+RIT_2014_276.png,$$\sigma = \frac{1}{2} \gamma_{11} + \frac{1}{2} \gamma_{22} - \gamma_{12}$$,\sigma = \frac {1} {2} n / 1 _ {1} + \frac {1} {2} n / ^ {- y} _ {22} 12,0.56,151.37,ok
+RIT_2014_277.png,"m, n","m, n",0.0,8.03,ok
+RIT_2014_278.png,$$\lim \frac{|a_{n+1}x|}{|a_n|} > 1$$,\lim \frac {| a _ {n + 1} x |} {| a _ {n} |} > 1,0.0789,43.9,ok
+RIT_2014_279.png,4 - 4 + 4 - \sqrt{4},4 - 4 + 4 - \sqrt {4},0.0,40.8,ok
+RIT_2014_28.png,\sqrt{\frac{5}{4}} = \frac{\sqrt{5}}{\sqrt{4}} = \frac{\sqrt{5}}{2},\sqrt {\frac {5} {4}} = \frac {\sqrt {5}} {\sqrt {4}} = \frac {\sqrt {5}} {2},0.0,19.13,ok
+RIT_2014_280.png,\sqrt{9} + \sqrt{16},\sqrt {9} + \sqrt {16},0.0,19.81,ok
+RIT_2014_281.png,"100,000","100, 000",0.0,22.73,ok
+RIT_2014_282.png,\frac{3x}{3} + \frac{1}{3} = \frac{4}{3},\frac {3 x} {3} + \frac {1} {3} = \frac {4} {3},0.0,31.75,ok
+RIT_2014_283.png,S = 25857,s = 25857,0.0,15.4,ok
+RIT_2014_284.png,-39,- 39,0.0,35.79,ok
+RIT_2014_285.png,millij,m i l l i,0.4286,58.09,ok
+RIT_2014_286.png,x^2 - y^2 = x^2 + xy + y^2 - xy - 2y^2 + xy - xy,x ^ {2} - y ^ {2} = x ^ {2} + x y + y ^ {2} - x y - 2 y ^ {2} + x y - x y,0.0,104.98,ok
+RIT_2014_287.png,\log x - \log y = \log\left(\frac{x}{y}\right),\log x - \log y = \log (\frac {x} {y}),0.0312,15.34,ok
+RIT_2014_288.png,$$\log\left(\frac{a}{b}\right) = \log(a) - \log(b)$$,log (\frac {a} {b}) = log (a) - log (b),0.0833,12.99,ok
+RIT_2014_289.png,-|y| \le y \le |y|,- | y | \leq y \leq | y |,0.24,11.02,ok
+RIT_2014_29.png,-),- 7,0.3333,27.7,ok
+RIT_2014_290.png,$$\sum_{k=1}^{N} a_n \leq \sum_{k=1}^{N} b_n \leq \sum_{n=1}^{\infty} b_n$$,\sum \limits ^ {N} _ {k = 1} a _ {n} \leq \sum \limits ^ {N} _ {k = 1} b _ {n} \leq \sum \limits ^ {\infty} _ {n = 1} b _ {n},0.0,108.79,ok
+RIT_2014_291.png,\lambda e m,\mu m,1.2,80.68,ok
+RIT_2014_292.png,x \cdot 8,x - 8,1.0,44.41,ok
+RIT_2014_293.png,\tan(2x) = \frac{2\tan(x)}{1-\tan^2(x)},\tan (2 x) = \frac {2 \tan (x)} {1 - \tan ^ {2} (x)},0.0682,15.22,ok
+RIT_2014_294.png,-|y| \leq y \leq |y|,- | y | \leq y \leq | y |,0.16,9.96,ok
+RIT_2014_295.png,\lim_{y \to x} f(x),\lim \limits _ {y \rightarrow x} f (x),0.3333,70.73,ok
+RIT_2014_296.png,\theta + e\alpha,\theta + e \alpha,0.0588,15.75,ok
+RIT_2014_297.png,(z+1)(z+2),(z + 1) (z + 2),0.0667,5.34,ok
+RIT_2014_298.png,\Delta k_x,\Delta ^ {k x},0.3636,11.54,ok
+RIT_2014_299.png,897,897,0.0,10.58,ok
+RIT_2014_3.png,d = \frac{2r \tan a \tan b}{\tan a + \tan b},d = \frac {2 r \tan a \tan b} {\tan a + \tan b},0.0,7.17,ok
+RIT_2014_30.png,ERROR: Gemma не ответила после всех попыток,\frac {a z ^ {- 1} (1 + a z ^ {- 1})} {(1 - a z ^ {- 1}) 3},,25.99,error
+RIT_2014_300.png,\log_a x - \log_a y = \log_a \frac{x}{y},\log _ {a} x - \log _ {a} y = \log _ {a} \frac {x} {y},0.0303,29.95,ok
+RIT_2014_301.png,$$1+1=2\left[\frac{1(\frac{1+1}{z})}{z}\right]^9=2$$,1 + 1 = 2 \lbrack \frac {1 (1 + 1)} {2} \rbrack ^ {9} = 2,0.375,170.82,ok
+RIT_2014_302.png,\pm \sqrt{\frac{15}{16}},\pm \sqrt {\frac {15} {16}},0.0,21.25,ok
+RIT_2014_303.png,p \ge 3,p \geq 3,0.125,8.83,ok
+RIT_2014_304.png,\lim_{x \to -\infty} P_{k+1}(x) < 0,\lim \limits _ {x \rightarrow - \infty} P _ {k + 1} (x) \lt 0,0.1778,42.86,ok
+RIT_2014_305.png,\Pi - \alpha,\frac {\pi} {\alpha},0.5556,147.48,ok
+RIT_2014_306.png,(a+b)u = au + bu,(a + b) u = a u + b v,0.1053,13.61,ok
+RIT_2014_307.png,\sqrt{98},\sqrt {98},0.0,13.76,ok
+RIT_2014_308.png,F(b) - F(a),F (b) - F (a),0.1538,28.83,ok
+RIT_2014_309.png,\frac{\sqrt{x}}{2} - \frac{\sqrt{3}}{2\sqrt{x}},\frac {\sqrt {x}} {2} - \sqrt {3} ABOVE {\sqrt} BELOW {2 \sqrt {x}},0.3,10.04,ok
+RIT_2014_31.png,"y^2, \sqrt{y} \cos y","y ^ {2}, \sqrt {y} \cos y",0.0,18.43,ok
+RIT_2014_310.png,y \le Z,y \leq z,0.125,6.65,ok
+RIT_2014_311.png,"\int y \, dx",\int y d x,0.2222,13.97,ok
+RIT_2014_312.png,$$\sum_{i=1}^{n} a^{2} = a^{2} \sum_{i=1}^{n} 1 = n a^{2}$$,\sum \limits ^ {n} _ {i = 1} a ^ {2} = a ^ {2} \sum \limits ^ {n} _ {i = 1} 1 = n a ^ {2},0.0,16.44,ok
+RIT_2014_32.png,"\int \sin x \, dx",\int \sin x d x,0.1429,26.45,ok
+RIT_2014_33.png,\tan 2u = \frac{2 \tan u}{1 - \tan^2 u},\tan 2 u = \frac {2 \tan u} {1 - \tan ^ {2} u},0.0,6.73,ok
+RIT_2014_34.png,BFFS,B F F S,0.2,39.43,ok
+RIT_2014_35.png,\theta + c,\theta + c,0.0,11.87,ok
+RIT_2014_36.png,A + A = A,A + A = A,0.0,8.67,ok
+RIT_2014_37.png,\cos(z) + i \sin(z),\cos (z) + i \sin (z),0.0952,18.16,ok
+RIT_2014_38.png,-\frac{1}{12}y_{n+1} + \frac{5}{3}y_{n} - \frac{1}{2}y_{n-1} - \frac{1}{3}y_{n-2} + \frac{1}{12}y_{n-3},- \frac {11} {12} y _ {n + 1} + \frac {5} {3} y _ {n} - \frac {1} {2} y _ {n - 1} - \frac {1} {3} y _ {n - 2} + \frac {1} {12} y _ {n - 3},0.0309,65.66,ok
+RIT_2014_39.png,\sqrt{-4},\sqrt {- 4},0.0,14.62,ok
+RIT_2014_4.png,\sin x - x \cos x,\sin x - x \cos x,0.0,7.69,ok
+RIT_2014_40.png,\text{cod},c o d,0.25,20.78,ok
+RIT_2014_41.png,-\sqrt{3},- \sqrt {3},0.0,20.43,ok
+RIT_2014_42.png,$$\sum \alpha \beta = \alpha \beta + \alpha \gamma \beta \gamma$$,\sum \alpha \beta = \alpha \beta + \alpha \gamma + \beta \gamma,0.0317,124.53,ok
+RIT_2014_43.png,z^d + z = z,z ^ {d} + z = z,0.0,10.72,ok
+RIT_2014_44.png,\sin 3x - \sqrt{3} \cos 3x = -\sqrt{3},\sin 3 x - \sqrt {3} \cos 3 x = - \sqrt {3},0.0,21.94,ok
+RIT_2014_45.png,|A|,| A |,0.4,10.55,ok
+RIT_2014_46.png,a \le w,a \leq w,0.125,43.69,ok
+RIT_2014_47.png,\frac{f(b)-f(a)}{b-a},\frac {f (b) - f (a)} {b - a},0.0741,8.77,ok
+RIT_2014_48.png,q - (q - \sqrt{2}) = \sqrt{2},q - (q - \sqrt {2}) = \sqrt {2},0.0,29.97,ok
+RIT_2014_49.png,"a_j^{\gamma_j}, a_{j+1}^{\gamma_{j+1}}",a ^ {\gamma _ {j}} _ {j} a ^ {\gamma _ {j _ {+ 1}}} _ {j + 1},0.4884,36.04,ok
+RIT_2014_5.png,\frac{m}{mn},\frac {m} {m m},0.1,30.52,ok
+RIT_2014_50.png,\sqrt{x^5},\sqrt {x ^ {5}},0.0,16.98,ok
+RIT_2014_51.png,"1,000,000,000","1, 000 _ {}, 000 _ {}, 000",0.3158,41.89,ok
+RIT_2014_52.png,\int x + 5 dx,\int x + 5 d x,0.1538,13.84,ok
+RIT_2014_53.png,|ab| = |a| \cdot |b|,| a b | = | a | \cdot | b |,0.2308,23.36,ok
+RIT_2014_54.png,z < p,z \lt p,0.0,22.12,ok
+RIT_2014_55.png,a = -2xy - 2y^2,a = - 2 x y - 2 y ^ {2},0.0588,31.83,ok
+RIT_2014_56.png,a_1 + 2a_2n + 3a_3n^2,a _ {1} + 2 a _ {2} x + 3 a _ {3} x ^ {2},0.0952,80.82,ok
+RIT_2014_57.png,19,19,0.0,18.87,ok
+RIT_2014_58.png,"1+x+x^2, x+x^2, x^2","1 + x + x ^ {2}, x + x ^ {2} _ {}, x ^ {2}",0.1154,17.16,ok
+RIT_2014_59.png,F^3,F ^ {3},0.0,10.26,ok
+RIT_2014_6.png,e^{mx}y = \frac{n}{m}e^{mx} + C,e ^ {m x} y = \frac {n} {m} e ^ {m x} + C,0.0,13.76,ok
+RIT_2014_60.png,3x+1=A(x+1)+Bx,3 x + 1 = A (x + 1) + B x,0.0435,35.47,ok
+RIT_2014_61.png,0.0878,0.0878,0.0,11.38,ok
+RIT_2014_62.png,$$\frac{\sin \phi + \sin \theta}{\cos \phi + \cos \theta} = \tan\left(\frac{\phi + \theta}{2}\right)$$,\frac {\sin \phi + \sin \theta} {\cos \phi + \cos \theta} = \tan (\frac {\phi + \theta} {2}),0.0116,31.11,ok
+RIT_2014_63.png,C_x C_{x+1},c _ {x} c _ {x + 1},0.0,7.82,ok
+RIT_2014_64.png,ab \sin \alpha,a b \sin \alpha,0.0,16.1,ok
+RIT_2014_65.png,G \times H,G \times H,0.0,17.66,ok
+RIT_2014_66.png,\sum_{k=1}^{n} a_k = \sum_{i=1}^{n} a_i = \sum_{j=1}^{n} a_j,\sum \limits ^ {n} _ {k = 1} a _ {k} = \sum \limits ^ {n} _ {i = 1} a = \sum \limits ^ {n} _ {j = 1} a _ {j},0.0364,23.86,ok
+RIT_2014_67.png,x + 2 + \sqrt{3},x + 2 + \sqrt {3},0.0,27.85,ok
+RIT_2014_68.png,e^{-t} \cos 2t,e ^ {- t} \cos 2 ^ {t},0.0625,11.16,ok
+RIT_2014_69.png,\sqrt{\frac{1+x}{1-x}},\sqrt {\frac {1 + x} {1 - x}} = \sqrt {\frac {1 + x} {1 + x} \frac {1 + x} {1 - x}} = \frac {1 + x} {\sqrt {1 - x ^ {2}}},0.7524,8.18,ok
+RIT_2014_7.png,\frac{4x^3}{3} + \frac{11x^4}{4} + C,\frac {4 x ^ {3}} {3} + \frac {11 x ^ {4}} {4} + C,0.0,10.66,ok
+RIT_2014_70.png,1 + 1 + 1 + 1 + 1 = 5,1 + 1 + 1 + 1 + 1 = 5,0.0,14.05,ok
+RIT_2014_71.png,(-7x + 38) \sin(x) - 7 \cos(x),(- 7 x + 38) \sin (x) - 7 \cos (x),0.0588,41.86,ok
+RIT_2014_72.png,x^2 + \frac{5}{6}x + \frac{1}{6},x ^ {2} + 5 / 6 x + 1 / 6,0.6,16.18,ok
+RIT_2014_73.png,"\{7, 7\} = \{7\}","\{ 7, 7 \} = \{ 7 \}",0.1176,36.86,ok
+RIT_2014_74.png,-P_1/P_2,- P _ {1} / P _ {2},0.1,18.87,ok
+RIT_2014_75.png,\sqrt{\frac{x}{y}} = \frac{\sqrt{x}}{\sqrt{y}},\sqrt {\frac {x} {y}} = \frac {\sqrt {x}} {\sqrt {y}},0.0,8.56,ok
+RIT_2014_76.png,t \rightarrow \infty,t \rightarrow \infty,0.0,56.3,ok
+RIT_2014_77.png,\frac{V_2}{V_1} = \frac{\sqrt{3}}{\sqrt{4}},\frac {V _ {2}} {V _ {1}} = \frac {V _ {3}} {V _ {4}},0.303,10.38,ok
+RIT_2014_78.png,\pm \theta_0,\pm \theta _ {0},0.0,13.38,ok
+RIT_2014_79.png,$$a_0 + a\alpha + \dots + a_{n-1}\alpha^{n-1}$$,a _ {0} + a \alpha + \ldots + a _ {n - 1} \alpha ^ {n - 1},0.0408,65.95,ok
+RIT_2014_8.png,4x^3 \sin x + x^4 \cos x,4 x ^ {3} \sin x + x ^ {4} \cos x,0.0909,14.93,ok
+RIT_2014_80.png,4! + 4! - \frac{4!}{4},4 ! + 4 ! - \frac {4 !} {4},0.1304,16.95,ok
+RIT_2014_81.png,0 < x < \sqrt{2},0 \lt x \lt \sqrt {2},0.0,13.69,ok
+RIT_2014_82.png,S_2,s _ {2},0.0,7.71,ok
+RIT_2014_83.png,c = \frac{q_1}{q_1 - q_2},C = \frac {q _ {1}} {q _ {1 ^ {-}} q _ {2}},0.1071,42.38,ok
+RIT_2014_84.png,$$\frac{(x+2)(x+3)}{(x+3)}$$,\frac {(x + 2) (x + 3)} {(x + 3)},0.0323,63.68,ok
+RIT_2014_85.png,\frac{56 \div 7}{63 \div 7} = \frac{8}{9},\frac {56 \div 7} {63 \div 7} = \frac {8} {9},0.0,12.3,ok
+RIT_2014_86.png,\frac{x(7) - x(2)}{7 - 2},\frac {x (7) - x (2)} {7 - 2},0.0741,7.87,ok
+RIT_2014_87.png,a^n + \left(\frac{1}{a}\right)^n,a ^ {n} + (\frac {1} {a}) ^ {n},0.0,10.55,ok
+RIT_2014_88.png,\frac{4 + 4}{4 + 4},\frac {4 + 4} {4 + 4},0.0,6.72,ok
+RIT_2014_89.png,r \ge 1,r \geq 1,0.125,18.13,ok
+RIT_2014_9.png,\log,\log,0.0,9.49,ok
+RIT_2014_90.png,M \geq 1,m \geq 1,0.0,233.01,ok
+RIT_2014_91.png,\sum_{r=1}^{n} r^{3},\sum \limits ^ {n} _ {r = 1} r ^ {3},0.0,16.42,ok
+RIT_2014_92.png,$$\frac{d}{dx} d^x$$,\frac {d} {d x} a ^ {x},0.0769,128.31,ok
+RIT_2014_93.png,y > z,y \gt z,0.0,18.52,ok
+RIT_2014_94.png,$$\frac{\ln 8}{n-1} \frac{\cos \pi n}{n}$$,\sum \limits ^ {\infty} _ {n = 1} \frac {\cos \pi n} {n},0.2564,83.17,ok
+RIT_2014_95.png,20,20,0.0,7.36,ok
+RIT_2014_96.png,N + 233 = 236,N + 233 = 236,0.0,19.66,ok
+RIT_2014_97.png,12,12,0.0,7.75,ok
+RIT_2014_98.png,\sigma_b = g \sigma_a g^{-1},G _ {b} = g G _ {a} g ^ {- 1},0.6111,14.47,ok
+RIT_2014_99.png,\frac{1}{9},\frac {1} {9},0.0,9.96,ok

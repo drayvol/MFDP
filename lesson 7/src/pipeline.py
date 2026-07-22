@@ -273,8 +273,11 @@ def _repair_json(raw: str) -> str:
                         result.append('\\\\')
                         i += 2
                         continue
-                    # Допустимые JSON escape: " / b f n r t u
-                    if nxt in ('"', '/', 'b', 'f', 'n', 'r', 't', 'u'):
+                    # В математическом контексте \f почти всегда начало \frac,
+                    # \b — \begin, \t — \tan/\text, \n — \neq: одиночный слеш
+                    # перед буквой считаем LaTeX-командой и удваиваем.
+                    # Сохраняем как escape только " / u
+                    if nxt in ('"', '/', 'u'):
                         result.append(ch)
                         result.append(nxt)
                         i += 2
